@@ -1,19 +1,26 @@
 {
-  "release_tag": "visionresearch-neuroscience-20261125",
+  "release_tag": "visionresearch-scale-mechanism-20261204",
   "sha256": {
-    "README.md": "443be5cbee6b66103c399d82e0d7c37f95e721b70d1977a097c01b112d57405d",
-    "REVISION_AUDIT.md": "e6a2119ffb823e334dc25b68dd30019effa71baa17955886ab71f3c65f431f89",
+    "README.md": "4576191a523b9c3959f19cecd58c71d690dc0392128180df39f4882ee5356339",
+    "REVISION_AUDIT.md": "31cb43e3035db9a6bbff22454f17a57de0d80a9a24d2acdfc17e847d609f74a7",
     "elsarticle-harv.bst": "4fc8264ba5392b3f63542a568ecb1c8a880a410583b41f2a3935f175bc040de4",
-    "references.bib": "a43ff987dc5f34def36e291fb5957cbf8a4347e273e36bdf0825b164268ab313",
-    "revision_figures/fixed_weight_controls.pdf": "06df482e9918997027c1013dc10f65eb36b7c45df4539f8167848483cf8857b2",
+    "generated/planned_contrasts.tex": "8b1e63450ecae1ae45d4ea9f1af09885f6e64c4b1f2a98bd929dbc2fb4ae58ec",
+    "generated/primary_effects.tex": "4190725ecb2deea20de56b039b81f8485bfcbb05756c4fb745f4057139369999",
+    "generated/table_source_data.json": "4998b1062fcf9920b128ce1d478adb2d305b55f11e9ea032266c390fe1801f4f",
+    "references.bib": "f886a6914fde699178f5f64f94045735de169ed1a7beba957a57d90914f82561",
+    "revision_figures/context_and_readout.pdf": "10a12e3b82f537c5d62f7cbe3b5e8d00e0beadf2077048ecdfd6937f3de45670",
+    "revision_figures/fixed_geometry_and_function.pdf": "0a9bb952638fdf776f1a9dbda8b7ebc3cdb0283b80b64e890146c08f40db7e83",
+    "revision_figures/fixed_geometry_initialization.pdf": "6f1413a8dc72b626af7883bdec639456ef5126e6461f984e2ee143ddfff67e71",
+    "revision_figures/functional_cone_responses.pdf": "ea0cf3879a55a7cc530f9cf801063688defce668978d5b53e19bd1ea9aa40d12",
     "revision_figures/illusion_guide.pdf": "9479087c07d849e7d49989ba55592363d18afaac346a6affc4d892531ad5bad4",
-    "revision_figures/learned_organization.pdf": "aa4a3c38a0d496ed899a36fb1b6d7174580a917a3f6c70831eee941e9c2c6049",
-    "revision_figures/robustness_and_context.pdf": "ffe1bf45239efd2edb84a2188468c0ef75a78e558ab5de3f7fba34e71784c7d1",
+    "revision_figures/information_and_performance.pdf": "a9e042e53859f85ce60caba8de2bd8cea9a32d7851993c7cfc5c0ceccbc78b4d",
+    "revision_figures/scale_dissociation.pdf": "4e2949b3d67779d46662d41c3601087b97fd0c88439a218bc8a5655f0db8e60e",
     "revision_figures/signed_induction.pdf": "7b8ab418e590ba76e128a0daebf5fd4b4556b04e61afe760c7f1281924f70a58",
-    "revision_figures/study_design.pdf": "5e6ceb3fcdf882ef129ba0051da3342bbdaa9cc27b52a15a194c65b35d0eec97",
-    "revision_figures/task_and_reference.pdf": "6cba6e8f80083cab77226d608c80cb5202df986f5b997b0857bb79721267fc81",
-    "scale_diagnostics.tex": "919a4c96c42e5b1d214267322facb85e81e51654cc7ef71edb97faf70c45613e",
-    "visionresearch-article.pdf": "bac98d490724a99b89db00aa637fc42c2661b077236a75fc1049de462d9a49ce",
-    "visionresearch-article.tex": "d1e963d7e6090b3197563899ec58b36d357f480f738d55323248336462264260"
+    "revision_figures/study_framework.pdf": "3a5f31c5b1a61d3f8320b96dea22b0f18a7005fcfea7576f03a786cd3243da38",
+    "revision_figures/support_interventions.pdf": "741563151713b141554766e2147c2ad4d5701abe07646ad2bf5c01136f310109",
+    "supplementary_material.pdf": "859872f965baf327b1f337692fbfabbc0ab5ee774959b20ed0f199db43ea5dcf",
+    "supplementary_material.tex": "594b6966e69c27ed7d4279ffe25b9fcd84f320b625cb197a90a7f56c542632ca",
+    "visionresearch-article.pdf": "95696f9efe5fd71bf6cdd2180dc105a4c2bf3babf90c741d7d78aaa68ad4d322",
+    "visionresearch-article.tex": "183e3f15e5a33bb305968453dd9b6b55367de75a905bd4ebc808d10689b7be34"
   }
 }

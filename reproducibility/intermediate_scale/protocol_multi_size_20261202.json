@@ -1,0 +1,311 @@
+{
+  "study": "multi_size_center_surround_pilot",
+  "client_date": "2026-12-02",
+  "frozen_at_utc": "2026-12-03T04:24:14.516655+00:00",
+  "status": "Exploratory design fixed before new multi-size training, after observing published 9/27 results and a preliminary 15-pixel fixed-weight probe; not external preregistration",
+  "question": "Does an intermediate target extent reveal a systematic relation between relative spatial support, learned filter measurements and contextual responses?",
+  "scope": "Ten-seed focused E1 training at 15,21,45 with all four model modes; matched existing 9/27 cohorts and frozen-weight cross-size probes.",
+  "selection": {
+    "training_patch_sizes": [
+      9,
+      15,
+      21,
+      27,
+      45
+    ],
+    "new_patch_sizes": [
+      15,
+      21,
+      45
+    ],
+    "target_sizes": {
+      "9": 3,
+      "15": 5,
+      "21": 7,
+      "27": 9,
+      "45": 15
+    },
+    "rationale": "Odd centered sizes preserve the target-to-patch width ratio of one third; 15 and 21 bridge the known endpoints, and 45 tests continuation beyond 27. Fixed d1 kernels separate increasing interior extent from local support.",
+    "boundary_fractions": {
+      "9": 0.8888888888888888,
+      "15": 0.64,
+      "21": 0.4897959183673469,
+      "27": 0.3950617283950617,
+      "45": 0.24888888888888883,
+      "63": 0.18140589569160992,
+      "81": 0.14266117969821668
+    },
+    "dilation": 1,
+    "exact_intermediate_support_matching": false,
+    "note": "15 and 21 would require fractional dilations5/3 and7/3 for exact relative-support matching to9/d1. No rounded integer is called exact. Frozen probes27/d3,45/d5,63/d7,81/d9 provide integer support-matched comparisons."
+  },
+  "training": {
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "dilation": 1,
+    "noise": "iid",
+    "models": [
+      "untrained",
+      "classify",
+      "regress",
+      "shuffled"
+    ],
+    "n_train": 4000,
+    "n_validation": 800,
+    "n_test": 1000,
+    "epochs": 80,
+    "batch_size": 128,
+    "training_device": "mps",
+    "precision": "float32",
+    "probes": true,
+    "decode": true,
+    "scene_partitions": {
+      "train": [
+        1,
+        2,
+        4,
+        5
+      ],
+      "validation": [
+        3,
+        6
+      ],
+      "test": [
+        7,
+        8
+      ]
+    },
+    "template_config_sha256": "021b17ca7d0ffebedacbc2988e86657b20857835b1262cb7f70bb49ba8d980b1",
+    "configuration_difference_policy": "Only patch_size, condition/id and run-output paths differ from original E1_p27_fixed for each matched seed; preserve every mode, training parameter, backend and data partition. No outcome-based stopping or seed selection.",
+    "patch_sizes": [
+      15,
+      21,
+      45
+    ],
+    "target_sizes": {
+      "15": 5,
+      "21": 7,
+      "45": 15
+    }
+  },
+  "hypotheses": [
+    "With weights fixed and d1, local mean induction can weaken as the proportion of boundary-affected target locations falls; exact kernel support scaling may restore the response. This is a model-geometry hypothesis, not independent biological validation.",
+    "Training-size effects can persist when networks are evaluated on common probes. The training-size by probe-size matrix distinguishes learning from test geometry.",
+    "Learned filter measurements may vary monotonically, saturate, reverse or remain flat over sizes; include all outcomes and do not require the most visually appealing trend.",
+    "Classification and estimation, local and global readouts, normalized organization and chromatic amplitude may have different size dependence."
+  ],
+  "frozen_sweep": {
+    "source_conditions": [
+      "p9_baseline",
+      "p27_fixed",
+      "p27_dilated"
+    ],
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+    ],
+    "probe_geometries": [
+      [
+        9,
+        1
+      ],
+      [
+        15,
+        1
+      ],
+      [
+        21,
+        1
+      ],
+      [
+        27,
+        1
+      ],
+      [
+        45,
+        1
+      ],
+      [
+        63,
+        1
+      ],
+      [
+        81,
+        1
+      ],
+      [
+        27,
+        3
+      ],
+      [
+        45,
+        5
+      ],
+      [
+        63,
+        7
+      ],
+      [
+        81,
+        9
+      ]
+    ],
+    "axes": [
+      "BY",
+      "RG"
+    ],
+    "contrast_amplitude": 0.15,
+    "bootstrap_draws": 10000,
+    "bootstrap_seed": 20261202,
+    "new_conditions": {
+      "15": "p15_fixed",
+      "21": "p21_fixed",
+      "45": "p45_fixed"
+    },
+    "new_seeds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "analysis_sizes": [
+      9,
+      15,
+      21,
+      27,
+      45,
+      63,
+      81
+    ]
+  },
+  "analysis": {
+    "focal_curves": [
+      "Classifier local calibrated BY induction on native probes",
+      "Classifier local BY across common fixed-weight probes, including the common9probe training-size curve",
+      "Classifier-minus-regressor normalized above-null fraction by training size"
+    ],
+    "secondary_curves": [
+      "Amplitude-based opponent count",
+      "Continuous normalized spatial score",
+      "Chromatic amplitude and normalized chromatic energy",
+      "Own-scale held-out classification accuracy and regression R2",
+      "RG local induction",
+      "Global representation shifts"
+    ],
+    "seeds_as_units": true,
+    "include_all_training_seeds": true,
+    "scene_generalization": "Intervals condition on the original fixed scene partition.",
+    "undefined_calibration": "Keep null values and denominators; use common-valid paired seeds for paired contrasts and report every n, never substitute0.",
+    "estimation": "10000 paired seed-bootstrap draws. Report every mean,95% interval, four adjacent training-size differences and common-valid five-size summary. Boundary-fraction interpolation residuals only at15and21 between9/27; size45 is beyond those endpoints and must not be called interpolation.",
+    "tests": "Two-sided paired exact sign tests. Holm adjustment within each stated curve:four adjacent contrasts for training sizes9/15/21/27/45; six for frozen probe sizes9/15/21/27/45/63/81. These are exploratory families without an across-metric or across-source correction; no confirmatory claims from scanning many curves.",
+    "trend_limits": "Ten seeds per training size give exploratory precision. A few tested sizes cannot identify a precise threshold. Flat or uncertain results are retained. The scene partition remains fixed.",
+    "original_primary": "Retain the original inconclusive9/27 normalized size-by-objective comparison; new extension does not retrospectively replace it.",
+    "transparency": "Report all pilot sizes, seeds, metrics, undefined values, denominators and failed jobs. Do not remove sizes or select stopping based on favorable effects. If a hypothesis is selected using pilot results, test it on additional seeds with its exploratory origin stated.",
+    "training_patch_sizes": [
+      9,
+      15,
+      21,
+      27,
+      45
+    ],
+    "existing_conditions": {
+      "9": "p9_baseline",
+      "27": "p27_fixed"
+    },
+    "new_conditions": {
+      "15": "p15_fixed",
+      "21": "p21_fixed",
+      "45": "p45_fixed"
+    },
+    "bootstrap_draws": 10000,
+    "bootstrap_seed": 20261202
+  },
+  "resources": {
+    "training_workers": 4,
+    "shared_cpu_cores": 6,
+    "threads_per_worker": 2,
+    "worker_memory_gib": 4,
+    "analysis_backend": "cpu",
+    "analysis_threads": 2
+  },
+  "inputs": {
+    "source_run": "RESEARCH_ARCHIVE/vision_research_color/results/mps_revision_20261120",
+    "data_dir": "RESEARCH_ARCHIVE/vision_research_color/data",
+    "prepared_manifest_sha256": "9f807968d632436209651c503dedbf253c322023ee1af0a1cedd2753313fc1f2",
+    "code_base_commit": "62e92b1d771b92a6085a95c23d96707a14178f0a"
+  },
+  "scientific_source_sha256": {
+    "revision/__init__.py": "33e15a2f523715a65fecfd667c6130050473a36c061bec1ad2f6d10980ae11f9",
+    "revision/accelerator.py": "5747dfe679d42d5c1ff95a03a183b320fe8042d314f7f332e06d928020764039",
+    "revision/aggregate.py": "87ed716bdfb23825ed084d6afe26fd1aad3676f94d6c8dd331c4ae87d816795b",
+    "revision/analysis.py": "ab1346d5e3efee77fec371642705eb1df890fe8eab3ad16e5f93a231e2c2fed4",
+    "revision/build_queue.py": "923fd6ea2d44050620a5bda7aab971681c33ddcd5f0b1698d70de49f81fb7f92",
+    "revision/common.py": "bfee6b370e9394280a4fe72061253f6f060c54879dc1c424334f1eee682a3d7a",
+    "revision/data.py": "873d4eceac99ba0c029f3d0fa04fe84e4e0e65182b81344c96141a2f32be8c00",
+    "revision/daylight_limits.py": "3c63d5aaacb9a1511ff0a85294d963ec61893608d60049cf70f4c4e1ae58fc9c",
+    "revision/ecological_proxies.py": "b14e4bd802556b275e15f8131d317539e88e85f9f5792a208c47ff1f0d57b2e4",
+    "revision/evolution.py": "d0660793e04355a774d1b5a322eab31729ab4221aa6549b0713eebd99d1e3061",
+    "revision/experiments.py": "514d7863125b7a83a2030d11a0882e134d25734ff32dd5fad1d17c353db8225a",
+    "revision/illusions.py": "4e0950ee69cb777566b0a3c7dbba7092ffb6df6d7ea284feea74c6a9fdb9f06e",
+    "revision/legacy_metrics.py": "850b8649128a6e23e18be40d09601ee49e93caa3807c5efb9f42df1d6a21dfa1",
+    "revision/models.py": "1b7adb6c3d89e20cc0460a985ac920fae12ce65f5cc7dab481c7da108c479de2",
+    "revision/prepare_data.py": "dda2524d3351610ce3a0a3a88b0efd1e0ebc3ca94cad6fe8c6265ab02c580a4f",
+    "revision/queue.py": "0576b6f2f9db2abdf87488efe1c2e5903bed821074e2c88061024186aa2f127a",
+    "revision/resource_limits.py": "160e129168a7b56a3943faa03e11743f3b8a3f3041355753ea909dbd67c8448a",
+    "revision/spectral.py": "42f26870543f61968388c067c1cb550c2972389b90542a14754b2b4042540ea2"
+  },
+  "supersedes_training_plan": {
+    "path": "RESEARCH_ARCHIVE/nvidia/intermediate_scale_20261202/run/protocol.json",
+    "sha256": "f6845419826b55d65db4fab85768972e639046c35185e14b5cb8f19b3edc2bcc",
+    "reason": "User selected a staged multi-size pilot instead of immediate single-size 30-seed expansion. The original protocol and completed frozen-weight check are retained."
+  },
+  "followup_policy": {
+    "initial_authorized_scope": "Complete frozen probes and 30-job training pilot, validate and analyze before any broad expansion.",
+    "expansion_criterion": "Assess reproducibility, effect magnitude and uncertainty, task performance and whether shared-probe/support controls distinguish learned mechanisms from averaging. No p-value-driven stopping.",
+    "candidate_followup": "Focused30seedcurves and mechanism controls; fresh-seed confirmation if selecting a hypothesis based on the pilot; broad auxiliary replication only after reviewing relevance."
+  }
+}

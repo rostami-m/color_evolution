@@ -1,13 +1,7 @@
-# Revised manuscript
+# Publication source and PDFs
 
-The main document is `visionresearch-article.tex`, with the included `scale_diagnostics.tex`, shared bibliography, and seven vector figures. Six figures present data and geometry summaries; `illusion_guide.pdf` illustrates the actual stimulus inputs and measurement regions. `visionresearch-article.pdf` is the compiled review copy (line numbered body). These scientific sources and figures match the Overleaf revision.
+This directory mirrors the integrated manuscript and supplementary material for release `visionresearch-scale-mechanism-20261204` (0.3.0). Compile `visionresearch-article.tex` or `supplementary_material.tex` with Tectonic or LaTeX/BibTeX. The compiled PDFs are included.
 
-Compile from this directory with a TeX distribution supplying `elsarticle` and standard packages:
+Run `python scripts/reproduce.py --output generated` from the repository root to regenerate figures and tables. Run `python scripts/audit_integrated_paper.py` to check generated table provenance and publication source references. The source scenes and fitted checkpoints are not needed for these operations.
 
-```bash
-tectonic visionresearch-article.tex
-```
-
-Alternatively use `latexmk -pdf visionresearch-article.tex`. The class and required packages can be installed from the TeX distribution. Figure regeneration instructions are in the repository README. `REVISION_AUDIT.md` records scientific and implementation checks; the public release tag is `visionresearch-neuroscience-20261125`.
-
-The response letter and received reviewer/author correspondence remain in the author's Overleaf project; they are not part of this public code package.
+Private reviews, the response letter, and editorial correspondence are excluded from this public mirror. The full validation scope and reproduction levels are described in the root README and reproducibility documents.

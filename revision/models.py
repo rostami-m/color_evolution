@@ -31,11 +31,16 @@ class Geometry:
 
 class RevisionCNN(nn.Module):
     def __init__(self, geometry=Geometry(), k1=8, bottleneck=4,
-                 objective='classify', readout='base', b=1., dilation=1):
+                 objective='classify', readout='base', b=1., dilation=1,
+                 padding_mode='zeros'):
         super().__init__()
         self.geometry, self.center = geometry, geometry.center
         self.dilation, self.readout, self.objective = int(dilation), readout, objective
-        self.conv1 = nn.Conv2d(3, k1, 3, padding=dilation, dilation=dilation)
+        if padding_mode not in ('zeros', 'replicate'):
+            raise ValueError('Supported padding modes are zeros and replicate.')
+        self.padding_mode = padding_mode
+        self.conv1 = nn.Conv2d(3, k1, 3, padding=dilation, dilation=dilation,
+                               padding_mode=padding_mode)
         self.bottleneck = nn.Conv2d(k1, bottleneck, 1)
         self.act = nn.ReLU()
         if readout == 'learned_b':
@@ -86,7 +91,8 @@ def make_model(config, seed, objective='classify', readout=None):
     net = RevisionCNN(Geometry(config['patch_size'], config['patch_size']//3),
                       config.get('k1', 8), config.get('bottleneck', 4),
                       objective, readout or config.get('readout', 'base'),
-                      config.get('b', 1.), config.get('dilation', 1))
+                      config.get('b', 1.), config.get('dilation', 1),
+                      config.get('padding_mode', 'zeros'))
     assert all(p.device.type == 'cpu' for p in net.parameters())
     return net
 

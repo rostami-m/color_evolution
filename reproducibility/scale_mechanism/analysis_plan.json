@@ -1,0 +1,5625 @@
+{
+  "version": 1,
+  "bootstrap_draws": 10000,
+  "bootstrap_seed": 20261205,
+  "test": "two-sided exact paired sign test",
+  "adjustment": "Holm within each explicitly separate family",
+  "experimental_unit": "Paired training seed within partition; related partitions are never pooled.",
+  "missingness": "A contrast uses only seeds finite for every operand; zero differences are ties. Undefined tests retain family slots.",
+  "selection": "All completed outcomes retained, including negative R\u00b2, extreme predictions, and null calibration.",
+  "historical_primary": "Original 30-seed 9-to-27 normalized interaction remains historical and separate; never replaced or pooled.",
+  "functional_diagnostic": "Descriptive strict signed uniform cone responses: L*M<0 or S*(L+M)<0, without amplitude threshold; this is not a double-opponent cell classification. All spatial-frequency responses retained; no selected-frequency hypothesis test.",
+  "families": [
+    {
+      "id": "primary",
+      "purpose": "Training size and relative support: classifier functional response and amplitude-based weight count.",
+      "contrasts": [
+        {
+          "id": "S0/P1",
+          "partition": "S0",
+          "label": "S0_p45_d1 \u2212 S0_p9_d1: common9_local_BY",
+          "terms": [
+            {
+              "coefficient": 1,
+              "condition": "S0_p45_d1",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S0_p9_d1",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            }
+          ],
+          "seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            79
+          ],
+          "expected_direction": "positive"
+        },
+        {
+          "id": "S0/P2",
+          "partition": "S0",
+          "label": "S0_p45_d1 \u2212 S0_p9_d1: amplitude_opponent_count",
+          "terms": [
+            {
+              "coefficient": 1,
+              "condition": "S0_p45_d1",
+              "mode": "classify",
+              "metric": "amplitude_opponent_count"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S0_p9_d1",
+              "mode": "classify",
+              "metric": "amplitude_opponent_count"
+            }
+          ],
+          "seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            79
+          ],
+          "expected_direction": "negative"
+        },
+        {
+          "id": "S0/P3",
+          "partition": "S0",
+          "label": "S0_p45_d5 \u2212 S0_p45_d1: common9_local_BY",
+          "terms": [
+            {
+              "coefficient": 1,
+              "condition": "S0_p45_d5",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S0_p45_d1",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            }
+          ],
+          "seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            79
+          ],
+          "expected_direction": "negative"
+        },
+        {
+          "id": "S0/P4",
+          "partition": "S0",
+          "label": "S0_p45_d5 \u2212 S0_p45_d1: amplitude_opponent_count",
+          "terms": [
+            {
+              "coefficient": 1,
+              "condition": "S0_p45_d5",
+              "mode": "classify",
+              "metric": "amplitude_opponent_count"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S0_p45_d1",
+              "mode": "classify",
+              "metric": "amplitude_opponent_count"
+            }
+          ],
+          "seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            79
+          ],
+          "expected_direction": "positive"
+        },
+        {
+          "id": "S1/P1",
+          "partition": "S1",
+          "label": "S1_p45_d1 \u2212 S1_p9_d1: common9_local_BY",
+          "terms": [
+            {
+              "coefficient": 1,
+              "condition": "S1_p45_d1",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S1_p9_d1",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            }
+          ],
+          "seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            79
+          ],
+          "expected_direction": "positive"
+        },
+        {
+          "id": "S1/P2",
+          "partition": "S1",
+          "label": "S1_p45_d1 \u2212 S1_p9_d1: amplitude_opponent_count",
+          "terms": [
+            {
+              "coefficient": 1,
+              "condition": "S1_p45_d1",
+              "mode": "classify",
+              "metric": "amplitude_opponent_count"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S1_p9_d1",
+              "mode": "classify",
+              "metric": "amplitude_opponent_count"
+            }
+          ],
+          "seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            79
+          ],
+          "expected_direction": "negative"
+        },
+        {
+          "id": "S1/P3",
+          "partition": "S1",
+          "label": "S1_p45_d5 \u2212 S1_p45_d1: common9_local_BY",
+          "terms": [
+            {
+              "coefficient": 1,
+              "condition": "S1_p45_d5",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S1_p45_d1",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            }
+          ],
+          "seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            79
+          ],
+          "expected_direction": "negative"
+        },
+        {
+          "id": "S1/P4",
+          "partition": "S1",
+          "label": "S1_p45_d5 \u2212 S1_p45_d1: amplitude_opponent_count",
+          "terms": [
+            {
+              "coefficient": 1,
+              "condition": "S1_p45_d5",
+              "mode": "classify",
+              "metric": "amplitude_opponent_count"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S1_p45_d1",
+              "mode": "classify",
+              "metric": "amplitude_opponent_count"
+            }
+          ],
+          "seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            79
+          ],
+          "expected_direction": "positive"
+        },
+        {
+          "id": "S2/P1",
+          "partition": "S2",
+          "label": "S2_p45_d1 \u2212 S2_p9_d1: common9_local_BY",
+          "terms": [
+            {
+              "coefficient": 1,
+              "condition": "S2_p45_d1",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S2_p9_d1",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            }
+          ],
+          "seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            79
+          ],
+          "expected_direction": "positive"
+        },
+        {
+          "id": "S2/P2",
+          "partition": "S2",
+          "label": "S2_p45_d1 \u2212 S2_p9_d1: amplitude_opponent_count",
+          "terms": [
+            {
+              "coefficient": 1,
+              "condition": "S2_p45_d1",
+              "mode": "classify",
+              "metric": "amplitude_opponent_count"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S2_p9_d1",
+              "mode": "classify",
+              "metric": "amplitude_opponent_count"
+            }
+          ],
+          "seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            79
+          ],
+          "expected_direction": "negative"
+        },
+        {
+          "id": "S2/P3",
+          "partition": "S2",
+          "label": "S2_p45_d5 \u2212 S2_p45_d1: common9_local_BY",
+          "terms": [
+            {
+              "coefficient": 1,
+              "condition": "S2_p45_d5",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S2_p45_d1",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            }
+          ],
+          "seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            79
+          ],
+          "expected_direction": "negative"
+        },
+        {
+          "id": "S2/P4",
+          "partition": "S2",
+          "label": "S2_p45_d5 \u2212 S2_p45_d1: amplitude_opponent_count",
+          "terms": [
+            {
+              "coefficient": 1,
+              "condition": "S2_p45_d5",
+              "mode": "classify",
+              "metric": "amplitude_opponent_count"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S2_p45_d1",
+              "mode": "classify",
+              "metric": "amplitude_opponent_count"
+            }
+          ],
+          "seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            79
+          ],
+          "expected_direction": "positive"
+        },
+        {
+          "id": "S3/P1",
+          "partition": "S3",
+          "label": "S3_p45_d1 \u2212 S3_p9_d1: common9_local_BY",
+          "terms": [
+            {
+              "coefficient": 1,
+              "condition": "S3_p45_d1",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S3_p9_d1",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            }
+          ],
+          "seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            79
+          ],
+          "expected_direction": "positive"
+        },
+        {
+          "id": "S3/P2",
+          "partition": "S3",
+          "label": "S3_p45_d1 \u2212 S3_p9_d1: amplitude_opponent_count",
+          "terms": [
+            {
+              "coefficient": 1,
+              "condition": "S3_p45_d1",
+              "mode": "classify",
+              "metric": "amplitude_opponent_count"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S3_p9_d1",
+              "mode": "classify",
+              "metric": "amplitude_opponent_count"
+            }
+          ],
+          "seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            79
+          ],
+          "expected_direction": "negative"
+        },
+        {
+          "id": "S3/P3",
+          "partition": "S3",
+          "label": "S3_p45_d5 \u2212 S3_p45_d1: common9_local_BY",
+          "terms": [
+            {
+              "coefficient": 1,
+              "condition": "S3_p45_d5",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S3_p45_d1",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            }
+          ],
+          "seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            79
+          ],
+          "expected_direction": "negative"
+        },
+        {
+          "id": "S3/P4",
+          "partition": "S3",
+          "label": "S3_p45_d5 \u2212 S3_p45_d1: amplitude_opponent_count",
+          "terms": [
+            {
+              "coefficient": 1,
+              "condition": "S3_p45_d5",
+              "mode": "classify",
+              "metric": "amplitude_opponent_count"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S3_p45_d1",
+              "mode": "classify",
+              "metric": "amplitude_opponent_count"
+            }
+          ],
+          "seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            79
+          ],
+          "expected_direction": "positive"
+        }
+      ],
+      "family_size": 16
+    },
+    {
+      "id": "support27",
+      "purpose": "Support dependence at 27 pixels, separately from the primary 45-pixel test.",
+      "contrasts": [
+        {
+          "id": "S0/support27/common9_local_BY",
+          "partition": "S0",
+          "label": "27/d3 \u2212 27/d1: common9_local_BY",
+          "terms": [
+            {
+              "coefficient": 1,
+              "condition": "S0_p27_d3",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S0_p27_d1",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            }
+          ],
+          "seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            79
+          ],
+          "expected_direction": "unspecified"
+        },
+        {
+          "id": "S0/support27/amplitude_opponent_count",
+          "partition": "S0",
+          "label": "27/d3 \u2212 27/d1: amplitude_opponent_count",
+          "terms": [
+            {
+              "coefficient": 1,
+              "condition": "S0_p27_d3",
+              "mode": "classify",
+              "metric": "amplitude_opponent_count"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S0_p27_d1",
+              "mode": "classify",
+              "metric": "amplitude_opponent_count"
+            }
+          ],
+          "seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            79
+          ],
+          "expected_direction": "unspecified"
+        },
+        {
+          "id": "S1/support27/common9_local_BY",
+          "partition": "S1",
+          "label": "27/d3 \u2212 27/d1: common9_local_BY",
+          "terms": [
+            {
+              "coefficient": 1,
+              "condition": "S1_p27_d3",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S1_p27_d1",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            }
+          ],
+          "seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            79
+          ],
+          "expected_direction": "unspecified"
+        },
+        {
+          "id": "S1/support27/amplitude_opponent_count",
+          "partition": "S1",
+          "label": "27/d3 \u2212 27/d1: amplitude_opponent_count",
+          "terms": [
+            {
+              "coefficient": 1,
+              "condition": "S1_p27_d3",
+              "mode": "classify",
+              "metric": "amplitude_opponent_count"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S1_p27_d1",
+              "mode": "classify",
+              "metric": "amplitude_opponent_count"
+            }
+          ],
+          "seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            79
+          ],
+          "expected_direction": "unspecified"
+        },
+        {
+          "id": "S2/support27/common9_local_BY",
+          "partition": "S2",
+          "label": "27/d3 \u2212 27/d1: common9_local_BY",
+          "terms": [
+            {
+              "coefficient": 1,
+              "condition": "S2_p27_d3",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S2_p27_d1",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            }
+          ],
+          "seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            79
+          ],
+          "expected_direction": "unspecified"
+        },
+        {
+          "id": "S2/support27/amplitude_opponent_count",
+          "partition": "S2",
+          "label": "27/d3 \u2212 27/d1: amplitude_opponent_count",
+          "terms": [
+            {
+              "coefficient": 1,
+              "condition": "S2_p27_d3",
+              "mode": "classify",
+              "metric": "amplitude_opponent_count"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S2_p27_d1",
+              "mode": "classify",
+              "metric": "amplitude_opponent_count"
+            }
+          ],
+          "seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            79
+          ],
+          "expected_direction": "unspecified"
+        },
+        {
+          "id": "S3/support27/common9_local_BY",
+          "partition": "S3",
+          "label": "27/d3 \u2212 27/d1: common9_local_BY",
+          "terms": [
+            {
+              "coefficient": 1,
+              "condition": "S3_p27_d3",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S3_p27_d1",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            }
+          ],
+          "seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            79
+          ],
+          "expected_direction": "unspecified"
+        },
+        {
+          "id": "S3/support27/amplitude_opponent_count",
+          "partition": "S3",
+          "label": "27/d3 \u2212 27/d1: amplitude_opponent_count",
+          "terms": [
+            {
+              "coefficient": 1,
+              "condition": "S3_p27_d3",
+              "mode": "classify",
+              "metric": "amplitude_opponent_count"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S3_p27_d1",
+              "mode": "classify",
+              "metric": "amplitude_opponent_count"
+            }
+          ],
+          "seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            79
+          ],
+          "expected_direction": "unspecified"
+        }
+      ],
+      "family_size": 8
+    },
+    {
+      "id": "controls",
+      "purpose": "Classifier training-size change relative to each control objective.",
+      "contrasts": [
+        {
+          "id": "S0/classify_minus_untrained",
+          "partition": "S0",
+          "label": "Common-9 training change (45\u22129), classifier minus untrained",
+          "terms": [
+            {
+              "coefficient": 1,
+              "condition": "S0_p45_d1",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S0_p9_d1",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S0_p45_d1",
+              "mode": "untrained",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": 1,
+              "condition": "S0_p9_d1",
+              "mode": "untrained",
+              "metric": "common9_local_BY"
+            }
+          ],
+          "seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            79
+          ],
+          "expected_direction": "unspecified"
+        },
+        {
+          "id": "S0/classify_minus_regress",
+          "partition": "S0",
+          "label": "Common-9 training change (45\u22129), classifier minus regress",
+          "terms": [
+            {
+              "coefficient": 1,
+              "condition": "S0_p45_d1",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S0_p9_d1",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S0_p45_d1",
+              "mode": "regress",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": 1,
+              "condition": "S0_p9_d1",
+              "mode": "regress",
+              "metric": "common9_local_BY"
+            }
+          ],
+          "seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            79
+          ],
+          "expected_direction": "unspecified"
+        },
+        {
+          "id": "S0/classify_minus_shuffled",
+          "partition": "S0",
+          "label": "Common-9 training change (45\u22129), classifier minus shuffled",
+          "terms": [
+            {
+              "coefficient": 1,
+              "condition": "S0_p45_d1",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S0_p9_d1",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S0_p45_d1",
+              "mode": "shuffled",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": 1,
+              "condition": "S0_p9_d1",
+              "mode": "shuffled",
+              "metric": "common9_local_BY"
+            }
+          ],
+          "seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            79
+          ],
+          "expected_direction": "unspecified"
+        },
+        {
+          "id": "S1/classify_minus_untrained",
+          "partition": "S1",
+          "label": "Common-9 training change (45\u22129), classifier minus untrained",
+          "terms": [
+            {
+              "coefficient": 1,
+              "condition": "S1_p45_d1",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S1_p9_d1",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S1_p45_d1",
+              "mode": "untrained",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": 1,
+              "condition": "S1_p9_d1",
+              "mode": "untrained",
+              "metric": "common9_local_BY"
+            }
+          ],
+          "seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            79
+          ],
+          "expected_direction": "unspecified"
+        },
+        {
+          "id": "S1/classify_minus_regress",
+          "partition": "S1",
+          "label": "Common-9 training change (45\u22129), classifier minus regress",
+          "terms": [
+            {
+              "coefficient": 1,
+              "condition": "S1_p45_d1",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S1_p9_d1",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S1_p45_d1",
+              "mode": "regress",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": 1,
+              "condition": "S1_p9_d1",
+              "mode": "regress",
+              "metric": "common9_local_BY"
+            }
+          ],
+          "seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            79
+          ],
+          "expected_direction": "unspecified"
+        },
+        {
+          "id": "S1/classify_minus_shuffled",
+          "partition": "S1",
+          "label": "Common-9 training change (45\u22129), classifier minus shuffled",
+          "terms": [
+            {
+              "coefficient": 1,
+              "condition": "S1_p45_d1",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S1_p9_d1",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S1_p45_d1",
+              "mode": "shuffled",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": 1,
+              "condition": "S1_p9_d1",
+              "mode": "shuffled",
+              "metric": "common9_local_BY"
+            }
+          ],
+          "seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            79
+          ],
+          "expected_direction": "unspecified"
+        },
+        {
+          "id": "S2/classify_minus_untrained",
+          "partition": "S2",
+          "label": "Common-9 training change (45\u22129), classifier minus untrained",
+          "terms": [
+            {
+              "coefficient": 1,
+              "condition": "S2_p45_d1",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S2_p9_d1",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S2_p45_d1",
+              "mode": "untrained",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": 1,
+              "condition": "S2_p9_d1",
+              "mode": "untrained",
+              "metric": "common9_local_BY"
+            }
+          ],
+          "seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            79
+          ],
+          "expected_direction": "unspecified"
+        },
+        {
+          "id": "S2/classify_minus_regress",
+          "partition": "S2",
+          "label": "Common-9 training change (45\u22129), classifier minus regress",
+          "terms": [
+            {
+              "coefficient": 1,
+              "condition": "S2_p45_d1",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S2_p9_d1",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S2_p45_d1",
+              "mode": "regress",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": 1,
+              "condition": "S2_p9_d1",
+              "mode": "regress",
+              "metric": "common9_local_BY"
+            }
+          ],
+          "seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            79
+          ],
+          "expected_direction": "unspecified"
+        },
+        {
+          "id": "S2/classify_minus_shuffled",
+          "partition": "S2",
+          "label": "Common-9 training change (45\u22129), classifier minus shuffled",
+          "terms": [
+            {
+              "coefficient": 1,
+              "condition": "S2_p45_d1",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S2_p9_d1",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S2_p45_d1",
+              "mode": "shuffled",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": 1,
+              "condition": "S2_p9_d1",
+              "mode": "shuffled",
+              "metric": "common9_local_BY"
+            }
+          ],
+          "seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            79
+          ],
+          "expected_direction": "unspecified"
+        },
+        {
+          "id": "S3/classify_minus_untrained",
+          "partition": "S3",
+          "label": "Common-9 training change (45\u22129), classifier minus untrained",
+          "terms": [
+            {
+              "coefficient": 1,
+              "condition": "S3_p45_d1",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S3_p9_d1",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S3_p45_d1",
+              "mode": "untrained",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": 1,
+              "condition": "S3_p9_d1",
+              "mode": "untrained",
+              "metric": "common9_local_BY"
+            }
+          ],
+          "seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            79
+          ],
+          "expected_direction": "unspecified"
+        },
+        {
+          "id": "S3/classify_minus_regress",
+          "partition": "S3",
+          "label": "Common-9 training change (45\u22129), classifier minus regress",
+          "terms": [
+            {
+              "coefficient": 1,
+              "condition": "S3_p45_d1",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S3_p9_d1",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S3_p45_d1",
+              "mode": "regress",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": 1,
+              "condition": "S3_p9_d1",
+              "mode": "regress",
+              "metric": "common9_local_BY"
+            }
+          ],
+          "seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            79
+          ],
+          "expected_direction": "unspecified"
+        },
+        {
+          "id": "S3/classify_minus_shuffled",
+          "partition": "S3",
+          "label": "Common-9 training change (45\u22129), classifier minus shuffled",
+          "terms": [
+            {
+              "coefficient": 1,
+              "condition": "S3_p45_d1",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S3_p9_d1",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S3_p45_d1",
+              "mode": "shuffled",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": 1,
+              "condition": "S3_p9_d1",
+              "mode": "shuffled",
+              "metric": "common9_local_BY"
+            }
+          ],
+          "seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            79
+          ],
+          "expected_direction": "unspecified"
+        }
+      ],
+      "family_size": 12
+    },
+    {
+      "id": "normalized",
+      "purpose": "New 9-to-45 normalized objective interaction; distinct from the historical 9-to-27 primary.",
+      "contrasts": [
+        {
+          "id": "S0/normalized_objective_interaction",
+          "partition": "S0",
+          "label": "(Classifier\u2212regressor normalized fraction at 45) \u2212 (classifier\u2212regressor at 9)",
+          "terms": [
+            {
+              "coefficient": 1,
+              "condition": "S0_p45_d1",
+              "mode": "classify",
+              "metric": "normalized_threshold_fraction"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S0_p45_d1",
+              "mode": "regress",
+              "metric": "normalized_threshold_fraction"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S0_p9_d1",
+              "mode": "classify",
+              "metric": "normalized_threshold_fraction"
+            },
+            {
+              "coefficient": 1,
+              "condition": "S0_p9_d1",
+              "mode": "regress",
+              "metric": "normalized_threshold_fraction"
+            }
+          ],
+          "seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            79
+          ],
+          "expected_direction": "unspecified"
+        },
+        {
+          "id": "S1/normalized_objective_interaction",
+          "partition": "S1",
+          "label": "(Classifier\u2212regressor normalized fraction at 45) \u2212 (classifier\u2212regressor at 9)",
+          "terms": [
+            {
+              "coefficient": 1,
+              "condition": "S1_p45_d1",
+              "mode": "classify",
+              "metric": "normalized_threshold_fraction"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S1_p45_d1",
+              "mode": "regress",
+              "metric": "normalized_threshold_fraction"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S1_p9_d1",
+              "mode": "classify",
+              "metric": "normalized_threshold_fraction"
+            },
+            {
+              "coefficient": 1,
+              "condition": "S1_p9_d1",
+              "mode": "regress",
+              "metric": "normalized_threshold_fraction"
+            }
+          ],
+          "seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            79
+          ],
+          "expected_direction": "unspecified"
+        },
+        {
+          "id": "S2/normalized_objective_interaction",
+          "partition": "S2",
+          "label": "(Classifier\u2212regressor normalized fraction at 45) \u2212 (classifier\u2212regressor at 9)",
+          "terms": [
+            {
+              "coefficient": 1,
+              "condition": "S2_p45_d1",
+              "mode": "classify",
+              "metric": "normalized_threshold_fraction"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S2_p45_d1",
+              "mode": "regress",
+              "metric": "normalized_threshold_fraction"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S2_p9_d1",
+              "mode": "classify",
+              "metric": "normalized_threshold_fraction"
+            },
+            {
+              "coefficient": 1,
+              "condition": "S2_p9_d1",
+              "mode": "regress",
+              "metric": "normalized_threshold_fraction"
+            }
+          ],
+          "seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            79
+          ],
+          "expected_direction": "unspecified"
+        },
+        {
+          "id": "S3/normalized_objective_interaction",
+          "partition": "S3",
+          "label": "(Classifier\u2212regressor normalized fraction at 45) \u2212 (classifier\u2212regressor at 9)",
+          "terms": [
+            {
+              "coefficient": 1,
+              "condition": "S3_p45_d1",
+              "mode": "classify",
+              "metric": "normalized_threshold_fraction"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S3_p45_d1",
+              "mode": "regress",
+              "metric": "normalized_threshold_fraction"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S3_p9_d1",
+              "mode": "classify",
+              "metric": "normalized_threshold_fraction"
+            },
+            {
+              "coefficient": 1,
+              "condition": "S3_p9_d1",
+              "mode": "regress",
+              "metric": "normalized_threshold_fraction"
+            }
+          ],
+          "seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            79
+          ],
+          "expected_direction": "unspecified"
+        }
+      ],
+      "family_size": 4
+    },
+    {
+      "id": "factorial_two_way",
+      "purpose": "Support\u00d7padding and support\u00d7noise, equally marginalized over the other factor within seed.",
+      "contrasts": [
+        {
+          "id": "S0/p27/support_x_padding/common9_local_BY",
+          "partition": "S0",
+          "label": "At 27: support \u00d7 padding, common9_local_BY",
+          "terms": [
+            {
+              "coefficient": 0.5,
+              "condition": "S0_p27_d1",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": 0.5,
+              "condition": "S0_p27_d1_padzeros_noisecoarse",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": -0.5,
+              "condition": "S0_p27_d1_padreplicate_noiseiid",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": -0.5,
+              "condition": "S0_p27_d1_padreplicate_noisecoarse",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": -0.5,
+              "condition": "S0_p27_d3",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": -0.5,
+              "condition": "S0_p27_d3_padzeros_noisecoarse",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": 0.5,
+              "condition": "S0_p27_d3_padreplicate_noiseiid",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": 0.5,
+              "condition": "S0_p27_d3_padreplicate_noisecoarse",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            }
+          ],
+          "seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69
+          ],
+          "expected_direction": "unspecified"
+        },
+        {
+          "id": "S0/p27/support_x_noise/common9_local_BY",
+          "partition": "S0",
+          "label": "At 27: support \u00d7 noise, common9_local_BY",
+          "terms": [
+            {
+              "coefficient": 0.5,
+              "condition": "S0_p27_d1",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": -0.5,
+              "condition": "S0_p27_d1_padzeros_noisecoarse",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": 0.5,
+              "condition": "S0_p27_d1_padreplicate_noiseiid",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": -0.5,
+              "condition": "S0_p27_d1_padreplicate_noisecoarse",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": -0.5,
+              "condition": "S0_p27_d3",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": 0.5,
+              "condition": "S0_p27_d3_padzeros_noisecoarse",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": -0.5,
+              "condition": "S0_p27_d3_padreplicate_noiseiid",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": 0.5,
+              "condition": "S0_p27_d3_padreplicate_noisecoarse",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            }
+          ],
+          "seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69
+          ],
+          "expected_direction": "unspecified"
+        },
+        {
+          "id": "S0/p27/support_x_padding/amplitude_opponent_count",
+          "partition": "S0",
+          "label": "At 27: support \u00d7 padding, amplitude_opponent_count",
+          "terms": [
+            {
+              "coefficient": 0.5,
+              "condition": "S0_p27_d1",
+              "mode": "classify",
+              "metric": "amplitude_opponent_count"
+            },
+            {
+              "coefficient": 0.5,
+              "condition": "S0_p27_d1_padzeros_noisecoarse",
+              "mode": "classify",
+              "metric": "amplitude_opponent_count"
+            },
+            {
+              "coefficient": -0.5,
+              "condition": "S0_p27_d1_padreplicate_noiseiid",
+              "mode": "classify",
+              "metric": "amplitude_opponent_count"
+            },
+            {
+              "coefficient": -0.5,
+              "condition": "S0_p27_d1_padreplicate_noisecoarse",
+              "mode": "classify",
+              "metric": "amplitude_opponent_count"
+            },
+            {
+              "coefficient": -0.5,
+              "condition": "S0_p27_d3",
+              "mode": "classify",
+              "metric": "amplitude_opponent_count"
+            },
+            {
+              "coefficient": -0.5,
+              "condition": "S0_p27_d3_padzeros_noisecoarse",
+              "mode": "classify",
+              "metric": "amplitude_opponent_count"
+            },
+            {
+              "coefficient": 0.5,
+              "condition": "S0_p27_d3_padreplicate_noiseiid",
+              "mode": "classify",
+              "metric": "amplitude_opponent_count"
+            },
+            {
+              "coefficient": 0.5,
+              "condition": "S0_p27_d3_padreplicate_noisecoarse",
+              "mode": "classify",
+              "metric": "amplitude_opponent_count"
+            }
+          ],
+          "seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69
+          ],
+          "expected_direction": "unspecified"
+        },
+        {
+          "id": "S0/p27/support_x_noise/amplitude_opponent_count",
+          "partition": "S0",
+          "label": "At 27: support \u00d7 noise, amplitude_opponent_count",
+          "terms": [
+            {
+              "coefficient": 0.5,
+              "condition": "S0_p27_d1",
+              "mode": "classify",
+              "metric": "amplitude_opponent_count"
+            },
+            {
+              "coefficient": -0.5,
+              "condition": "S0_p27_d1_padzeros_noisecoarse",
+              "mode": "classify",
+              "metric": "amplitude_opponent_count"
+            },
+            {
+              "coefficient": 0.5,
+              "condition": "S0_p27_d1_padreplicate_noiseiid",
+              "mode": "classify",
+              "metric": "amplitude_opponent_count"
+            },
+            {
+              "coefficient": -0.5,
+              "condition": "S0_p27_d1_padreplicate_noisecoarse",
+              "mode": "classify",
+              "metric": "amplitude_opponent_count"
+            },
+            {
+              "coefficient": -0.5,
+              "condition": "S0_p27_d3",
+              "mode": "classify",
+              "metric": "amplitude_opponent_count"
+            },
+            {
+              "coefficient": 0.5,
+              "condition": "S0_p27_d3_padzeros_noisecoarse",
+              "mode": "classify",
+              "metric": "amplitude_opponent_count"
+            },
+            {
+              "coefficient": -0.5,
+              "condition": "S0_p27_d3_padreplicate_noiseiid",
+              "mode": "classify",
+              "metric": "amplitude_opponent_count"
+            },
+            {
+              "coefficient": 0.5,
+              "condition": "S0_p27_d3_padreplicate_noisecoarse",
+              "mode": "classify",
+              "metric": "amplitude_opponent_count"
+            }
+          ],
+          "seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69
+          ],
+          "expected_direction": "unspecified"
+        },
+        {
+          "id": "S0/p45/support_x_padding/common9_local_BY",
+          "partition": "S0",
+          "label": "At 45: support \u00d7 padding, common9_local_BY",
+          "terms": [
+            {
+              "coefficient": 0.5,
+              "condition": "S0_p45_d1",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": 0.5,
+              "condition": "S0_p45_d1_padzeros_noisecoarse",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": -0.5,
+              "condition": "S0_p45_d1_padreplicate_noiseiid",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": -0.5,
+              "condition": "S0_p45_d1_padreplicate_noisecoarse",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": -0.5,
+              "condition": "S0_p45_d5",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": -0.5,
+              "condition": "S0_p45_d5_padzeros_noisecoarse",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": 0.5,
+              "condition": "S0_p45_d5_padreplicate_noiseiid",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": 0.5,
+              "condition": "S0_p45_d5_padreplicate_noisecoarse",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            }
+          ],
+          "seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69
+          ],
+          "expected_direction": "unspecified"
+        },
+        {
+          "id": "S0/p45/support_x_noise/common9_local_BY",
+          "partition": "S0",
+          "label": "At 45: support \u00d7 noise, common9_local_BY",
+          "terms": [
+            {
+              "coefficient": 0.5,
+              "condition": "S0_p45_d1",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": -0.5,
+              "condition": "S0_p45_d1_padzeros_noisecoarse",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": 0.5,
+              "condition": "S0_p45_d1_padreplicate_noiseiid",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": -0.5,
+              "condition": "S0_p45_d1_padreplicate_noisecoarse",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": -0.5,
+              "condition": "S0_p45_d5",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": 0.5,
+              "condition": "S0_p45_d5_padzeros_noisecoarse",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": -0.5,
+              "condition": "S0_p45_d5_padreplicate_noiseiid",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": 0.5,
+              "condition": "S0_p45_d5_padreplicate_noisecoarse",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            }
+          ],
+          "seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69
+          ],
+          "expected_direction": "unspecified"
+        },
+        {
+          "id": "S0/p45/support_x_padding/amplitude_opponent_count",
+          "partition": "S0",
+          "label": "At 45: support \u00d7 padding, amplitude_opponent_count",
+          "terms": [
+            {
+              "coefficient": 0.5,
+              "condition": "S0_p45_d1",
+              "mode": "classify",
+              "metric": "amplitude_opponent_count"
+            },
+            {
+              "coefficient": 0.5,
+              "condition": "S0_p45_d1_padzeros_noisecoarse",
+              "mode": "classify",
+              "metric": "amplitude_opponent_count"
+            },
+            {
+              "coefficient": -0.5,
+              "condition": "S0_p45_d1_padreplicate_noiseiid",
+              "mode": "classify",
+              "metric": "amplitude_opponent_count"
+            },
+            {
+              "coefficient": -0.5,
+              "condition": "S0_p45_d1_padreplicate_noisecoarse",
+              "mode": "classify",
+              "metric": "amplitude_opponent_count"
+            },
+            {
+              "coefficient": -0.5,
+              "condition": "S0_p45_d5",
+              "mode": "classify",
+              "metric": "amplitude_opponent_count"
+            },
+            {
+              "coefficient": -0.5,
+              "condition": "S0_p45_d5_padzeros_noisecoarse",
+              "mode": "classify",
+              "metric": "amplitude_opponent_count"
+            },
+            {
+              "coefficient": 0.5,
+              "condition": "S0_p45_d5_padreplicate_noiseiid",
+              "mode": "classify",
+              "metric": "amplitude_opponent_count"
+            },
+            {
+              "coefficient": 0.5,
+              "condition": "S0_p45_d5_padreplicate_noisecoarse",
+              "mode": "classify",
+              "metric": "amplitude_opponent_count"
+            }
+          ],
+          "seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69
+          ],
+          "expected_direction": "unspecified"
+        },
+        {
+          "id": "S0/p45/support_x_noise/amplitude_opponent_count",
+          "partition": "S0",
+          "label": "At 45: support \u00d7 noise, amplitude_opponent_count",
+          "terms": [
+            {
+              "coefficient": 0.5,
+              "condition": "S0_p45_d1",
+              "mode": "classify",
+              "metric": "amplitude_opponent_count"
+            },
+            {
+              "coefficient": -0.5,
+              "condition": "S0_p45_d1_padzeros_noisecoarse",
+              "mode": "classify",
+              "metric": "amplitude_opponent_count"
+            },
+            {
+              "coefficient": 0.5,
+              "condition": "S0_p45_d1_padreplicate_noiseiid",
+              "mode": "classify",
+              "metric": "amplitude_opponent_count"
+            },
+            {
+              "coefficient": -0.5,
+              "condition": "S0_p45_d1_padreplicate_noisecoarse",
+              "mode": "classify",
+              "metric": "amplitude_opponent_count"
+            },
+            {
+              "coefficient": -0.5,
+              "condition": "S0_p45_d5",
+              "mode": "classify",
+              "metric": "amplitude_opponent_count"
+            },
+            {
+              "coefficient": 0.5,
+              "condition": "S0_p45_d5_padzeros_noisecoarse",
+              "mode": "classify",
+              "metric": "amplitude_opponent_count"
+            },
+            {
+              "coefficient": -0.5,
+              "condition": "S0_p45_d5_padreplicate_noiseiid",
+              "mode": "classify",
+              "metric": "amplitude_opponent_count"
+            },
+            {
+              "coefficient": 0.5,
+              "condition": "S0_p45_d5_padreplicate_noisecoarse",
+              "mode": "classify",
+              "metric": "amplitude_opponent_count"
+            }
+          ],
+          "seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69
+          ],
+          "expected_direction": "unspecified"
+        },
+        {
+          "id": "S2/p27/support_x_padding/common9_local_BY",
+          "partition": "S2",
+          "label": "At 27: support \u00d7 padding, common9_local_BY",
+          "terms": [
+            {
+              "coefficient": 0.5,
+              "condition": "S2_p27_d1",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": 0.5,
+              "condition": "S2_p27_d1_padzeros_noisecoarse",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": -0.5,
+              "condition": "S2_p27_d1_padreplicate_noiseiid",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": -0.5,
+              "condition": "S2_p27_d1_padreplicate_noisecoarse",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": -0.5,
+              "condition": "S2_p27_d3",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": -0.5,
+              "condition": "S2_p27_d3_padzeros_noisecoarse",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": 0.5,
+              "condition": "S2_p27_d3_padreplicate_noiseiid",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": 0.5,
+              "condition": "S2_p27_d3_padreplicate_noisecoarse",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            }
+          ],
+          "seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69
+          ],
+          "expected_direction": "unspecified"
+        },
+        {
+          "id": "S2/p27/support_x_noise/common9_local_BY",
+          "partition": "S2",
+          "label": "At 27: support \u00d7 noise, common9_local_BY",
+          "terms": [
+            {
+              "coefficient": 0.5,
+              "condition": "S2_p27_d1",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": -0.5,
+              "condition": "S2_p27_d1_padzeros_noisecoarse",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": 0.5,
+              "condition": "S2_p27_d1_padreplicate_noiseiid",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": -0.5,
+              "condition": "S2_p27_d1_padreplicate_noisecoarse",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": -0.5,
+              "condition": "S2_p27_d3",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": 0.5,
+              "condition": "S2_p27_d3_padzeros_noisecoarse",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": -0.5,
+              "condition": "S2_p27_d3_padreplicate_noiseiid",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": 0.5,
+              "condition": "S2_p27_d3_padreplicate_noisecoarse",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            }
+          ],
+          "seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69
+          ],
+          "expected_direction": "unspecified"
+        },
+        {
+          "id": "S2/p27/support_x_padding/amplitude_opponent_count",
+          "partition": "S2",
+          "label": "At 27: support \u00d7 padding, amplitude_opponent_count",
+          "terms": [
+            {
+              "coefficient": 0.5,
+              "condition": "S2_p27_d1",
+              "mode": "classify",
+              "metric": "amplitude_opponent_count"
+            },
+            {
+              "coefficient": 0.5,
+              "condition": "S2_p27_d1_padzeros_noisecoarse",
+              "mode": "classify",
+              "metric": "amplitude_opponent_count"
+            },
+            {
+              "coefficient": -0.5,
+              "condition": "S2_p27_d1_padreplicate_noiseiid",
+              "mode": "classify",
+              "metric": "amplitude_opponent_count"
+            },
+            {
+              "coefficient": -0.5,
+              "condition": "S2_p27_d1_padreplicate_noisecoarse",
+              "mode": "classify",
+              "metric": "amplitude_opponent_count"
+            },
+            {
+              "coefficient": -0.5,
+              "condition": "S2_p27_d3",
+              "mode": "classify",
+              "metric": "amplitude_opponent_count"
+            },
+            {
+              "coefficient": -0.5,
+              "condition": "S2_p27_d3_padzeros_noisecoarse",
+              "mode": "classify",
+              "metric": "amplitude_opponent_count"
+            },
+            {
+              "coefficient": 0.5,
+              "condition": "S2_p27_d3_padreplicate_noiseiid",
+              "mode": "classify",
+              "metric": "amplitude_opponent_count"
+            },
+            {
+              "coefficient": 0.5,
+              "condition": "S2_p27_d3_padreplicate_noisecoarse",
+              "mode": "classify",
+              "metric": "amplitude_opponent_count"
+            }
+          ],
+          "seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69
+          ],
+          "expected_direction": "unspecified"
+        },
+        {
+          "id": "S2/p27/support_x_noise/amplitude_opponent_count",
+          "partition": "S2",
+          "label": "At 27: support \u00d7 noise, amplitude_opponent_count",
+          "terms": [
+            {
+              "coefficient": 0.5,
+              "condition": "S2_p27_d1",
+              "mode": "classify",
+              "metric": "amplitude_opponent_count"
+            },
+            {
+              "coefficient": -0.5,
+              "condition": "S2_p27_d1_padzeros_noisecoarse",
+              "mode": "classify",
+              "metric": "amplitude_opponent_count"
+            },
+            {
+              "coefficient": 0.5,
+              "condition": "S2_p27_d1_padreplicate_noiseiid",
+              "mode": "classify",
+              "metric": "amplitude_opponent_count"
+            },
+            {
+              "coefficient": -0.5,
+              "condition": "S2_p27_d1_padreplicate_noisecoarse",
+              "mode": "classify",
+              "metric": "amplitude_opponent_count"
+            },
+            {
+              "coefficient": -0.5,
+              "condition": "S2_p27_d3",
+              "mode": "classify",
+              "metric": "amplitude_opponent_count"
+            },
+            {
+              "coefficient": 0.5,
+              "condition": "S2_p27_d3_padzeros_noisecoarse",
+              "mode": "classify",
+              "metric": "amplitude_opponent_count"
+            },
+            {
+              "coefficient": -0.5,
+              "condition": "S2_p27_d3_padreplicate_noiseiid",
+              "mode": "classify",
+              "metric": "amplitude_opponent_count"
+            },
+            {
+              "coefficient": 0.5,
+              "condition": "S2_p27_d3_padreplicate_noisecoarse",
+              "mode": "classify",
+              "metric": "amplitude_opponent_count"
+            }
+          ],
+          "seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69
+          ],
+          "expected_direction": "unspecified"
+        },
+        {
+          "id": "S2/p45/support_x_padding/common9_local_BY",
+          "partition": "S2",
+          "label": "At 45: support \u00d7 padding, common9_local_BY",
+          "terms": [
+            {
+              "coefficient": 0.5,
+              "condition": "S2_p45_d1",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": 0.5,
+              "condition": "S2_p45_d1_padzeros_noisecoarse",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": -0.5,
+              "condition": "S2_p45_d1_padreplicate_noiseiid",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": -0.5,
+              "condition": "S2_p45_d1_padreplicate_noisecoarse",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": -0.5,
+              "condition": "S2_p45_d5",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": -0.5,
+              "condition": "S2_p45_d5_padzeros_noisecoarse",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": 0.5,
+              "condition": "S2_p45_d5_padreplicate_noiseiid",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": 0.5,
+              "condition": "S2_p45_d5_padreplicate_noisecoarse",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            }
+          ],
+          "seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69
+          ],
+          "expected_direction": "unspecified"
+        },
+        {
+          "id": "S2/p45/support_x_noise/common9_local_BY",
+          "partition": "S2",
+          "label": "At 45: support \u00d7 noise, common9_local_BY",
+          "terms": [
+            {
+              "coefficient": 0.5,
+              "condition": "S2_p45_d1",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": -0.5,
+              "condition": "S2_p45_d1_padzeros_noisecoarse",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": 0.5,
+              "condition": "S2_p45_d1_padreplicate_noiseiid",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": -0.5,
+              "condition": "S2_p45_d1_padreplicate_noisecoarse",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": -0.5,
+              "condition": "S2_p45_d5",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": 0.5,
+              "condition": "S2_p45_d5_padzeros_noisecoarse",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": -0.5,
+              "condition": "S2_p45_d5_padreplicate_noiseiid",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": 0.5,
+              "condition": "S2_p45_d5_padreplicate_noisecoarse",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            }
+          ],
+          "seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69
+          ],
+          "expected_direction": "unspecified"
+        },
+        {
+          "id": "S2/p45/support_x_padding/amplitude_opponent_count",
+          "partition": "S2",
+          "label": "At 45: support \u00d7 padding, amplitude_opponent_count",
+          "terms": [
+            {
+              "coefficient": 0.5,
+              "condition": "S2_p45_d1",
+              "mode": "classify",
+              "metric": "amplitude_opponent_count"
+            },
+            {
+              "coefficient": 0.5,
+              "condition": "S2_p45_d1_padzeros_noisecoarse",
+              "mode": "classify",
+              "metric": "amplitude_opponent_count"
+            },
+            {
+              "coefficient": -0.5,
+              "condition": "S2_p45_d1_padreplicate_noiseiid",
+              "mode": "classify",
+              "metric": "amplitude_opponent_count"
+            },
+            {
+              "coefficient": -0.5,
+              "condition": "S2_p45_d1_padreplicate_noisecoarse",
+              "mode": "classify",
+              "metric": "amplitude_opponent_count"
+            },
+            {
+              "coefficient": -0.5,
+              "condition": "S2_p45_d5",
+              "mode": "classify",
+              "metric": "amplitude_opponent_count"
+            },
+            {
+              "coefficient": -0.5,
+              "condition": "S2_p45_d5_padzeros_noisecoarse",
+              "mode": "classify",
+              "metric": "amplitude_opponent_count"
+            },
+            {
+              "coefficient": 0.5,
+              "condition": "S2_p45_d5_padreplicate_noiseiid",
+              "mode": "classify",
+              "metric": "amplitude_opponent_count"
+            },
+            {
+              "coefficient": 0.5,
+              "condition": "S2_p45_d5_padreplicate_noisecoarse",
+              "mode": "classify",
+              "metric": "amplitude_opponent_count"
+            }
+          ],
+          "seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69
+          ],
+          "expected_direction": "unspecified"
+        },
+        {
+          "id": "S2/p45/support_x_noise/amplitude_opponent_count",
+          "partition": "S2",
+          "label": "At 45: support \u00d7 noise, amplitude_opponent_count",
+          "terms": [
+            {
+              "coefficient": 0.5,
+              "condition": "S2_p45_d1",
+              "mode": "classify",
+              "metric": "amplitude_opponent_count"
+            },
+            {
+              "coefficient": -0.5,
+              "condition": "S2_p45_d1_padzeros_noisecoarse",
+              "mode": "classify",
+              "metric": "amplitude_opponent_count"
+            },
+            {
+              "coefficient": 0.5,
+              "condition": "S2_p45_d1_padreplicate_noiseiid",
+              "mode": "classify",
+              "metric": "amplitude_opponent_count"
+            },
+            {
+              "coefficient": -0.5,
+              "condition": "S2_p45_d1_padreplicate_noisecoarse",
+              "mode": "classify",
+              "metric": "amplitude_opponent_count"
+            },
+            {
+              "coefficient": -0.5,
+              "condition": "S2_p45_d5",
+              "mode": "classify",
+              "metric": "amplitude_opponent_count"
+            },
+            {
+              "coefficient": 0.5,
+              "condition": "S2_p45_d5_padzeros_noisecoarse",
+              "mode": "classify",
+              "metric": "amplitude_opponent_count"
+            },
+            {
+              "coefficient": -0.5,
+              "condition": "S2_p45_d5_padreplicate_noiseiid",
+              "mode": "classify",
+              "metric": "amplitude_opponent_count"
+            },
+            {
+              "coefficient": 0.5,
+              "condition": "S2_p45_d5_padreplicate_noisecoarse",
+              "mode": "classify",
+              "metric": "amplitude_opponent_count"
+            }
+          ],
+          "seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69
+          ],
+          "expected_direction": "unspecified"
+        }
+      ],
+      "family_size": 16
+    },
+    {
+      "id": "factorial_three_way",
+      "purpose": "Secondary support\u00d7padding\u00d7noise interactions.",
+      "contrasts": [
+        {
+          "id": "S0/p27/support_x_padding_noise/common9_local_BY",
+          "partition": "S0",
+          "label": "At 27: support \u00d7 padding_noise, common9_local_BY",
+          "terms": [
+            {
+              "coefficient": -1,
+              "condition": "S0_p27_d1",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": 1,
+              "condition": "S0_p27_d1_padzeros_noisecoarse",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": 1,
+              "condition": "S0_p27_d1_padreplicate_noiseiid",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S0_p27_d1_padreplicate_noisecoarse",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": 1,
+              "condition": "S0_p27_d3",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S0_p27_d3_padzeros_noisecoarse",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S0_p27_d3_padreplicate_noiseiid",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": 1,
+              "condition": "S0_p27_d3_padreplicate_noisecoarse",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            }
+          ],
+          "seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69
+          ],
+          "expected_direction": "unspecified"
+        },
+        {
+          "id": "S0/p27/support_x_padding_noise/amplitude_opponent_count",
+          "partition": "S0",
+          "label": "At 27: support \u00d7 padding_noise, amplitude_opponent_count",
+          "terms": [
+            {
+              "coefficient": -1,
+              "condition": "S0_p27_d1",
+              "mode": "classify",
+              "metric": "amplitude_opponent_count"
+            },
+            {
+              "coefficient": 1,
+              "condition": "S0_p27_d1_padzeros_noisecoarse",
+              "mode": "classify",
+              "metric": "amplitude_opponent_count"
+            },
+            {
+              "coefficient": 1,
+              "condition": "S0_p27_d1_padreplicate_noiseiid",
+              "mode": "classify",
+              "metric": "amplitude_opponent_count"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S0_p27_d1_padreplicate_noisecoarse",
+              "mode": "classify",
+              "metric": "amplitude_opponent_count"
+            },
+            {
+              "coefficient": 1,
+              "condition": "S0_p27_d3",
+              "mode": "classify",
+              "metric": "amplitude_opponent_count"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S0_p27_d3_padzeros_noisecoarse",
+              "mode": "classify",
+              "metric": "amplitude_opponent_count"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S0_p27_d3_padreplicate_noiseiid",
+              "mode": "classify",
+              "metric": "amplitude_opponent_count"
+            },
+            {
+              "coefficient": 1,
+              "condition": "S0_p27_d3_padreplicate_noisecoarse",
+              "mode": "classify",
+              "metric": "amplitude_opponent_count"
+            }
+          ],
+          "seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69
+          ],
+          "expected_direction": "unspecified"
+        },
+        {
+          "id": "S0/p45/support_x_padding_noise/common9_local_BY",
+          "partition": "S0",
+          "label": "At 45: support \u00d7 padding_noise, common9_local_BY",
+          "terms": [
+            {
+              "coefficient": -1,
+              "condition": "S0_p45_d1",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": 1,
+              "condition": "S0_p45_d1_padzeros_noisecoarse",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": 1,
+              "condition": "S0_p45_d1_padreplicate_noiseiid",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S0_p45_d1_padreplicate_noisecoarse",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": 1,
+              "condition": "S0_p45_d5",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S0_p45_d5_padzeros_noisecoarse",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S0_p45_d5_padreplicate_noiseiid",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": 1,
+              "condition": "S0_p45_d5_padreplicate_noisecoarse",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            }
+          ],
+          "seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69
+          ],
+          "expected_direction": "unspecified"
+        },
+        {
+          "id": "S0/p45/support_x_padding_noise/amplitude_opponent_count",
+          "partition": "S0",
+          "label": "At 45: support \u00d7 padding_noise, amplitude_opponent_count",
+          "terms": [
+            {
+              "coefficient": -1,
+              "condition": "S0_p45_d1",
+              "mode": "classify",
+              "metric": "amplitude_opponent_count"
+            },
+            {
+              "coefficient": 1,
+              "condition": "S0_p45_d1_padzeros_noisecoarse",
+              "mode": "classify",
+              "metric": "amplitude_opponent_count"
+            },
+            {
+              "coefficient": 1,
+              "condition": "S0_p45_d1_padreplicate_noiseiid",
+              "mode": "classify",
+              "metric": "amplitude_opponent_count"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S0_p45_d1_padreplicate_noisecoarse",
+              "mode": "classify",
+              "metric": "amplitude_opponent_count"
+            },
+            {
+              "coefficient": 1,
+              "condition": "S0_p45_d5",
+              "mode": "classify",
+              "metric": "amplitude_opponent_count"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S0_p45_d5_padzeros_noisecoarse",
+              "mode": "classify",
+              "metric": "amplitude_opponent_count"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S0_p45_d5_padreplicate_noiseiid",
+              "mode": "classify",
+              "metric": "amplitude_opponent_count"
+            },
+            {
+              "coefficient": 1,
+              "condition": "S0_p45_d5_padreplicate_noisecoarse",
+              "mode": "classify",
+              "metric": "amplitude_opponent_count"
+            }
+          ],
+          "seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69
+          ],
+          "expected_direction": "unspecified"
+        },
+        {
+          "id": "S2/p27/support_x_padding_noise/common9_local_BY",
+          "partition": "S2",
+          "label": "At 27: support \u00d7 padding_noise, common9_local_BY",
+          "terms": [
+            {
+              "coefficient": -1,
+              "condition": "S2_p27_d1",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": 1,
+              "condition": "S2_p27_d1_padzeros_noisecoarse",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": 1,
+              "condition": "S2_p27_d1_padreplicate_noiseiid",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S2_p27_d1_padreplicate_noisecoarse",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": 1,
+              "condition": "S2_p27_d3",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S2_p27_d3_padzeros_noisecoarse",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S2_p27_d3_padreplicate_noiseiid",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": 1,
+              "condition": "S2_p27_d3_padreplicate_noisecoarse",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            }
+          ],
+          "seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69
+          ],
+          "expected_direction": "unspecified"
+        },
+        {
+          "id": "S2/p27/support_x_padding_noise/amplitude_opponent_count",
+          "partition": "S2",
+          "label": "At 27: support \u00d7 padding_noise, amplitude_opponent_count",
+          "terms": [
+            {
+              "coefficient": -1,
+              "condition": "S2_p27_d1",
+              "mode": "classify",
+              "metric": "amplitude_opponent_count"
+            },
+            {
+              "coefficient": 1,
+              "condition": "S2_p27_d1_padzeros_noisecoarse",
+              "mode": "classify",
+              "metric": "amplitude_opponent_count"
+            },
+            {
+              "coefficient": 1,
+              "condition": "S2_p27_d1_padreplicate_noiseiid",
+              "mode": "classify",
+              "metric": "amplitude_opponent_count"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S2_p27_d1_padreplicate_noisecoarse",
+              "mode": "classify",
+              "metric": "amplitude_opponent_count"
+            },
+            {
+              "coefficient": 1,
+              "condition": "S2_p27_d3",
+              "mode": "classify",
+              "metric": "amplitude_opponent_count"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S2_p27_d3_padzeros_noisecoarse",
+              "mode": "classify",
+              "metric": "amplitude_opponent_count"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S2_p27_d3_padreplicate_noiseiid",
+              "mode": "classify",
+              "metric": "amplitude_opponent_count"
+            },
+            {
+              "coefficient": 1,
+              "condition": "S2_p27_d3_padreplicate_noisecoarse",
+              "mode": "classify",
+              "metric": "amplitude_opponent_count"
+            }
+          ],
+          "seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69
+          ],
+          "expected_direction": "unspecified"
+        },
+        {
+          "id": "S2/p45/support_x_padding_noise/common9_local_BY",
+          "partition": "S2",
+          "label": "At 45: support \u00d7 padding_noise, common9_local_BY",
+          "terms": [
+            {
+              "coefficient": -1,
+              "condition": "S2_p45_d1",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": 1,
+              "condition": "S2_p45_d1_padzeros_noisecoarse",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": 1,
+              "condition": "S2_p45_d1_padreplicate_noiseiid",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S2_p45_d1_padreplicate_noisecoarse",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": 1,
+              "condition": "S2_p45_d5",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S2_p45_d5_padzeros_noisecoarse",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S2_p45_d5_padreplicate_noiseiid",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": 1,
+              "condition": "S2_p45_d5_padreplicate_noisecoarse",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            }
+          ],
+          "seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69
+          ],
+          "expected_direction": "unspecified"
+        },
+        {
+          "id": "S2/p45/support_x_padding_noise/amplitude_opponent_count",
+          "partition": "S2",
+          "label": "At 45: support \u00d7 padding_noise, amplitude_opponent_count",
+          "terms": [
+            {
+              "coefficient": -1,
+              "condition": "S2_p45_d1",
+              "mode": "classify",
+              "metric": "amplitude_opponent_count"
+            },
+            {
+              "coefficient": 1,
+              "condition": "S2_p45_d1_padzeros_noisecoarse",
+              "mode": "classify",
+              "metric": "amplitude_opponent_count"
+            },
+            {
+              "coefficient": 1,
+              "condition": "S2_p45_d1_padreplicate_noiseiid",
+              "mode": "classify",
+              "metric": "amplitude_opponent_count"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S2_p45_d1_padreplicate_noisecoarse",
+              "mode": "classify",
+              "metric": "amplitude_opponent_count"
+            },
+            {
+              "coefficient": 1,
+              "condition": "S2_p45_d5",
+              "mode": "classify",
+              "metric": "amplitude_opponent_count"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S2_p45_d5_padzeros_noisecoarse",
+              "mode": "classify",
+              "metric": "amplitude_opponent_count"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S2_p45_d5_padreplicate_noiseiid",
+              "mode": "classify",
+              "metric": "amplitude_opponent_count"
+            },
+            {
+              "coefficient": 1,
+              "condition": "S2_p45_d5_padreplicate_noisecoarse",
+              "mode": "classify",
+              "metric": "amplitude_opponent_count"
+            }
+          ],
+          "seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69
+          ],
+          "expected_direction": "unspecified"
+        }
+      ],
+      "family_size": 8
+    },
+    {
+      "id": "readout",
+      "purpose": "Change in global-minus-local common-9 BY response caused by training with an alternative readout.",
+      "contrasts": [
+        {
+          "id": "S0/p9/center_only_readout",
+          "partition": "S0",
+          "label": "center_only\u2212base, global\u2212local common9 BY at training size 9",
+          "terms": [
+            {
+              "coefficient": 1,
+              "condition": "S0_p9_d1_readout_center_only",
+              "mode": "classify",
+              "metric": "common9_global_BY"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S0_p9_d1_readout_center_only",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S0_p9_d1",
+              "mode": "classify",
+              "metric": "common9_global_BY"
+            },
+            {
+              "coefficient": 1,
+              "condition": "S0_p9_d1",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            }
+          ],
+          "seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69
+          ],
+          "expected_direction": "unspecified"
+        },
+        {
+          "id": "S0/p9/learned_b_readout",
+          "partition": "S0",
+          "label": "learned_b\u2212base, global\u2212local common9 BY at training size 9",
+          "terms": [
+            {
+              "coefficient": 1,
+              "condition": "S0_p9_d1_readout_learned_b",
+              "mode": "classify",
+              "metric": "common9_global_BY"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S0_p9_d1_readout_learned_b",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S0_p9_d1",
+              "mode": "classify",
+              "metric": "common9_global_BY"
+            },
+            {
+              "coefficient": 1,
+              "condition": "S0_p9_d1",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            }
+          ],
+          "seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69
+          ],
+          "expected_direction": "unspecified"
+        },
+        {
+          "id": "S0/p15/center_only_readout",
+          "partition": "S0",
+          "label": "center_only\u2212base, global\u2212local common9 BY at training size 15",
+          "terms": [
+            {
+              "coefficient": 1,
+              "condition": "S0_p15_d1_readout_center_only",
+              "mode": "classify",
+              "metric": "common9_global_BY"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S0_p15_d1_readout_center_only",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S0_p15_d1",
+              "mode": "classify",
+              "metric": "common9_global_BY"
+            },
+            {
+              "coefficient": 1,
+              "condition": "S0_p15_d1",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            }
+          ],
+          "seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69
+          ],
+          "expected_direction": "unspecified"
+        },
+        {
+          "id": "S0/p15/learned_b_readout",
+          "partition": "S0",
+          "label": "learned_b\u2212base, global\u2212local common9 BY at training size 15",
+          "terms": [
+            {
+              "coefficient": 1,
+              "condition": "S0_p15_d1_readout_learned_b",
+              "mode": "classify",
+              "metric": "common9_global_BY"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S0_p15_d1_readout_learned_b",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S0_p15_d1",
+              "mode": "classify",
+              "metric": "common9_global_BY"
+            },
+            {
+              "coefficient": 1,
+              "condition": "S0_p15_d1",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            }
+          ],
+          "seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69
+          ],
+          "expected_direction": "unspecified"
+        },
+        {
+          "id": "S0/p21/center_only_readout",
+          "partition": "S0",
+          "label": "center_only\u2212base, global\u2212local common9 BY at training size 21",
+          "terms": [
+            {
+              "coefficient": 1,
+              "condition": "S0_p21_d1_readout_center_only",
+              "mode": "classify",
+              "metric": "common9_global_BY"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S0_p21_d1_readout_center_only",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S0_p21_d1",
+              "mode": "classify",
+              "metric": "common9_global_BY"
+            },
+            {
+              "coefficient": 1,
+              "condition": "S0_p21_d1",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            }
+          ],
+          "seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69
+          ],
+          "expected_direction": "unspecified"
+        },
+        {
+          "id": "S0/p21/learned_b_readout",
+          "partition": "S0",
+          "label": "learned_b\u2212base, global\u2212local common9 BY at training size 21",
+          "terms": [
+            {
+              "coefficient": 1,
+              "condition": "S0_p21_d1_readout_learned_b",
+              "mode": "classify",
+              "metric": "common9_global_BY"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S0_p21_d1_readout_learned_b",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S0_p21_d1",
+              "mode": "classify",
+              "metric": "common9_global_BY"
+            },
+            {
+              "coefficient": 1,
+              "condition": "S0_p21_d1",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            }
+          ],
+          "seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69
+          ],
+          "expected_direction": "unspecified"
+        },
+        {
+          "id": "S0/p27/center_only_readout",
+          "partition": "S0",
+          "label": "center_only\u2212base, global\u2212local common9 BY at training size 27",
+          "terms": [
+            {
+              "coefficient": 1,
+              "condition": "S0_p27_d1_readout_center_only",
+              "mode": "classify",
+              "metric": "common9_global_BY"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S0_p27_d1_readout_center_only",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S0_p27_d1",
+              "mode": "classify",
+              "metric": "common9_global_BY"
+            },
+            {
+              "coefficient": 1,
+              "condition": "S0_p27_d1",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            }
+          ],
+          "seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69
+          ],
+          "expected_direction": "unspecified"
+        },
+        {
+          "id": "S0/p27/learned_b_readout",
+          "partition": "S0",
+          "label": "learned_b\u2212base, global\u2212local common9 BY at training size 27",
+          "terms": [
+            {
+              "coefficient": 1,
+              "condition": "S0_p27_d1_readout_learned_b",
+              "mode": "classify",
+              "metric": "common9_global_BY"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S0_p27_d1_readout_learned_b",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S0_p27_d1",
+              "mode": "classify",
+              "metric": "common9_global_BY"
+            },
+            {
+              "coefficient": 1,
+              "condition": "S0_p27_d1",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            }
+          ],
+          "seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69
+          ],
+          "expected_direction": "unspecified"
+        },
+        {
+          "id": "S0/p45/center_only_readout",
+          "partition": "S0",
+          "label": "center_only\u2212base, global\u2212local common9 BY at training size 45",
+          "terms": [
+            {
+              "coefficient": 1,
+              "condition": "S0_p45_d1_readout_center_only",
+              "mode": "classify",
+              "metric": "common9_global_BY"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S0_p45_d1_readout_center_only",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S0_p45_d1",
+              "mode": "classify",
+              "metric": "common9_global_BY"
+            },
+            {
+              "coefficient": 1,
+              "condition": "S0_p45_d1",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            }
+          ],
+          "seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69
+          ],
+          "expected_direction": "unspecified"
+        },
+        {
+          "id": "S0/p45/learned_b_readout",
+          "partition": "S0",
+          "label": "learned_b\u2212base, global\u2212local common9 BY at training size 45",
+          "terms": [
+            {
+              "coefficient": 1,
+              "condition": "S0_p45_d1_readout_learned_b",
+              "mode": "classify",
+              "metric": "common9_global_BY"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S0_p45_d1_readout_learned_b",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S0_p45_d1",
+              "mode": "classify",
+              "metric": "common9_global_BY"
+            },
+            {
+              "coefficient": 1,
+              "condition": "S0_p45_d1",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            }
+          ],
+          "seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69
+          ],
+          "expected_direction": "unspecified"
+        },
+        {
+          "id": "S2/p9/center_only_readout",
+          "partition": "S2",
+          "label": "center_only\u2212base, global\u2212local common9 BY at training size 9",
+          "terms": [
+            {
+              "coefficient": 1,
+              "condition": "S2_p9_d1_readout_center_only",
+              "mode": "classify",
+              "metric": "common9_global_BY"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S2_p9_d1_readout_center_only",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S2_p9_d1",
+              "mode": "classify",
+              "metric": "common9_global_BY"
+            },
+            {
+              "coefficient": 1,
+              "condition": "S2_p9_d1",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            }
+          ],
+          "seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69
+          ],
+          "expected_direction": "unspecified"
+        },
+        {
+          "id": "S2/p9/learned_b_readout",
+          "partition": "S2",
+          "label": "learned_b\u2212base, global\u2212local common9 BY at training size 9",
+          "terms": [
+            {
+              "coefficient": 1,
+              "condition": "S2_p9_d1_readout_learned_b",
+              "mode": "classify",
+              "metric": "common9_global_BY"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S2_p9_d1_readout_learned_b",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S2_p9_d1",
+              "mode": "classify",
+              "metric": "common9_global_BY"
+            },
+            {
+              "coefficient": 1,
+              "condition": "S2_p9_d1",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            }
+          ],
+          "seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69
+          ],
+          "expected_direction": "unspecified"
+        },
+        {
+          "id": "S2/p15/center_only_readout",
+          "partition": "S2",
+          "label": "center_only\u2212base, global\u2212local common9 BY at training size 15",
+          "terms": [
+            {
+              "coefficient": 1,
+              "condition": "S2_p15_d1_readout_center_only",
+              "mode": "classify",
+              "metric": "common9_global_BY"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S2_p15_d1_readout_center_only",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S2_p15_d1",
+              "mode": "classify",
+              "metric": "common9_global_BY"
+            },
+            {
+              "coefficient": 1,
+              "condition": "S2_p15_d1",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            }
+          ],
+          "seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69
+          ],
+          "expected_direction": "unspecified"
+        },
+        {
+          "id": "S2/p15/learned_b_readout",
+          "partition": "S2",
+          "label": "learned_b\u2212base, global\u2212local common9 BY at training size 15",
+          "terms": [
+            {
+              "coefficient": 1,
+              "condition": "S2_p15_d1_readout_learned_b",
+              "mode": "classify",
+              "metric": "common9_global_BY"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S2_p15_d1_readout_learned_b",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S2_p15_d1",
+              "mode": "classify",
+              "metric": "common9_global_BY"
+            },
+            {
+              "coefficient": 1,
+              "condition": "S2_p15_d1",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            }
+          ],
+          "seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69
+          ],
+          "expected_direction": "unspecified"
+        },
+        {
+          "id": "S2/p21/center_only_readout",
+          "partition": "S2",
+          "label": "center_only\u2212base, global\u2212local common9 BY at training size 21",
+          "terms": [
+            {
+              "coefficient": 1,
+              "condition": "S2_p21_d1_readout_center_only",
+              "mode": "classify",
+              "metric": "common9_global_BY"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S2_p21_d1_readout_center_only",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S2_p21_d1",
+              "mode": "classify",
+              "metric": "common9_global_BY"
+            },
+            {
+              "coefficient": 1,
+              "condition": "S2_p21_d1",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            }
+          ],
+          "seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69
+          ],
+          "expected_direction": "unspecified"
+        },
+        {
+          "id": "S2/p21/learned_b_readout",
+          "partition": "S2",
+          "label": "learned_b\u2212base, global\u2212local common9 BY at training size 21",
+          "terms": [
+            {
+              "coefficient": 1,
+              "condition": "S2_p21_d1_readout_learned_b",
+              "mode": "classify",
+              "metric": "common9_global_BY"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S2_p21_d1_readout_learned_b",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S2_p21_d1",
+              "mode": "classify",
+              "metric": "common9_global_BY"
+            },
+            {
+              "coefficient": 1,
+              "condition": "S2_p21_d1",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            }
+          ],
+          "seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69
+          ],
+          "expected_direction": "unspecified"
+        },
+        {
+          "id": "S2/p27/center_only_readout",
+          "partition": "S2",
+          "label": "center_only\u2212base, global\u2212local common9 BY at training size 27",
+          "terms": [
+            {
+              "coefficient": 1,
+              "condition": "S2_p27_d1_readout_center_only",
+              "mode": "classify",
+              "metric": "common9_global_BY"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S2_p27_d1_readout_center_only",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S2_p27_d1",
+              "mode": "classify",
+              "metric": "common9_global_BY"
+            },
+            {
+              "coefficient": 1,
+              "condition": "S2_p27_d1",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            }
+          ],
+          "seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69
+          ],
+          "expected_direction": "unspecified"
+        },
+        {
+          "id": "S2/p27/learned_b_readout",
+          "partition": "S2",
+          "label": "learned_b\u2212base, global\u2212local common9 BY at training size 27",
+          "terms": [
+            {
+              "coefficient": 1,
+              "condition": "S2_p27_d1_readout_learned_b",
+              "mode": "classify",
+              "metric": "common9_global_BY"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S2_p27_d1_readout_learned_b",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S2_p27_d1",
+              "mode": "classify",
+              "metric": "common9_global_BY"
+            },
+            {
+              "coefficient": 1,
+              "condition": "S2_p27_d1",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            }
+          ],
+          "seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69
+          ],
+          "expected_direction": "unspecified"
+        },
+        {
+          "id": "S2/p45/center_only_readout",
+          "partition": "S2",
+          "label": "center_only\u2212base, global\u2212local common9 BY at training size 45",
+          "terms": [
+            {
+              "coefficient": 1,
+              "condition": "S2_p45_d1_readout_center_only",
+              "mode": "classify",
+              "metric": "common9_global_BY"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S2_p45_d1_readout_center_only",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S2_p45_d1",
+              "mode": "classify",
+              "metric": "common9_global_BY"
+            },
+            {
+              "coefficient": 1,
+              "condition": "S2_p45_d1",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            }
+          ],
+          "seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69
+          ],
+          "expected_direction": "unspecified"
+        },
+        {
+          "id": "S2/p45/learned_b_readout",
+          "partition": "S2",
+          "label": "learned_b\u2212base, global\u2212local common9 BY at training size 45",
+          "terms": [
+            {
+              "coefficient": 1,
+              "condition": "S2_p45_d1_readout_learned_b",
+              "mode": "classify",
+              "metric": "common9_global_BY"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S2_p45_d1_readout_learned_b",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S2_p45_d1",
+              "mode": "classify",
+              "metric": "common9_global_BY"
+            },
+            {
+              "coefficient": 1,
+              "condition": "S2_p45_d1",
+              "mode": "classify",
+              "metric": "common9_local_BY"
+            }
+          ],
+          "seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69
+          ],
+          "expected_direction": "unspecified"
+        }
+      ],
+      "family_size": 20
+    },
+    {
+      "id": "reference_cue",
+      "purpose": "Neutral-reference versus standard training: trained regressor performance, all seeds.",
+      "contrasts": [
+        {
+          "id": "S0/p9/neutral/r2",
+          "partition": "S0",
+          "label": "Neutral\u2212standard test r2, size 9",
+          "terms": [
+            {
+              "coefficient": 1,
+              "condition": "S0_p9_d1_neutral",
+              "mode": "regress",
+              "metric": "r2"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S0_p9_d1",
+              "mode": "regress",
+              "metric": "r2"
+            }
+          ],
+          "seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69
+          ],
+          "expected_direction": "unspecified"
+        },
+        {
+          "id": "S0/p9/neutral/performance_test_rmse_kelvin",
+          "partition": "S0",
+          "label": "Neutral\u2212standard test performance_test_rmse_kelvin, size 9",
+          "terms": [
+            {
+              "coefficient": 1,
+              "condition": "S0_p9_d1_neutral",
+              "mode": "regress",
+              "metric": "performance_test_rmse_kelvin"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S0_p9_d1",
+              "mode": "regress",
+              "metric": "performance_test_rmse_kelvin"
+            }
+          ],
+          "seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69
+          ],
+          "expected_direction": "unspecified"
+        },
+        {
+          "id": "S0/p27/neutral/r2",
+          "partition": "S0",
+          "label": "Neutral\u2212standard test r2, size 27",
+          "terms": [
+            {
+              "coefficient": 1,
+              "condition": "S0_p27_d1_neutral",
+              "mode": "regress",
+              "metric": "r2"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S0_p27_d1",
+              "mode": "regress",
+              "metric": "r2"
+            }
+          ],
+          "seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69
+          ],
+          "expected_direction": "unspecified"
+        },
+        {
+          "id": "S0/p27/neutral/performance_test_rmse_kelvin",
+          "partition": "S0",
+          "label": "Neutral\u2212standard test performance_test_rmse_kelvin, size 27",
+          "terms": [
+            {
+              "coefficient": 1,
+              "condition": "S0_p27_d1_neutral",
+              "mode": "regress",
+              "metric": "performance_test_rmse_kelvin"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S0_p27_d1",
+              "mode": "regress",
+              "metric": "performance_test_rmse_kelvin"
+            }
+          ],
+          "seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69
+          ],
+          "expected_direction": "unspecified"
+        },
+        {
+          "id": "S0/p45/neutral/r2",
+          "partition": "S0",
+          "label": "Neutral\u2212standard test r2, size 45",
+          "terms": [
+            {
+              "coefficient": 1,
+              "condition": "S0_p45_d1_neutral",
+              "mode": "regress",
+              "metric": "r2"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S0_p45_d1",
+              "mode": "regress",
+              "metric": "r2"
+            }
+          ],
+          "seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69
+          ],
+          "expected_direction": "unspecified"
+        },
+        {
+          "id": "S0/p45/neutral/performance_test_rmse_kelvin",
+          "partition": "S0",
+          "label": "Neutral\u2212standard test performance_test_rmse_kelvin, size 45",
+          "terms": [
+            {
+              "coefficient": 1,
+              "condition": "S0_p45_d1_neutral",
+              "mode": "regress",
+              "metric": "performance_test_rmse_kelvin"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S0_p45_d1",
+              "mode": "regress",
+              "metric": "performance_test_rmse_kelvin"
+            }
+          ],
+          "seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69
+          ],
+          "expected_direction": "unspecified"
+        },
+        {
+          "id": "S2/p9/neutral/r2",
+          "partition": "S2",
+          "label": "Neutral\u2212standard test r2, size 9",
+          "terms": [
+            {
+              "coefficient": 1,
+              "condition": "S2_p9_d1_neutral",
+              "mode": "regress",
+              "metric": "r2"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S2_p9_d1",
+              "mode": "regress",
+              "metric": "r2"
+            }
+          ],
+          "seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69
+          ],
+          "expected_direction": "unspecified"
+        },
+        {
+          "id": "S2/p9/neutral/performance_test_rmse_kelvin",
+          "partition": "S2",
+          "label": "Neutral\u2212standard test performance_test_rmse_kelvin, size 9",
+          "terms": [
+            {
+              "coefficient": 1,
+              "condition": "S2_p9_d1_neutral",
+              "mode": "regress",
+              "metric": "performance_test_rmse_kelvin"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S2_p9_d1",
+              "mode": "regress",
+              "metric": "performance_test_rmse_kelvin"
+            }
+          ],
+          "seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69
+          ],
+          "expected_direction": "unspecified"
+        },
+        {
+          "id": "S2/p27/neutral/r2",
+          "partition": "S2",
+          "label": "Neutral\u2212standard test r2, size 27",
+          "terms": [
+            {
+              "coefficient": 1,
+              "condition": "S2_p27_d1_neutral",
+              "mode": "regress",
+              "metric": "r2"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S2_p27_d1",
+              "mode": "regress",
+              "metric": "r2"
+            }
+          ],
+          "seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69
+          ],
+          "expected_direction": "unspecified"
+        },
+        {
+          "id": "S2/p27/neutral/performance_test_rmse_kelvin",
+          "partition": "S2",
+          "label": "Neutral\u2212standard test performance_test_rmse_kelvin, size 27",
+          "terms": [
+            {
+              "coefficient": 1,
+              "condition": "S2_p27_d1_neutral",
+              "mode": "regress",
+              "metric": "performance_test_rmse_kelvin"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S2_p27_d1",
+              "mode": "regress",
+              "metric": "performance_test_rmse_kelvin"
+            }
+          ],
+          "seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69
+          ],
+          "expected_direction": "unspecified"
+        },
+        {
+          "id": "S2/p45/neutral/r2",
+          "partition": "S2",
+          "label": "Neutral\u2212standard test r2, size 45",
+          "terms": [
+            {
+              "coefficient": 1,
+              "condition": "S2_p45_d1_neutral",
+              "mode": "regress",
+              "metric": "r2"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S2_p45_d1",
+              "mode": "regress",
+              "metric": "r2"
+            }
+          ],
+          "seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69
+          ],
+          "expected_direction": "unspecified"
+        },
+        {
+          "id": "S2/p45/neutral/performance_test_rmse_kelvin",
+          "partition": "S2",
+          "label": "Neutral\u2212standard test performance_test_rmse_kelvin, size 45",
+          "terms": [
+            {
+              "coefficient": 1,
+              "condition": "S2_p45_d1_neutral",
+              "mode": "regress",
+              "metric": "performance_test_rmse_kelvin"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S2_p45_d1",
+              "mode": "regress",
+              "metric": "performance_test_rmse_kelvin"
+            }
+          ],
+          "seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69
+          ],
+          "expected_direction": "unspecified"
+        }
+      ],
+      "family_size": 12
+    },
+    {
+      "id": "convergence",
+      "purpose": "Fixed 320- versus 80-epoch budget: trained regressor performance, all seeds.",
+      "contrasts": [
+        {
+          "id": "S0/p9/epochs320/r2",
+          "partition": "S0",
+          "label": "320\u221280 epochs test r2, size 9",
+          "terms": [
+            {
+              "coefficient": 1,
+              "condition": "S0_p9_d1_epochs320",
+              "mode": "regress",
+              "metric": "r2"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S0_p9_d1",
+              "mode": "regress",
+              "metric": "r2"
+            }
+          ],
+          "seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69
+          ],
+          "expected_direction": "unspecified"
+        },
+        {
+          "id": "S0/p9/epochs320/performance_test_rmse_kelvin",
+          "partition": "S0",
+          "label": "320\u221280 epochs test performance_test_rmse_kelvin, size 9",
+          "terms": [
+            {
+              "coefficient": 1,
+              "condition": "S0_p9_d1_epochs320",
+              "mode": "regress",
+              "metric": "performance_test_rmse_kelvin"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S0_p9_d1",
+              "mode": "regress",
+              "metric": "performance_test_rmse_kelvin"
+            }
+          ],
+          "seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69
+          ],
+          "expected_direction": "unspecified"
+        },
+        {
+          "id": "S0/p27/epochs320/r2",
+          "partition": "S0",
+          "label": "320\u221280 epochs test r2, size 27",
+          "terms": [
+            {
+              "coefficient": 1,
+              "condition": "S0_p27_d1_epochs320",
+              "mode": "regress",
+              "metric": "r2"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S0_p27_d1",
+              "mode": "regress",
+              "metric": "r2"
+            }
+          ],
+          "seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69
+          ],
+          "expected_direction": "unspecified"
+        },
+        {
+          "id": "S0/p27/epochs320/performance_test_rmse_kelvin",
+          "partition": "S0",
+          "label": "320\u221280 epochs test performance_test_rmse_kelvin, size 27",
+          "terms": [
+            {
+              "coefficient": 1,
+              "condition": "S0_p27_d1_epochs320",
+              "mode": "regress",
+              "metric": "performance_test_rmse_kelvin"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S0_p27_d1",
+              "mode": "regress",
+              "metric": "performance_test_rmse_kelvin"
+            }
+          ],
+          "seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69
+          ],
+          "expected_direction": "unspecified"
+        },
+        {
+          "id": "S0/p45/epochs320/r2",
+          "partition": "S0",
+          "label": "320\u221280 epochs test r2, size 45",
+          "terms": [
+            {
+              "coefficient": 1,
+              "condition": "S0_p45_d1_epochs320",
+              "mode": "regress",
+              "metric": "r2"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S0_p45_d1",
+              "mode": "regress",
+              "metric": "r2"
+            }
+          ],
+          "seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69
+          ],
+          "expected_direction": "unspecified"
+        },
+        {
+          "id": "S0/p45/epochs320/performance_test_rmse_kelvin",
+          "partition": "S0",
+          "label": "320\u221280 epochs test performance_test_rmse_kelvin, size 45",
+          "terms": [
+            {
+              "coefficient": 1,
+              "condition": "S0_p45_d1_epochs320",
+              "mode": "regress",
+              "metric": "performance_test_rmse_kelvin"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S0_p45_d1",
+              "mode": "regress",
+              "metric": "performance_test_rmse_kelvin"
+            }
+          ],
+          "seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69
+          ],
+          "expected_direction": "unspecified"
+        },
+        {
+          "id": "S1/p9/epochs320/r2",
+          "partition": "S1",
+          "label": "320\u221280 epochs test r2, size 9",
+          "terms": [
+            {
+              "coefficient": 1,
+              "condition": "S1_p9_d1_epochs320",
+              "mode": "regress",
+              "metric": "r2"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S1_p9_d1",
+              "mode": "regress",
+              "metric": "r2"
+            }
+          ],
+          "seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69
+          ],
+          "expected_direction": "unspecified"
+        },
+        {
+          "id": "S1/p9/epochs320/performance_test_rmse_kelvin",
+          "partition": "S1",
+          "label": "320\u221280 epochs test performance_test_rmse_kelvin, size 9",
+          "terms": [
+            {
+              "coefficient": 1,
+              "condition": "S1_p9_d1_epochs320",
+              "mode": "regress",
+              "metric": "performance_test_rmse_kelvin"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S1_p9_d1",
+              "mode": "regress",
+              "metric": "performance_test_rmse_kelvin"
+            }
+          ],
+          "seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69
+          ],
+          "expected_direction": "unspecified"
+        },
+        {
+          "id": "S1/p27/epochs320/r2",
+          "partition": "S1",
+          "label": "320\u221280 epochs test r2, size 27",
+          "terms": [
+            {
+              "coefficient": 1,
+              "condition": "S1_p27_d1_epochs320",
+              "mode": "regress",
+              "metric": "r2"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S1_p27_d1",
+              "mode": "regress",
+              "metric": "r2"
+            }
+          ],
+          "seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69
+          ],
+          "expected_direction": "unspecified"
+        },
+        {
+          "id": "S1/p27/epochs320/performance_test_rmse_kelvin",
+          "partition": "S1",
+          "label": "320\u221280 epochs test performance_test_rmse_kelvin, size 27",
+          "terms": [
+            {
+              "coefficient": 1,
+              "condition": "S1_p27_d1_epochs320",
+              "mode": "regress",
+              "metric": "performance_test_rmse_kelvin"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S1_p27_d1",
+              "mode": "regress",
+              "metric": "performance_test_rmse_kelvin"
+            }
+          ],
+          "seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69
+          ],
+          "expected_direction": "unspecified"
+        },
+        {
+          "id": "S1/p45/epochs320/r2",
+          "partition": "S1",
+          "label": "320\u221280 epochs test r2, size 45",
+          "terms": [
+            {
+              "coefficient": 1,
+              "condition": "S1_p45_d1_epochs320",
+              "mode": "regress",
+              "metric": "r2"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S1_p45_d1",
+              "mode": "regress",
+              "metric": "r2"
+            }
+          ],
+          "seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69
+          ],
+          "expected_direction": "unspecified"
+        },
+        {
+          "id": "S1/p45/epochs320/performance_test_rmse_kelvin",
+          "partition": "S1",
+          "label": "320\u221280 epochs test performance_test_rmse_kelvin, size 45",
+          "terms": [
+            {
+              "coefficient": 1,
+              "condition": "S1_p45_d1_epochs320",
+              "mode": "regress",
+              "metric": "performance_test_rmse_kelvin"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S1_p45_d1",
+              "mode": "regress",
+              "metric": "performance_test_rmse_kelvin"
+            }
+          ],
+          "seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69
+          ],
+          "expected_direction": "unspecified"
+        },
+        {
+          "id": "S2/p9/epochs320/r2",
+          "partition": "S2",
+          "label": "320\u221280 epochs test r2, size 9",
+          "terms": [
+            {
+              "coefficient": 1,
+              "condition": "S2_p9_d1_epochs320",
+              "mode": "regress",
+              "metric": "r2"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S2_p9_d1",
+              "mode": "regress",
+              "metric": "r2"
+            }
+          ],
+          "seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69
+          ],
+          "expected_direction": "unspecified"
+        },
+        {
+          "id": "S2/p9/epochs320/performance_test_rmse_kelvin",
+          "partition": "S2",
+          "label": "320\u221280 epochs test performance_test_rmse_kelvin, size 9",
+          "terms": [
+            {
+              "coefficient": 1,
+              "condition": "S2_p9_d1_epochs320",
+              "mode": "regress",
+              "metric": "performance_test_rmse_kelvin"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S2_p9_d1",
+              "mode": "regress",
+              "metric": "performance_test_rmse_kelvin"
+            }
+          ],
+          "seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69
+          ],
+          "expected_direction": "unspecified"
+        },
+        {
+          "id": "S2/p27/epochs320/r2",
+          "partition": "S2",
+          "label": "320\u221280 epochs test r2, size 27",
+          "terms": [
+            {
+              "coefficient": 1,
+              "condition": "S2_p27_d1_epochs320",
+              "mode": "regress",
+              "metric": "r2"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S2_p27_d1",
+              "mode": "regress",
+              "metric": "r2"
+            }
+          ],
+          "seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69
+          ],
+          "expected_direction": "unspecified"
+        },
+        {
+          "id": "S2/p27/epochs320/performance_test_rmse_kelvin",
+          "partition": "S2",
+          "label": "320\u221280 epochs test performance_test_rmse_kelvin, size 27",
+          "terms": [
+            {
+              "coefficient": 1,
+              "condition": "S2_p27_d1_epochs320",
+              "mode": "regress",
+              "metric": "performance_test_rmse_kelvin"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S2_p27_d1",
+              "mode": "regress",
+              "metric": "performance_test_rmse_kelvin"
+            }
+          ],
+          "seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69
+          ],
+          "expected_direction": "unspecified"
+        },
+        {
+          "id": "S2/p45/epochs320/r2",
+          "partition": "S2",
+          "label": "320\u221280 epochs test r2, size 45",
+          "terms": [
+            {
+              "coefficient": 1,
+              "condition": "S2_p45_d1_epochs320",
+              "mode": "regress",
+              "metric": "r2"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S2_p45_d1",
+              "mode": "regress",
+              "metric": "r2"
+            }
+          ],
+          "seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69
+          ],
+          "expected_direction": "unspecified"
+        },
+        {
+          "id": "S2/p45/epochs320/performance_test_rmse_kelvin",
+          "partition": "S2",
+          "label": "320\u221280 epochs test performance_test_rmse_kelvin, size 45",
+          "terms": [
+            {
+              "coefficient": 1,
+              "condition": "S2_p45_d1_epochs320",
+              "mode": "regress",
+              "metric": "performance_test_rmse_kelvin"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S2_p45_d1",
+              "mode": "regress",
+              "metric": "performance_test_rmse_kelvin"
+            }
+          ],
+          "seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69
+          ],
+          "expected_direction": "unspecified"
+        },
+        {
+          "id": "S3/p9/epochs320/r2",
+          "partition": "S3",
+          "label": "320\u221280 epochs test r2, size 9",
+          "terms": [
+            {
+              "coefficient": 1,
+              "condition": "S3_p9_d1_epochs320",
+              "mode": "regress",
+              "metric": "r2"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S3_p9_d1",
+              "mode": "regress",
+              "metric": "r2"
+            }
+          ],
+          "seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69
+          ],
+          "expected_direction": "unspecified"
+        },
+        {
+          "id": "S3/p9/epochs320/performance_test_rmse_kelvin",
+          "partition": "S3",
+          "label": "320\u221280 epochs test performance_test_rmse_kelvin, size 9",
+          "terms": [
+            {
+              "coefficient": 1,
+              "condition": "S3_p9_d1_epochs320",
+              "mode": "regress",
+              "metric": "performance_test_rmse_kelvin"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S3_p9_d1",
+              "mode": "regress",
+              "metric": "performance_test_rmse_kelvin"
+            }
+          ],
+          "seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69
+          ],
+          "expected_direction": "unspecified"
+        },
+        {
+          "id": "S3/p27/epochs320/r2",
+          "partition": "S3",
+          "label": "320\u221280 epochs test r2, size 27",
+          "terms": [
+            {
+              "coefficient": 1,
+              "condition": "S3_p27_d1_epochs320",
+              "mode": "regress",
+              "metric": "r2"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S3_p27_d1",
+              "mode": "regress",
+              "metric": "r2"
+            }
+          ],
+          "seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69
+          ],
+          "expected_direction": "unspecified"
+        },
+        {
+          "id": "S3/p27/epochs320/performance_test_rmse_kelvin",
+          "partition": "S3",
+          "label": "320\u221280 epochs test performance_test_rmse_kelvin, size 27",
+          "terms": [
+            {
+              "coefficient": 1,
+              "condition": "S3_p27_d1_epochs320",
+              "mode": "regress",
+              "metric": "performance_test_rmse_kelvin"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S3_p27_d1",
+              "mode": "regress",
+              "metric": "performance_test_rmse_kelvin"
+            }
+          ],
+          "seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69
+          ],
+          "expected_direction": "unspecified"
+        },
+        {
+          "id": "S3/p45/epochs320/r2",
+          "partition": "S3",
+          "label": "320\u221280 epochs test r2, size 45",
+          "terms": [
+            {
+              "coefficient": 1,
+              "condition": "S3_p45_d1_epochs320",
+              "mode": "regress",
+              "metric": "r2"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S3_p45_d1",
+              "mode": "regress",
+              "metric": "r2"
+            }
+          ],
+          "seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69
+          ],
+          "expected_direction": "unspecified"
+        },
+        {
+          "id": "S3/p45/epochs320/performance_test_rmse_kelvin",
+          "partition": "S3",
+          "label": "320\u221280 epochs test performance_test_rmse_kelvin, size 45",
+          "terms": [
+            {
+              "coefficient": 1,
+              "condition": "S3_p45_d1_epochs320",
+              "mode": "regress",
+              "metric": "performance_test_rmse_kelvin"
+            },
+            {
+              "coefficient": -1,
+              "condition": "S3_p45_d1",
+              "mode": "regress",
+              "metric": "performance_test_rmse_kelvin"
+            }
+          ],
+          "seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69
+          ],
+          "expected_direction": "unspecified"
+        }
+      ],
+      "family_size": 24
+    }
+  ],
+  "descriptive_modules": [
+    "all modes and conditions",
+    "common-gray cross-geometry",
+    "fixed-canvas target/support",
+    "outer extent",
+    "functional opponent fields",
+    "learning curves",
+    "native-gray parity",
+    "raw shift and calibration",
+    "regression prediction tails",
+    "same-seed initialization checks"
+  ]
+}
