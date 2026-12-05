@@ -1,0 +1,12 @@
+# Versions in the environment used for the 2026-12-05 exact training replay.
+# Python 3.12.14, macOS 26.7.3, Apple Metal (MPS), float32.
+# These pins describe the reference environment, not a promise of bitwise
+# agreement on other operating systems, hardware, or numerical backends.
+numpy==2.5.5
+scipy==1.18.1
+torch==2.15.0
+matplotlib==3.11.2
+scikit-learn==1.9.1
+h5py==3.16.0
+psutil==7.2.2
+setuptools==84.2.1

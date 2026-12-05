@@ -1,32 +1,30 @@
 .venv/
 __pycache__/
-.pytest_cache/
 *.py[cod]
+.pytest_cache/
 *.egg-info/
 build/
 dist/
 .DS_Store
-# Generated execution outputs and third-party datasets
 /data/
-/results/
+/new_runs/
+/reruns/
 /generated/
-*.pt
-*.pth
-*.safetensors
+/regenerated*/
+/code/generated/
+*.mat
 *.npy
 *.npz
-*.mat
+*.pt
+!checkpoints/jobs/**/*.pt
+!supporting_checkpoints/jobs/**/*.pt
 *.zip
-# Secrets and machine configuration
 .env
 .env.*
 token.txt
 *token*.txt
 *.pem
 *.key
-
-# Local plotting/font cache
-mpl_cache/
 *.aux
 *.log
 *.bbl

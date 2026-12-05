@@ -1,0 +1,23 @@
+{
+  "batch_size": 128,
+  "condition": "S2_p45_d5",
+  "decode": true,
+  "dilation": 5,
+  "epochs": 80,
+  "id": "E1_S2_p45_d5_s69",
+  "models": [
+    "untrained",
+    "classify",
+    "regress",
+    "shuffled"
+  ],
+  "n_test": 1000,
+  "n_train": 4000,
+  "n_validation": 800,
+  "noise": "iid",
+  "patch_size": 45,
+  "probes": true,
+  "seed": 69,
+  "stage": "E1",
+  "training_device": "mps"
+}

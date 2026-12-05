@@ -1,0 +1,12 @@
+{
+  "config_sha256": "16b129b172d48c42259b2c4c1faa5e961dd5bb2c213703a5bdd758c6603d5763",
+  "inference": "Results require scientific interpretation; no manuscript claims automatically accepted",
+  "models": [
+    "untrained",
+    "classify",
+    "regress",
+    "shuffled"
+  ],
+  "seconds": 38.28271895786747,
+  "status": "complete"
+}

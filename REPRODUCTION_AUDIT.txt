@@ -1,0 +1,71 @@
+VISION RESEARCH VR-26-173: REPRODUCTION AUDIT
+Date: 2026-12-05
+
+Scope
+The audit covers the focused Vision Research manuscript, response, supplement,
+original 30-seed evidence, and later size/support controls. It does not claim
+human or neural validation, or add experiments from the separate second paper.
+
+Executed verification
+1. Rebuilt the prepared banks from all eight original Foster MAT files. All
+   eleven NPY files and the preparation manifest matched byte for byte. The
+   eight public download endpoints returned HTTP200; the audit reused local
+   raw files rather than redownloading their complete payloads.
+2. Replayed seed60 at 9/d1, 15/d1, 27/d1 and 27/d3 for classification,
+   regression, shuffled labels and initialization: twelve full 80-epoch
+   training runs and four untrained controls. All final and initial tensors,
+   learning curves and scientific JSON outputs matched exactly.
+3. Replayed original seed0 branches for learned surround subtraction,
+   neutral-reference regression/classification, frequency-weighted utility,
+   and the Adam/evolutionary optimizer comparison: seven full training runs
+   and one untrained control. The evolutionary run completed 300 generations
+   and 6,601 fitness evaluations. All final tensors and scientific outputs
+   matched exactly. Runtime and memory telemetry were not compared.
+4. Recomputed 5,120 probe comparisons from 320 packaged checkpoints, including
+   264 jointly undefined cases. Finite results had zero discrepancy. Null
+   threshold formulas were independently evaluated on 200 initialization
+   seeds (1,600 filters), also with exact agreement.
+5. Reanalyzed all 740 completed size/control configurations (2,960 model
+   records) from archived parameters and their native outputs. The resulting
+   24,200 summaries, 3,200 fixed-weight probe rows, 80 functional assays and
+   four complete contrast families reproduce their retained counterparts.
+   Rows beyond the retained table's scope are reported as unreferenced, not
+   silently counted as successful comparisons. Packaged weights alone also
+   reproduce all 80 functional assays. New-run analysis was exercised on
+   the freshly retrained seed60 models.
+6. Recomputed original statistics from 6,870 compact per-model records,
+   including signs, intervals, seed pairing, planned Holm families and
+   exploratory architecture families. Original fixed-weight diagnostics were
+   replayed from weights: 720 sweep rows, 240 padding rows, 30 identity rows
+   and the separate 30-network float64 precision check matched exactly.
+   The original float32 tolerance failures remain explicitly disclosed.
+
+Corrections made
+- Corrected supplementary synthetic9 accuracy from 0.951 to 0.950
+  (unrounded mean 0.9499333333333333).
+- Replaced a blanket noise-accuracy statement with the small width27/SD0.02
+  decrease and its original exploratory interval; no corrected significance
+  claim was added.
+- Clarified that local learned-readout shifts are positive on average, rather
+  than positive in every seed. The 78,535 numerical audit comparisons passed
+  after correction of the supplementary accuracy.
+- Matched Methods to data generation, final-epoch selection, label shuffling,
+  calibration, readout constraints, and the exact uniform-cone assay.
+- Explicitly stated that nominal BY/RG probes and category distributions are
+  not luminance matched. These tests do not isolate purely chromatic coding.
+- Distinguished illustrative achromatic spatial profiles from quantitative
+  BY probes. Corrected low-light camouflage wording to low-light foraging.
+- Added missing training/control configurations, supporting weights,
+  per-model source records, fresh-run reanalysis, and statistical regeneration
+  routes. Reference tables never fill missing results from a new run.
+
+Limits
+Only representative branches were retrained from scratch: 24 records in total,
+including 19 trained models and five initialization controls. Every historical
+seed was not retrained. Exact agreement was observed in the recorded Apple MPS
+environment; it is not guaranteed across library versions or backends.
+Retained complete cohorts supply the paper's estimates; audit reruns do not
+replace or augment those cohorts. Source scenes are fixed and overlapping
+partitions are sensitivity analyses, not independent ecological replications.
+The conclusions concern computational behavior. Biological/evolutionary
+interpretations remain hypotheses rather than demonstrated causal mechanisms.

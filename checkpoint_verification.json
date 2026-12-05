@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "checkpoint_count": 320,
+  "comparisons": 5120,
+  "undefined_comparisons": 264,
+  "max_absolute_error": 0.0,
+  "tolerance": {
+    "atol": 1e-10,
+    "rtol": 1e-08
+  },
+  "failures": []
+}

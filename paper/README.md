@@ -1,7 +1,12 @@
-# Publication source and PDFs
+# Manuscript and supplement
 
-This directory mirrors the integrated manuscript and supplementary material for release `visionresearch-scale-mechanism-20261204` (0.3.0). Compile `visionresearch-article.tex` or `supplementary_material.tex` with Tectonic or LaTeX/BibTeX. The compiled PDFs are included.
+Scientific manuscript and supplementary material for the three-size study, with compiled PDFs and figure assets. The manuscript cites the versioned code release `visionresearch-three-size-20261205` (software 0.4.0).
 
-Run `python scripts/reproduce.py --output generated` from the repository root to regenerate figures and tables. Run `python scripts/audit_integrated_paper.py` to check generated table provenance and publication source references. The source scenes and fitted checkpoints are not needed for these operations.
+Build with a LaTeX installation supporting elsarticle, for example:
 
-Private reviews, the response letter, and editorial correspondence are excluded from this public mirror. The full validation scope and reproduction levels are described in the root README and reproducibility documents.
+```bash
+tectonic visionresearch-article.tex
+tectonic supplementary_material.tex
+```
+
+Numerical figures can be regenerated with the commands in the repository README. Experimental history and cohort provenance are disclosed in the Supplement. Peer-review correspondence is not part of this public code release.

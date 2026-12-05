@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Please cite the associated paper and this versioned software release."
+type: software
+title: "Color perception as a task-driven strategy: reproducibility code"
+authors:
+  - family-names: Rostami
+    given-names: Mohammad
+version: 0.4.0
+date-released: 2026-12-05
+repository-code: "https://github.com/rostami-m/color_evolution"
+url: "https://github.com/rostami-m/color_evolution/tree/visionresearch-three-size-20261205"
+license: MIT
+keywords:
+  - color vision
+  - contextual induction
+  - spatial support
+  - task-driven learning

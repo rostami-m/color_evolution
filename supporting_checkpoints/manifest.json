@@ -1,0 +1,486 @@
+{
+  "purpose": "S2 first-layer uniform-cone supporting assay, two modes and seeds60-69 only",
+  "source_run": "scale_mechanism_20261204",
+  "files": [
+    {
+      "path": "jobs/E1_S2_p9_d1_s60/untrained.pt",
+      "sha256": "032eb4b08ed336b0f73273a2c831bb506fbdf51dde6eab0d3c9367aa7d596e9c"
+    },
+    {
+      "path": "jobs/E1_S2_p9_d1_s60/classify.pt",
+      "sha256": "3419d55a6c4214d5fef863a95d3fa52afbc11381922e496e4eda8130ca12e008"
+    },
+    {
+      "path": "jobs/E1_S2_p9_d1_s60/untrained.json",
+      "sha256": "6732f2131a622f00b8942b8a56712176f1cf8db3a63f7c06c73747218efc0295"
+    },
+    {
+      "path": "jobs/E1_S2_p9_d1_s60/classify.json",
+      "sha256": "b919f875878fb53f241624552019c284a21cd3ef2b28eada9eab30c91bfe6ecc"
+    },
+    {
+      "path": "jobs/E1_S2_p9_d1_s60/config.json",
+      "sha256": "72c8df3a6b35d3287f177cf77ee2d39ac0ac73f4617007e568b939000fada213"
+    },
+    {
+      "path": "jobs/E1_S2_p9_d1_s60/provenance.json",
+      "sha256": "bf5248026e0978496fd58ecb6c03de7491a9064848d83b27a890b7a4375f6dc1"
+    },
+    {
+      "path": "jobs/E1_S2_p9_d1_s61/untrained.pt",
+      "sha256": "249bf966ace06777a5f043e1f09b8b6d3749fb0da3169f3747fffb64cb7b878e"
+    },
+    {
+      "path": "jobs/E1_S2_p9_d1_s61/classify.pt",
+      "sha256": "058ffa285b172e6f00026187005ba08c0bbe0a695cd973a93f20eadd2f141018"
+    },
+    {
+      "path": "jobs/E1_S2_p9_d1_s61/untrained.json",
+      "sha256": "5ea1e8bab955b506c33c3214d7e368cf37ed163f73b80e0f314c233aabc3ed23"
+    },
+    {
+      "path": "jobs/E1_S2_p9_d1_s61/classify.json",
+      "sha256": "af32ead37d450a3db57c26d1cdd94c6ec53e0fff10e245b693f9caa6d6a4ee3f"
+    },
+    {
+      "path": "jobs/E1_S2_p9_d1_s61/config.json",
+      "sha256": "aeda346a5bdcfc2cc2a018da0f46996269204df2e209072f8b0c72c5ecd1e895"
+    },
+    {
+      "path": "jobs/E1_S2_p9_d1_s61/provenance.json",
+      "sha256": "88282378f956c4a8499fad8648d8579d154760bf904a2caa3c97d72f49dcccdd"
+    },
+    {
+      "path": "jobs/E1_S2_p9_d1_s62/untrained.pt",
+      "sha256": "78bc1a296ef0e97023799035b2850976c32968e6f75487646ded14f584f213bf"
+    },
+    {
+      "path": "jobs/E1_S2_p9_d1_s62/classify.pt",
+      "sha256": "929457913a1674e07f1ed16d9ee70dcfb4c2f4261fa0cae380e148289bb4fc13"
+    },
+    {
+      "path": "jobs/E1_S2_p9_d1_s62/untrained.json",
+      "sha256": "6a82b5a7129dae77802bb2897fa9fdf847eff759d7b842e9a51b772ecfa909e0"
+    },
+    {
+      "path": "jobs/E1_S2_p9_d1_s62/classify.json",
+      "sha256": "94bd1f7ae23eca07fccabaf71af15e7cef3dd5af8c5ea4a0f01b976bc904d1e4"
+    },
+    {
+      "path": "jobs/E1_S2_p9_d1_s62/config.json",
+      "sha256": "0c45745ba872b0b56cae442608222e6c4bcb14b97f0bf0e6525af8ea3f15fa0f"
+    },
+    {
+      "path": "jobs/E1_S2_p9_d1_s62/provenance.json",
+      "sha256": "a641a123888e0809d21ad5d06828e05ea963f48ea24989ac97538d4bedf44fb0"
+    },
+    {
+      "path": "jobs/E1_S2_p9_d1_s63/untrained.pt",
+      "sha256": "399dd454333467569c1fb2112686da0d0d7f1f670b92468821c2ba401eb13334"
+    },
+    {
+      "path": "jobs/E1_S2_p9_d1_s63/classify.pt",
+      "sha256": "3b9f238420460d3dd527c96285a26f1390b009991569d96cfea56aad0239763b"
+    },
+    {
+      "path": "jobs/E1_S2_p9_d1_s63/untrained.json",
+      "sha256": "17628c383eb6bdd5a0ffa910bbf6d1ba8cbfd609bc576f1640e304b695bbb770"
+    },
+    {
+      "path": "jobs/E1_S2_p9_d1_s63/classify.json",
+      "sha256": "2963b69d477baa37a5633964c2851c2503343fce96e220988ee163e22cecbd40"
+    },
+    {
+      "path": "jobs/E1_S2_p9_d1_s63/config.json",
+      "sha256": "199ba76a5fb842bb17e43bcff504142f104d6fbe793f69dd0d4054ce5d92825c"
+    },
+    {
+      "path": "jobs/E1_S2_p9_d1_s63/provenance.json",
+      "sha256": "3d636e5a2a06cfec47bd2e07eac20892d6e78b84e5cb7f0aad5c141ed6e83846"
+    },
+    {
+      "path": "jobs/E1_S2_p9_d1_s64/untrained.pt",
+      "sha256": "cd12b24830040a22b44cadee52e08f5778a549e09463de5f29cdb89f2516c43c"
+    },
+    {
+      "path": "jobs/E1_S2_p9_d1_s64/classify.pt",
+      "sha256": "11ed4eb43013ff882bf50e86f5c0185eb8ce0b17e11df0eb8c77d3ebaa698874"
+    },
+    {
+      "path": "jobs/E1_S2_p9_d1_s64/untrained.json",
+      "sha256": "0e2d4cfeec3396b0e4e26f14f5c86b28eba8609af360987c9e3bfdd03dae6a44"
+    },
+    {
+      "path": "jobs/E1_S2_p9_d1_s64/classify.json",
+      "sha256": "b5fadeac4439ae1b15f3089b11e3575c08c6abc81d246dad7ea8135be29cbf5e"
+    },
+    {
+      "path": "jobs/E1_S2_p9_d1_s64/config.json",
+      "sha256": "6338161c71cde5c518e28ba61de4cf28c3959daca158cd13a967b252b8cad021"
+    },
+    {
+      "path": "jobs/E1_S2_p9_d1_s64/provenance.json",
+      "sha256": "6cec8d6f306791a4ffbf305d46e805d0d2a2369bfd5c4a3ce7b8bd1767b3cde0"
+    },
+    {
+      "path": "jobs/E1_S2_p9_d1_s65/untrained.pt",
+      "sha256": "e6027ee66c1d7df01ded5758fbbea5a6eb00615eec727336550573b450b78597"
+    },
+    {
+      "path": "jobs/E1_S2_p9_d1_s65/classify.pt",
+      "sha256": "046a1e1caf0b87247f42df545f0fff7494bd2cec3ee9988c9a889049715f64be"
+    },
+    {
+      "path": "jobs/E1_S2_p9_d1_s65/untrained.json",
+      "sha256": "a46c58438c31481c746474d0a10123b6d99e6624696afafdc783cf0e7de2eecf"
+    },
+    {
+      "path": "jobs/E1_S2_p9_d1_s65/classify.json",
+      "sha256": "0113e9179dfd541308680d1926b6798065a1b2c3d7bb92a418c51265d1ece1c8"
+    },
+    {
+      "path": "jobs/E1_S2_p9_d1_s65/config.json",
+      "sha256": "725a9244449fe69d7d10da6e31013fcf751d4dbf4b34f8990bd9093d5d6cbb67"
+    },
+    {
+      "path": "jobs/E1_S2_p9_d1_s65/provenance.json",
+      "sha256": "4794c91f1416c8e8ddb48681c2e23e449edbb5e1207ab8d881a7ae24f82ff41f"
+    },
+    {
+      "path": "jobs/E1_S2_p9_d1_s66/untrained.pt",
+      "sha256": "f9c4e8b48a8cae9cdf63ea39947135ba56a8291c95865ac649c1c4e82933a532"
+    },
+    {
+      "path": "jobs/E1_S2_p9_d1_s66/classify.pt",
+      "sha256": "3fbaab0842685c6b09209df5159ace7912383299c142ff93ce7cfab2374caa55"
+    },
+    {
+      "path": "jobs/E1_S2_p9_d1_s66/untrained.json",
+      "sha256": "d660978736c1ce73f7ab81405045266d23cfb104c7c4c1a8b684339b1f952a4c"
+    },
+    {
+      "path": "jobs/E1_S2_p9_d1_s66/classify.json",
+      "sha256": "e065910e52621267afc8b5ce06e211318479ef8bf0156c515846a2e70f8b50a9"
+    },
+    {
+      "path": "jobs/E1_S2_p9_d1_s66/config.json",
+      "sha256": "d312b3e6714744feeb3f3ea10c0d7a6510b1f8f2062e2056047df5300dade5c3"
+    },
+    {
+      "path": "jobs/E1_S2_p9_d1_s66/provenance.json",
+      "sha256": "d62eccaeec9b76a1e340f95fbf6573f6b16d44608c7c059dddad5b4ac41d516e"
+    },
+    {
+      "path": "jobs/E1_S2_p9_d1_s67/untrained.pt",
+      "sha256": "37630a0d99f5d948701f7380f8fb52eb80469fe2f2921ef03c17ce34c64c7671"
+    },
+    {
+      "path": "jobs/E1_S2_p9_d1_s67/classify.pt",
+      "sha256": "a7884cf71d1eeb59d87749dc1fae047eb798630459f03a77d68f38f51117b36c"
+    },
+    {
+      "path": "jobs/E1_S2_p9_d1_s67/untrained.json",
+      "sha256": "cf5078d61d44e891548115003532740617fd86c9c2f0de5353d0b041ca9e008d"
+    },
+    {
+      "path": "jobs/E1_S2_p9_d1_s67/classify.json",
+      "sha256": "71247f7849f29497546021481da90e4cee7a00f48250e271a60164625a4caece"
+    },
+    {
+      "path": "jobs/E1_S2_p9_d1_s67/config.json",
+      "sha256": "62534442b3ffccc74315170a255d41f35a665fb536c27d07a734bba33773177e"
+    },
+    {
+      "path": "jobs/E1_S2_p9_d1_s67/provenance.json",
+      "sha256": "fa4b7ee9574009d755c68ec41b3a33fef2937facaced2c7c42718094b3e8eb99"
+    },
+    {
+      "path": "jobs/E1_S2_p9_d1_s68/untrained.pt",
+      "sha256": "300288780d47b4d84007a95557d6022535adfc1c8931342a3065a387e35ff767"
+    },
+    {
+      "path": "jobs/E1_S2_p9_d1_s68/classify.pt",
+      "sha256": "3ea7d1e803a6d8bd591269cb943fcc06572ae96f1ed9e8e632d26ddc87023117"
+    },
+    {
+      "path": "jobs/E1_S2_p9_d1_s68/untrained.json",
+      "sha256": "c043f15600fa4bab80aae1248d0ab37ffa3d2636eb9150af84658578da5042ef"
+    },
+    {
+      "path": "jobs/E1_S2_p9_d1_s68/classify.json",
+      "sha256": "eb9ecb48770a96920b8a6491425e1bff0ce74c57f67a62a836b8b9718f66db17"
+    },
+    {
+      "path": "jobs/E1_S2_p9_d1_s68/config.json",
+      "sha256": "eb47d5c8d15a64dd601bf1f9996de480858465933ea14e80c87a19c60a63d92a"
+    },
+    {
+      "path": "jobs/E1_S2_p9_d1_s68/provenance.json",
+      "sha256": "44ecdcd46a1dbe3f00e01d60c6901abcd3d0c5856086fd4eaffcda6411c0b4f6"
+    },
+    {
+      "path": "jobs/E1_S2_p9_d1_s69/untrained.pt",
+      "sha256": "be8cdbb786f8fe92d700845648f17eea552d451a36fdfc03337b8431a2c80226"
+    },
+    {
+      "path": "jobs/E1_S2_p9_d1_s69/classify.pt",
+      "sha256": "407d060cde0b808ce5ccad9401369fee0bafc883cd034686f822820e7bce3dd6"
+    },
+    {
+      "path": "jobs/E1_S2_p9_d1_s69/untrained.json",
+      "sha256": "199aa9677f3d0ed396b60dc27250139151fab4d8c95e61bd8b3b856b2f7aeadc"
+    },
+    {
+      "path": "jobs/E1_S2_p9_d1_s69/classify.json",
+      "sha256": "ae97f1945c84ecc1ba02435d57d6be3c46d56f399dce0b9f45120e0c014f7d5f"
+    },
+    {
+      "path": "jobs/E1_S2_p9_d1_s69/config.json",
+      "sha256": "0f1c1ae6ee068143f7711cf1858418cd2978e5e1aee40743d490bdeefc71e134"
+    },
+    {
+      "path": "jobs/E1_S2_p9_d1_s69/provenance.json",
+      "sha256": "39e0f1c69fa1521a573dc724553ffb96c538ca125e0404dc7035724e05584bd3"
+    },
+    {
+      "path": "jobs/E1_S2_p27_d1_s60/untrained.pt",
+      "sha256": "abe29ef49de88ca1c5389042a95d51f9d49af07b57a606eff23229b548e71988"
+    },
+    {
+      "path": "jobs/E1_S2_p27_d1_s60/classify.pt",
+      "sha256": "14e87b5f9c332d5fe7c3281a7b2ec99afa990c4a4859385991a669d02508c1c4"
+    },
+    {
+      "path": "jobs/E1_S2_p27_d1_s60/untrained.json",
+      "sha256": "722c05e94b8899ec395d96f2918c24ff07d24da6fc8622f5161561497f6fc914"
+    },
+    {
+      "path": "jobs/E1_S2_p27_d1_s60/classify.json",
+      "sha256": "44825eb03f747e815e95c519d894e7678c6b41dc6a9ac730a605924d2def60ea"
+    },
+    {
+      "path": "jobs/E1_S2_p27_d1_s60/config.json",
+      "sha256": "c96e469c8fdb13fe1e922060ccb343b7d438f04bf01eb89f79f53226479ee39e"
+    },
+    {
+      "path": "jobs/E1_S2_p27_d1_s60/provenance.json",
+      "sha256": "cd25537db414b15fc816c83f20f85ab881841a6e8bb12e3370c312664b73e2a5"
+    },
+    {
+      "path": "jobs/E1_S2_p27_d1_s61/untrained.pt",
+      "sha256": "bb7b5fbaf3cd01909870e0d625fe55644261ed23edc1338bd0a9b1ce5ac2cd75"
+    },
+    {
+      "path": "jobs/E1_S2_p27_d1_s61/classify.pt",
+      "sha256": "5d69ab20b0170c0401ed8dd2d077e9ebc57f9a541f640ba98ac035fb9ac95931"
+    },
+    {
+      "path": "jobs/E1_S2_p27_d1_s61/untrained.json",
+      "sha256": "a54ea3f2997d987cbef10ad3ff25a86a1433eac424f545d76a2d888fb5d85805"
+    },
+    {
+      "path": "jobs/E1_S2_p27_d1_s61/classify.json",
+      "sha256": "b697f518cd683d04f022250d27beaf4fbf10cb6a1f1bd37fafed4f8b7eabaf52"
+    },
+    {
+      "path": "jobs/E1_S2_p27_d1_s61/config.json",
+      "sha256": "b241b7e9ac526c8cbbc79d0d1426f07c13f2f149f284dd824b0cedaf4439c6f8"
+    },
+    {
+      "path": "jobs/E1_S2_p27_d1_s61/provenance.json",
+      "sha256": "3868ed757c0a3bbfe7aaee86c9dcb41cf98da7572d0e838fa1e7713393afd23b"
+    },
+    {
+      "path": "jobs/E1_S2_p27_d1_s62/untrained.pt",
+      "sha256": "6dc84d2e741418d453e72387c23edb4603af98e9658182554ad6374221bd0795"
+    },
+    {
+      "path": "jobs/E1_S2_p27_d1_s62/classify.pt",
+      "sha256": "99dbe272f961b51bedf034d77437d0f9b438073c57ef5439c81300538ad2c943"
+    },
+    {
+      "path": "jobs/E1_S2_p27_d1_s62/untrained.json",
+      "sha256": "5cb221a29a3fb9f81c6f3ae3b8e9fc7d18c7440a554afe04e9ba06fbbf42986c"
+    },
+    {
+      "path": "jobs/E1_S2_p27_d1_s62/classify.json",
+      "sha256": "f84692cf3516a432864b777d4916fceedfaf345b4abc5375f5c621cf300ce697"
+    },
+    {
+      "path": "jobs/E1_S2_p27_d1_s62/config.json",
+      "sha256": "fc715399c85023888e1dd6efd19f1d05f4864981245d6ca5370633a083bcf61b"
+    },
+    {
+      "path": "jobs/E1_S2_p27_d1_s62/provenance.json",
+      "sha256": "8e015a97bdbe2b8e153047b281b375753195d0002d9bfa4df4107d8043f3096d"
+    },
+    {
+      "path": "jobs/E1_S2_p27_d1_s63/untrained.pt",
+      "sha256": "c9446fd00b9c7805c75b343a108a79829a8cac3235df82ba77b0fcb5a198ccbb"
+    },
+    {
+      "path": "jobs/E1_S2_p27_d1_s63/classify.pt",
+      "sha256": "95eba660e58c89785870a7a8cf72a67db017c25eb90c694bfc009ed232e52cf0"
+    },
+    {
+      "path": "jobs/E1_S2_p27_d1_s63/untrained.json",
+      "sha256": "7c16782175f8616f3231d4e33bff83b38d332f4302621d33f0f8dacffa7f1a4e"
+    },
+    {
+      "path": "jobs/E1_S2_p27_d1_s63/classify.json",
+      "sha256": "99605247c75aca9f3d69ff94a0da8d0263f07540430eabac01b4e8bf7862abe8"
+    },
+    {
+      "path": "jobs/E1_S2_p27_d1_s63/config.json",
+      "sha256": "0073f189ed0f914765046d86a2185f582f8dd0c8d3d42f3a534bfb2d1ca04959"
+    },
+    {
+      "path": "jobs/E1_S2_p27_d1_s63/provenance.json",
+      "sha256": "45f0d379dbfd1838f8047cf0cf1a492381e42705ce375e5a59f4385aa43194b5"
+    },
+    {
+      "path": "jobs/E1_S2_p27_d1_s64/untrained.pt",
+      "sha256": "93ee0c193b5278e72ba59b988cb06ffbed92a7eb918bff903a7c2de5bdc53f9c"
+    },
+    {
+      "path": "jobs/E1_S2_p27_d1_s64/classify.pt",
+      "sha256": "f4eb493f480aa2eaae2f94ecda11254bf66f100f2cb0f07cab830a8f0e34b0f0"
+    },
+    {
+      "path": "jobs/E1_S2_p27_d1_s64/untrained.json",
+      "sha256": "8684771bdf804a6a9e5c689e8a32cf8690c8b264c453736eac232e4303fc552e"
+    },
+    {
+      "path": "jobs/E1_S2_p27_d1_s64/classify.json",
+      "sha256": "0d35d059386df978745e49c783523429edd82451ea8d649a0dbd491d4866c0fa"
+    },
+    {
+      "path": "jobs/E1_S2_p27_d1_s64/config.json",
+      "sha256": "3cba93c0cd492fe09cf2c6759016eb4fb32074cd42ee927f90187e46f237cb53"
+    },
+    {
+      "path": "jobs/E1_S2_p27_d1_s64/provenance.json",
+      "sha256": "93528e5f07d017505ef55ecd344ad7b0e59ebb95cda7f4a7ddfe85216ab8abb7"
+    },
+    {
+      "path": "jobs/E1_S2_p27_d1_s65/untrained.pt",
+      "sha256": "9f6afb6e90d9e477a6f57e0896691c7e2e9b9822a8fb663d7822802cb1f9264d"
+    },
+    {
+      "path": "jobs/E1_S2_p27_d1_s65/classify.pt",
+      "sha256": "125fa801b5b7d0c259f80e76467812478fe4fc399bec506331e37e81d480732c"
+    },
+    {
+      "path": "jobs/E1_S2_p27_d1_s65/untrained.json",
+      "sha256": "b8441787f06b2d05aa1d9ebe1b76e4033eb9822b188d5ac5b9706cf01678ec21"
+    },
+    {
+      "path": "jobs/E1_S2_p27_d1_s65/classify.json",
+      "sha256": "3daef61150da563188e8492b69065688f31319f58444a2da60a0873ca158d087"
+    },
+    {
+      "path": "jobs/E1_S2_p27_d1_s65/config.json",
+      "sha256": "244d6dd98880eb97ad37a0096a7c88bf3835714496c3b2fec51e7e4cfc87cff7"
+    },
+    {
+      "path": "jobs/E1_S2_p27_d1_s65/provenance.json",
+      "sha256": "77f9cb55e18affe032c88e836ff5ad3accd68f7ffa5fa65e8b9d836e61463b80"
+    },
+    {
+      "path": "jobs/E1_S2_p27_d1_s66/untrained.pt",
+      "sha256": "bc0efac9303c4584de08043f442869f894bea0b1c0cdbaacdeaec2d093f5ac95"
+    },
+    {
+      "path": "jobs/E1_S2_p27_d1_s66/classify.pt",
+      "sha256": "dc071289b5081e83bb116cf9ba64f38cee688dc2508373706ae4fe27305ff59e"
+    },
+    {
+      "path": "jobs/E1_S2_p27_d1_s66/untrained.json",
+      "sha256": "a16e3fc456c2f8a4860d2ba5382d5d0f7b26727fa796d5fc07e6703c6cc1749b"
+    },
+    {
+      "path": "jobs/E1_S2_p27_d1_s66/classify.json",
+      "sha256": "eecb137d438b85319ea6dce7d3c408ac43175e013f6dd158d60e71dedf7032f3"
+    },
+    {
+      "path": "jobs/E1_S2_p27_d1_s66/config.json",
+      "sha256": "c337fe6f83de52ca97d7b9a0122794fd42aac6c5d05035f05229b22728e8d6f4"
+    },
+    {
+      "path": "jobs/E1_S2_p27_d1_s66/provenance.json",
+      "sha256": "2c7bf423f64c42907b9646ef535599031dee7ed4d5c88a2ba3a8a22dee1e9104"
+    },
+    {
+      "path": "jobs/E1_S2_p27_d1_s67/untrained.pt",
+      "sha256": "404a00bc09f87331d13b90e7734da76e3fe303e60f6fda67a1e25f842f121ba7"
+    },
+    {
+      "path": "jobs/E1_S2_p27_d1_s67/classify.pt",
+      "sha256": "0d082ad3355bb4c790ed3635217a0bb34e3ad5cd4527ac7ead185cd81a62fcac"
+    },
+    {
+      "path": "jobs/E1_S2_p27_d1_s67/untrained.json",
+      "sha256": "3dbd41431ee1c1f571af38001c12e7d2a420724ce0e9077c8f2b5cabeff2fd40"
+    },
+    {
+      "path": "jobs/E1_S2_p27_d1_s67/classify.json",
+      "sha256": "1a2fd08e44a54518f3cbf05b38a7b6f1ad13ef9546792a46640298f6ad2a13a3"
+    },
+    {
+      "path": "jobs/E1_S2_p27_d1_s67/config.json",
+      "sha256": "4dcf94f0f53c443a930c8eee20c3938a41a8e106bf4f9c0989d4c8ee11c18633"
+    },
+    {
+      "path": "jobs/E1_S2_p27_d1_s67/provenance.json",
+      "sha256": "bdc96c629ff204d3f974333c0f4ad28596edcb7411be18be6972bb16fbaf2585"
+    },
+    {
+      "path": "jobs/E1_S2_p27_d1_s68/untrained.pt",
+      "sha256": "8cbdd804aa17632cac966ce6852ee603db82b429513b470b42ceb484d3821ee4"
+    },
+    {
+      "path": "jobs/E1_S2_p27_d1_s68/classify.pt",
+      "sha256": "cd3b761cee6955b598f9e229a850a277ec1bbf257e8b1f251fcb39bcb87475bd"
+    },
+    {
+      "path": "jobs/E1_S2_p27_d1_s68/untrained.json",
+      "sha256": "51eb77fa219b615f3ac8d68b44770a2fb25d276ff3c062449930294e1fe0e1f7"
+    },
+    {
+      "path": "jobs/E1_S2_p27_d1_s68/classify.json",
+      "sha256": "91532302343f46b78555a4034f9bfed5977f44306fd1642b339f1be8b78a74b1"
+    },
+    {
+      "path": "jobs/E1_S2_p27_d1_s68/config.json",
+      "sha256": "c829134875cf8ad4e149b17112de862a2ff4c3aebbdcb97bfd5d4df58fd3b9ea"
+    },
+    {
+      "path": "jobs/E1_S2_p27_d1_s68/provenance.json",
+      "sha256": "7125203baaacf41969745f3965b55d329ff7b0572c619717b5c4a0d3bb9c5b08"
+    },
+    {
+      "path": "jobs/E1_S2_p27_d1_s69/untrained.pt",
+      "sha256": "169437b1bb990e27de7ad35aa950c749fa6b06d97dd2cafe0a6ca57cc6e145a4"
+    },
+    {
+      "path": "jobs/E1_S2_p27_d1_s69/classify.pt",
+      "sha256": "0e0f7ac55727776b304ad761ff416652b61e7a1103c82e543c0f24991a5655b5"
+    },
+    {
+      "path": "jobs/E1_S2_p27_d1_s69/untrained.json",
+      "sha256": "20ebd77407930b6c9ae6667a0435a0324d8fa17284abed75d06bf5532e9a4f0e"
+    },
+    {
+      "path": "jobs/E1_S2_p27_d1_s69/classify.json",
+      "sha256": "9d2c1160ad6ebc805132c8c49e0a4b8d157b8b8018662089f342033af02f552f"
+    },
+    {
+      "path": "jobs/E1_S2_p27_d1_s69/config.json",
+      "sha256": "1235dbe82b609d14bd7227382d7d363d8d8c953e3fd07cd9578f65a8a6587adb"
+    },
+    {
+      "path": "jobs/E1_S2_p27_d1_s69/provenance.json",
+      "sha256": "56d4927dd18a86c6191e997b31b94329b0b745ed2a5a91a3c009f870dcc7d2bd"
+    }
+  ]
+}

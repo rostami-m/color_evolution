@@ -1,0 +1,7 @@
+{
+  "status": "passed",
+  "checked_group_means": 11616,
+  "observations": 1920,
+  "all_group_counts_and_means_match": true,
+  "display": "Available-case descriptive means; no error bars, new hypothesis tests, or pooled partitions."
+}

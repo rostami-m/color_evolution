@@ -1,0 +1,23 @@
+{
+  "batch_size": 128,
+  "condition": "S3_p21_d1",
+  "decode": true,
+  "dilation": 1,
+  "epochs": 80,
+  "id": "E1_S3_p21_d1_s74",
+  "models": [
+    "untrained",
+    "classify",
+    "regress",
+    "shuffled"
+  ],
+  "n_test": 1000,
+  "n_train": 4000,
+  "n_validation": 800,
+  "noise": "iid",
+  "patch_size": 21,
+  "probes": true,
+  "seed": 74,
+  "stage": "E1",
+  "training_device": "mps"
+}

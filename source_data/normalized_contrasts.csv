@@ -1,0 +1,5 @@
+family,id,partition,mean,ci_low,ci_high,median,n,n_total,n_positive,n_negative,n_ties,two_sided_p,holm_p,family_size
+normalized,S0/normalized_objective_interaction,S0,0.0,0.0,0.0,0.0,20,20,0,0,20,1.0,1.0,4
+normalized,S1/normalized_objective_interaction,S1,-0.0125,-0.0375,0.0125,0.0,20,20,1,3,16,0.625,1.0,4
+normalized,S2/normalized_objective_interaction,S2,-0.0375,-0.06875,-0.0125,0.0,20,20,0,5,15,0.0625,0.25,4
+normalized,S3/normalized_objective_interaction,S3,0.0,-0.01875,0.01875,0.0,20,20,1,1,18,1.0,1.0,4

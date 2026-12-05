@@ -1,0 +1,2262 @@
+{
+  "analysis_device": "cpu",
+  "cardinal_axes_log_lms_degrees": [
+    56.51497756841943,
+    113.52397262923729,
+    137.91176805813078,
+    77.54060914378532,
+    55.66421447591355,
+    40.082288832211816,
+    14.25373451786598,
+    67.59189237500551
+  ],
+  "cardinal_axes_reference_lms": [
+    0.166070313070803,
+    0.1652801851068029,
+    0.14387284698543223
+  ],
+  "config": {
+    "batch_size": 128,
+    "condition": "S2_p9_d1",
+    "decode": true,
+    "dilation": 1,
+    "epochs": 80,
+    "id": "E1_S2_p9_d1_s62",
+    "models": [
+      "untrained",
+      "classify",
+      "regress",
+      "shuffled"
+    ],
+    "n_test": 1000,
+    "n_train": 4000,
+    "n_validation": 800,
+    "noise": "iid",
+    "patch_size": 9,
+    "probes": true,
+    "seed": 62,
+    "stage": "E1",
+    "training_device": "mps"
+  },
+  "decodability": {
+    "interpretation": "Separate decoding tasks; no information-theoretic ordering from unlike scores",
+    "preprocessing": "Fit on training partition only; hyperparameters selected on validation; final test untouched",
+    "rows": [
+      {
+        "classifier_C": 0.01,
+        "constant_train_mean_test_rmse": 6398.776673110858,
+        "majority_train_class_test_accuracy": 0.5,
+        "ridge_alpha": 100.0,
+        "sensor_noise": 0.0,
+        "test_classification_accuracy": 0.484,
+        "test_illuminant_r2": -0.10825505453982553,
+        "test_illuminant_rmse": 6732.48661293768
+      },
+      {
+        "classifier_C": 0.01,
+        "constant_train_mean_test_rmse": 6398.776673110858,
+        "majority_train_class_test_accuracy": 0.5,
+        "ridge_alpha": 100.0,
+        "sensor_noise": 0.02,
+        "test_classification_accuracy": 0.488,
+        "test_illuminant_r2": -0.17769260947877652,
+        "test_illuminant_rmse": 6940.194039964269
+      },
+      {
+        "classifier_C": 1.0,
+        "constant_train_mean_test_rmse": 6398.776673110858,
+        "majority_train_class_test_accuracy": 0.5,
+        "ridge_alpha": 100.0,
+        "sensor_noise": 0.05,
+        "test_classification_accuracy": 0.59,
+        "test_illuminant_r2": -0.01153074362326767,
+        "test_illuminant_rmse": 6431.987350181978
+      }
+    ]
+  },
+  "gate_note": "All seeds primary; accuracy gate is a separately reported classifier sensitivity subset",
+  "illusions": {
+    "axes": {
+      "BY": {
+        "calibration_local_norm": 0.0,
+        "calibration_readout_norm": 0.0,
+        "checkerboard": [
+          {
+            "cell_pixels": 1,
+            "local_target_shift": null,
+            "phase": -1,
+            "readout_shift": null
+          },
+          {
+            "cell_pixels": 1,
+            "local_target_shift": null,
+            "phase": 1,
+            "readout_shift": null
+          }
+        ],
+        "cornsweet": [
+          {
+            "distant_signed_difference": null,
+            "left_roi": [
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "near_left_roi": [
+              8,
+              9,
+              10
+            ],
+            "near_right_roi": [
+              15,
+              16,
+              17
+            ],
+            "near_signed_difference": null,
+            "polarity": 1,
+            "profile": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.06,
+              0.12,
+              -0.12,
+              -0.06,
+              -0.0,
+              -0.0,
+              -0.0,
+              -0.0,
+              -0.0,
+              -0.0,
+              -0.0,
+              -0.0,
+              -0.0,
+              -0.0,
+              -0.0,
+              -0.0
+            ],
+            "response": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            "right_roi": [
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24
+            ]
+          },
+          {
+            "distant_signed_difference": null,
+            "left_roi": [
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "near_left_roi": [
+              8,
+              9,
+              10
+            ],
+            "near_right_roi": [
+              15,
+              16,
+              17
+            ],
+            "near_signed_difference": null,
+            "polarity": -1,
+            "profile": [
+              -0.0,
+              -0.0,
+              -0.0,
+              -0.0,
+              -0.0,
+              -0.0,
+              -0.0,
+              -0.0,
+              -0.0,
+              -0.0,
+              -0.0,
+              -0.06,
+              -0.12,
+              0.12,
+              0.06,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "response": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            "right_roi": [
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24
+            ]
+          },
+          {
+            "distant_signed_difference": null,
+            "left_roi": [
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "near_left_roi": [
+              8,
+              9,
+              10
+            ],
+            "near_right_roi": [
+              15,
+              16,
+              17
+            ],
+            "near_signed_difference": null,
+            "polarity": 0,
+            "profile": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              -0.0,
+              -0.0,
+              -0.0,
+              -0.0,
+              -0.0,
+              -0.0,
+              -0.0,
+              -0.0,
+              -0.0,
+              -0.0,
+              -0.0,
+              -0.0,
+              -0.0,
+              -0.0
+            ],
+            "response": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            "right_roi": [
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24
+            ]
+          }
+        ],
+        "mach": [
+          {
+            "control": "ramp",
+            "high_join_signed_residual": null,
+            "low_join_signed_residual": null,
+            "profile": [
+              -0.15,
+              -0.15,
+              -0.15,
+              -0.15,
+              -0.15,
+              -0.15,
+              -0.15,
+              -0.15,
+              -0.15,
+              -0.15,
+              -0.11666666666666667,
+              -0.08333333333333333,
+              -0.05,
+              -0.016666666666666663,
+              0.016666666666666663,
+              0.04999999999999999,
+              0.08333333333333334,
+              0.11666666666666667,
+              0.15,
+              0.15,
+              0.15,
+              0.15,
+              0.15,
+              0.15,
+              0.15,
+              0.15,
+              0.15
+            ],
+            "response": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          },
+          {
+            "control": "reversed",
+            "high_join_signed_residual": null,
+            "low_join_signed_residual": null,
+            "profile": [
+              0.15,
+              0.15,
+              0.15,
+              0.15,
+              0.15,
+              0.15,
+              0.15,
+              0.15,
+              0.15,
+              0.15,
+              0.11666666666666667,
+              0.08333333333333333,
+              0.05,
+              0.016666666666666663,
+              -0.016666666666666663,
+              -0.04999999999999999,
+              -0.08333333333333334,
+              -0.11666666666666667,
+              -0.15,
+              -0.15,
+              -0.15,
+              -0.15,
+              -0.15,
+              -0.15,
+              -0.15,
+              -0.15,
+              -0.15
+            ],
+            "response": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          },
+          {
+            "control": "linear",
+            "high_join_signed_residual": null,
+            "low_join_signed_residual": null,
+            "profile": [
+              -0.15,
+              -0.13846153846153847,
+              -0.12692307692307692,
+              -0.11538461538461539,
+              -0.10384615384615384,
+              -0.09230769230769231,
+              -0.08076923076923077,
+              -0.06923076923076923,
+              -0.057692307692307696,
+              -0.046153846153846156,
+              -0.03461538461538462,
+              -0.023076923076923078,
+              -0.011538461538461553,
+              0.0,
+              0.011538461538461525,
+              0.023076923076923078,
+              0.0346153846153846,
+              0.04615384615384613,
+              0.05769230769230768,
+              0.0692307692307692,
+              0.08076923076923076,
+              0.09230769230769229,
+              0.10384615384615384,
+              0.11538461538461539,
+              0.1269230769230769,
+              0.13846153846153844,
+              0.15
+            ],
+            "response": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          },
+          {
+            "control": "flat",
+            "high_join_signed_residual": null,
+            "low_join_signed_residual": null,
+            "profile": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "response": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          }
+        ],
+        "simultaneous": [
+          {
+            "local_interior_shift": null,
+            "local_target_shift": null,
+            "readout_shift": null,
+            "surround_contrast": -0.15
+          },
+          {
+            "local_interior_shift": null,
+            "local_target_shift": null,
+            "readout_shift": null,
+            "surround_contrast": 0.15
+          }
+        ],
+        "watercolor": {
+          "closed": {
+            "far_interior_shift": null,
+            "far_roi": [
+              12,
+              15
+            ],
+            "near_contour_shift": null
+          },
+          "closed_reversed": {
+            "far_interior_shift": null,
+            "far_roi": [
+              12,
+              15
+            ],
+            "near_contour_shift": null
+          },
+          "open": {
+            "far_interior_shift": null,
+            "far_roi": [
+              12,
+              15
+            ],
+            "near_contour_shift": null
+          },
+          "removed": {
+            "far_interior_shift": null,
+            "far_roi": [
+              12,
+              15
+            ],
+            "near_contour_shift": null
+          }
+        }
+      },
+      "RG": {
+        "calibration_local_norm": 0.0,
+        "calibration_readout_norm": 0.0,
+        "checkerboard": [
+          {
+            "cell_pixels": 1,
+            "local_target_shift": null,
+            "phase": -1,
+            "readout_shift": null
+          },
+          {
+            "cell_pixels": 1,
+            "local_target_shift": null,
+            "phase": 1,
+            "readout_shift": null
+          }
+        ],
+        "cornsweet": [
+          {
+            "distant_signed_difference": null,
+            "left_roi": [
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "near_left_roi": [
+              8,
+              9,
+              10
+            ],
+            "near_right_roi": [
+              15,
+              16,
+              17
+            ],
+            "near_signed_difference": null,
+            "polarity": 1,
+            "profile": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.06,
+              0.12,
+              -0.12,
+              -0.06,
+              -0.0,
+              -0.0,
+              -0.0,
+              -0.0,
+              -0.0,
+              -0.0,
+              -0.0,
+              -0.0,
+              -0.0,
+              -0.0,
+              -0.0,
+              -0.0
+            ],
+            "response": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            "right_roi": [
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24
+            ]
+          },
+          {
+            "distant_signed_difference": null,
+            "left_roi": [
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "near_left_roi": [
+              8,
+              9,
+              10
+            ],
+            "near_right_roi": [
+              15,
+              16,
+              17
+            ],
+            "near_signed_difference": null,
+            "polarity": -1,
+            "profile": [
+              -0.0,
+              -0.0,
+              -0.0,
+              -0.0,
+              -0.0,
+              -0.0,
+              -0.0,
+              -0.0,
+              -0.0,
+              -0.0,
+              -0.0,
+              -0.06,
+              -0.12,
+              0.12,
+              0.06,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "response": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            "right_roi": [
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24
+            ]
+          },
+          {
+            "distant_signed_difference": null,
+            "left_roi": [
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "near_left_roi": [
+              8,
+              9,
+              10
+            ],
+            "near_right_roi": [
+              15,
+              16,
+              17
+            ],
+            "near_signed_difference": null,
+            "polarity": 0,
+            "profile": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              -0.0,
+              -0.0,
+              -0.0,
+              -0.0,
+              -0.0,
+              -0.0,
+              -0.0,
+              -0.0,
+              -0.0,
+              -0.0,
+              -0.0,
+              -0.0,
+              -0.0,
+              -0.0
+            ],
+            "response": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            "right_roi": [
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24
+            ]
+          }
+        ],
+        "mach": [
+          {
+            "control": "ramp",
+            "high_join_signed_residual": null,
+            "low_join_signed_residual": null,
+            "profile": [
+              -0.15,
+              -0.15,
+              -0.15,
+              -0.15,
+              -0.15,
+              -0.15,
+              -0.15,
+              -0.15,
+              -0.15,
+              -0.15,
+              -0.11666666666666667,
+              -0.08333333333333333,
+              -0.05,
+              -0.016666666666666663,
+              0.016666666666666663,
+              0.04999999999999999,
+              0.08333333333333334,
+              0.11666666666666667,
+              0.15,
+              0.15,
+              0.15,
+              0.15,
+              0.15,
+              0.15,
+              0.15,
+              0.15,
+              0.15
+            ],
+            "response": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          },
+          {
+            "control": "reversed",
+            "high_join_signed_residual": null,
+            "low_join_signed_residual": null,
+            "profile": [
+              0.15,
+              0.15,
+              0.15,
+              0.15,
+              0.15,
+              0.15,
+              0.15,
+              0.15,
+              0.15,
+              0.15,
+              0.11666666666666667,
+              0.08333333333333333,
+              0.05,
+              0.016666666666666663,
+              -0.016666666666666663,
+              -0.04999999999999999,
+              -0.08333333333333334,
+              -0.11666666666666667,
+              -0.15,
+              -0.15,
+              -0.15,
+              -0.15,
+              -0.15,
+              -0.15,
+              -0.15,
+              -0.15,
+              -0.15
+            ],
+            "response": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          },
+          {
+            "control": "linear",
+            "high_join_signed_residual": null,
+            "low_join_signed_residual": null,
+            "profile": [
+              -0.15,
+              -0.13846153846153847,
+              -0.12692307692307692,
+              -0.11538461538461539,
+              -0.10384615384615384,
+              -0.09230769230769231,
+              -0.08076923076923077,
+              -0.06923076923076923,
+              -0.057692307692307696,
+              -0.046153846153846156,
+              -0.03461538461538462,
+              -0.023076923076923078,
+              -0.011538461538461553,
+              0.0,
+              0.011538461538461525,
+              0.023076923076923078,
+              0.0346153846153846,
+              0.04615384615384613,
+              0.05769230769230768,
+              0.0692307692307692,
+              0.08076923076923076,
+              0.09230769230769229,
+              0.10384615384615384,
+              0.11538461538461539,
+              0.1269230769230769,
+              0.13846153846153844,
+              0.15
+            ],
+            "response": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          },
+          {
+            "control": "flat",
+            "high_join_signed_residual": null,
+            "low_join_signed_residual": null,
+            "profile": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "response": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          }
+        ],
+        "simultaneous": [
+          {
+            "local_interior_shift": null,
+            "local_target_shift": null,
+            "readout_shift": null,
+            "surround_contrast": -0.15
+          },
+          {
+            "local_interior_shift": null,
+            "local_target_shift": null,
+            "readout_shift": null,
+            "surround_contrast": 0.15
+          }
+        ],
+        "watercolor": {
+          "closed": {
+            "far_interior_shift": null,
+            "far_roi": [
+              12,
+              15
+            ],
+            "near_contour_shift": null
+          },
+          "closed_reversed": {
+            "far_interior_shift": null,
+            "far_roi": [
+              12,
+              15
+            ],
+            "near_contour_shift": null
+          },
+          "open": {
+            "far_interior_shift": null,
+            "far_roi": [
+              12,
+              15
+            ],
+            "near_contour_shift": null
+          },
+          "removed": {
+            "far_interior_shift": null,
+            "far_roi": [
+              12,
+              15
+            ],
+            "near_contour_shift": null
+          }
+        }
+      },
+      "luminance": {
+        "calibration_local_norm": 0.0,
+        "calibration_readout_norm": 0.0,
+        "checkerboard": [
+          {
+            "cell_pixels": 1,
+            "local_target_shift": null,
+            "phase": -1,
+            "readout_shift": null
+          },
+          {
+            "cell_pixels": 1,
+            "local_target_shift": null,
+            "phase": 1,
+            "readout_shift": null
+          }
+        ],
+        "cornsweet": [
+          {
+            "distant_signed_difference": null,
+            "left_roi": [
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "near_left_roi": [
+              8,
+              9,
+              10
+            ],
+            "near_right_roi": [
+              15,
+              16,
+              17
+            ],
+            "near_signed_difference": null,
+            "polarity": 1,
+            "profile": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.06,
+              0.12,
+              -0.12,
+              -0.06,
+              -0.0,
+              -0.0,
+              -0.0,
+              -0.0,
+              -0.0,
+              -0.0,
+              -0.0,
+              -0.0,
+              -0.0,
+              -0.0,
+              -0.0,
+              -0.0
+            ],
+            "response": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            "right_roi": [
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24
+            ]
+          },
+          {
+            "distant_signed_difference": null,
+            "left_roi": [
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "near_left_roi": [
+              8,
+              9,
+              10
+            ],
+            "near_right_roi": [
+              15,
+              16,
+              17
+            ],
+            "near_signed_difference": null,
+            "polarity": -1,
+            "profile": [
+              -0.0,
+              -0.0,
+              -0.0,
+              -0.0,
+              -0.0,
+              -0.0,
+              -0.0,
+              -0.0,
+              -0.0,
+              -0.0,
+              -0.0,
+              -0.06,
+              -0.12,
+              0.12,
+              0.06,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "response": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            "right_roi": [
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24
+            ]
+          },
+          {
+            "distant_signed_difference": null,
+            "left_roi": [
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "near_left_roi": [
+              8,
+              9,
+              10
+            ],
+            "near_right_roi": [
+              15,
+              16,
+              17
+            ],
+            "near_signed_difference": null,
+            "polarity": 0,
+            "profile": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              -0.0,
+              -0.0,
+              -0.0,
+              -0.0,
+              -0.0,
+              -0.0,
+              -0.0,
+              -0.0,
+              -0.0,
+              -0.0,
+              -0.0,
+              -0.0,
+              -0.0,
+              -0.0
+            ],
+            "response": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            "right_roi": [
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24
+            ]
+          }
+        ],
+        "mach": [
+          {
+            "control": "ramp",
+            "high_join_signed_residual": null,
+            "low_join_signed_residual": null,
+            "profile": [
+              -0.15,
+              -0.15,
+              -0.15,
+              -0.15,
+              -0.15,
+              -0.15,
+              -0.15,
+              -0.15,
+              -0.15,
+              -0.15,
+              -0.11666666666666667,
+              -0.08333333333333333,
+              -0.05,
+              -0.016666666666666663,
+              0.016666666666666663,
+              0.04999999999999999,
+              0.08333333333333334,
+              0.11666666666666667,
+              0.15,
+              0.15,
+              0.15,
+              0.15,
+              0.15,
+              0.15,
+              0.15,
+              0.15,
+              0.15
+            ],
+            "response": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          },
+          {
+            "control": "reversed",
+            "high_join_signed_residual": null,
+            "low_join_signed_residual": null,
+            "profile": [
+              0.15,
+              0.15,
+              0.15,
+              0.15,
+              0.15,
+              0.15,
+              0.15,
+              0.15,
+              0.15,
+              0.15,
+              0.11666666666666667,
+              0.08333333333333333,
+              0.05,
+              0.016666666666666663,
+              -0.016666666666666663,
+              -0.04999999999999999,
+              -0.08333333333333334,
+              -0.11666666666666667,
+              -0.15,
+              -0.15,
+              -0.15,
+              -0.15,
+              -0.15,
+              -0.15,
+              -0.15,
+              -0.15,
+              -0.15
+            ],
+            "response": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          },
+          {
+            "control": "linear",
+            "high_join_signed_residual": null,
+            "low_join_signed_residual": null,
+            "profile": [
+              -0.15,
+              -0.13846153846153847,
+              -0.12692307692307692,
+              -0.11538461538461539,
+              -0.10384615384615384,
+              -0.09230769230769231,
+              -0.08076923076923077,
+              -0.06923076923076923,
+              -0.057692307692307696,
+              -0.046153846153846156,
+              -0.03461538461538462,
+              -0.023076923076923078,
+              -0.011538461538461553,
+              0.0,
+              0.011538461538461525,
+              0.023076923076923078,
+              0.0346153846153846,
+              0.04615384615384613,
+              0.05769230769230768,
+              0.0692307692307692,
+              0.08076923076923076,
+              0.09230769230769229,
+              0.10384615384615384,
+              0.11538461538461539,
+              0.1269230769230769,
+              0.13846153846153844,
+              0.15
+            ],
+            "response": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          },
+          {
+            "control": "flat",
+            "high_join_signed_residual": null,
+            "low_join_signed_residual": null,
+            "profile": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "response": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          }
+        ],
+        "simultaneous": [
+          {
+            "local_interior_shift": null,
+            "local_target_shift": null,
+            "readout_shift": null,
+            "surround_contrast": -0.15
+          },
+          {
+            "local_interior_shift": null,
+            "local_target_shift": null,
+            "readout_shift": null,
+            "surround_contrast": 0.15
+          }
+        ],
+        "watercolor": {
+          "closed": {
+            "far_interior_shift": null,
+            "far_roi": [
+              12,
+              15
+            ],
+            "near_contour_shift": null
+          },
+          "closed_reversed": {
+            "far_interior_shift": null,
+            "far_roi": [
+              12,
+              15
+            ],
+            "near_contour_shift": null
+          },
+          "open": {
+            "far_interior_shift": null,
+            "far_roi": [
+              12,
+              15
+            ],
+            "near_contour_shift": null
+          },
+          "removed": {
+            "far_interior_shift": null,
+            "far_roi": [
+              12,
+              15
+            ],
+            "near_contour_shift": null
+          }
+        }
+      }
+    },
+    "caveat": "Local features and global readout are reported separately; no human appearance inference.",
+    "contrast_amplitude": 0.15,
+    "geometry": {
+      "patch_size": 9,
+      "target_size": 3
+    },
+    "receptive_field_radius": 1,
+    "units": "equivalent input contrast projected on independent calibration slope"
+  },
+  "input_preprocessing": "Raw cone excitations in model units; no channel standardization. Reference uses mean training spectra under standard cones and 6500 K.",
+  "learning_curve": [],
+  "metrics": {
+    "double_opponency_score": 0.18029089643853297,
+    "double_opponent_fraction": 0.0,
+    "inference_unit": "seed block, not filter",
+    "legacy": {
+      "chromatic_power": [
+        0.18604424595832825,
+        0.2091040164232254,
+        0.17377835512161255,
+        0.18156351149082184,
+        0.20361284911632538,
+        0.20638424158096313,
+        0.18428491055965424,
+        0.15747776627540588
+      ],
+      "double_opponency_score": [
+        0.08268633153703477,
+        0.0464675592051612,
+        0.07723482449849446,
+        0.06052117049694061,
+        0.09049459960725571,
+        0.06879474719365437,
+        0.08190440469317965,
+        0.05249258875846863
+      ],
+      "double_opponent_fraction": 0.0,
+      "threshold": 0.10034426748752592
+    },
+    "n_filters": 8,
+    "normalized_chromatic_power": 0.6696553971269298,
+    "null_threshold": 0.3744958279169721,
+    "per_filter": {
+      "axis_coherence": [
+        0.8610648086704997,
+        0.1833319778469805,
+        0.37046188835057897,
+        0.5031482032818725,
+        0.34217814658120144,
+        0.2742635586295398,
+        0.38095998735221803,
+        0.06501408050865533
+      ],
+      "double_opponency_score": [
+        0.37326356344890266,
+        0.11963488927893635,
+        0.18856291367503045,
+        0.2779781100026404,
+        0.19758215312368865,
+        0.13863117782972106,
+        0.12783506123943614,
+        0.018839302909907936
+      ],
+      "double_opponent_fraction": 0.0,
+      "normalized_chromatic_power": [
+        0.7163586141061261,
+        0.8488241303424706,
+        0.6537837618261434,
+        0.6627229517009013,
+        0.6014978438510377,
+        0.7665279978699107,
+        0.5366199227082757,
+        0.5709079546105729
+      ],
+      "null_threshold": 0.3744958279169721,
+      "preferred_axis_degrees": [
+        58.85539543529032,
+        111.60258328352847,
+        135.29094047063973,
+        78.53139015170301,
+        58.03861430422899,
+        42.70137106980985,
+        15.635297931116753,
+        69.32732946770435
+      ],
+      "preferred_axis_lms": [
+        [
+          0.01631016387040103,
+          -0.7151207698691274,
+          0.6988106059987265
+        ],
+        [
+          -0.6399058942018236,
+          -0.11923987493096465,
+          0.7591457691327883
+        ],
+        [
+          -0.7897380421201364,
+          0.21532691284812241,
+          0.5744111292720141
+        ],
+        [
+          -0.25950233897961295,
+          -0.5406918944970489,
+          0.8001942334766619
+        ],
+        [
+          0.027945373301981595,
+          -0.720665188438904,
+          0.6927198151369224
+        ],
+        [
+          -0.24278691327119517,
+          0.7965163240147021,
+          -0.5537294107435069
+        ],
+        [
+          -0.5709132264239484,
+          0.7909697840796065,
+          -0.22005655765565815
+        ],
+        [
+          -0.13233329324370344,
+          -0.6315911370140295,
+          0.7639244302577328
+        ]
+      ],
+      "raw_chromatic_power": [
+        0.22959889003020678,
+        0.2513828677243686,
+        0.18266836616625434,
+        0.2092088398106387,
+        0.2366518037101374,
+        0.25814531015053804,
+        0.20365818243889847,
+        0.16636621864723913
+      ],
+      "spatial_sign_balance": [
+        0.6051308164826807,
+        0.768779707042299,
+        0.7785358476933193,
+        0.8336478992055073,
+        0.9599781966024201,
+        0.6594240524700299,
+        0.6253221721512088,
+        0.5075645829764452
+      ]
+    },
+    "raw_chromatic_power": 0.21721005983478517
+  },
+  "mode": "untrained",
+  "mps_peak_driver_bytes": null,
+  "parameters": 438,
+  "performance": {
+    "illuminant_extrapolation": {
+      "accuracy": 0.5,
+      "balanced_accuracy": 0.5,
+      "class_recall": [
+        1.0,
+        0.0
+      ],
+      "n": 1000
+    },
+    "test": {
+      "accuracy": 0.5,
+      "balanced_accuracy": 0.5,
+      "class_recall": [
+        1.0,
+        0.0
+      ],
+      "n": 1000
+    },
+    "train": {
+      "accuracy": 0.50025,
+      "balanced_accuracy": 0.50025,
+      "class_recall": [
+        1.0,
+        0.0005
+      ],
+      "n": 4000
+    },
+    "validation": {
+      "accuracy": 0.5,
+      "balanced_accuracy": 0.5,
+      "class_recall": [
+        1.0,
+        0.0
+      ],
+      "n": 800
+    }
+  },
+  "precision": "float32",
+  "seed": 62,
+  "sensitivity": {
+    "interpretation": "Matched-nuisance finite-difference representation sensitivity; not JND or psychophysical threshold",
+    "rows": [
+      {
+        "actual_lms_step": 0.001855360227636993,
+        "normalized_sensitivity": 0.00044120210804976523,
+        "sensitivity": 3.6520984281196434e-07,
+        "target_contrast": -0.25
+      },
+      {
+        "actual_lms_step": 0.001855360227636993,
+        "normalized_sensitivity": 0.000371562346117571,
+        "sensitivity": 3.075646475281246e-07,
+        "target_contrast": -0.23333333333333334
+      },
+      {
+        "actual_lms_step": 0.001855360227636993,
+        "normalized_sensitivity": 0.00046463016769848764,
+        "sensitivity": 3.846026572773553e-07,
+        "target_contrast": -0.21666666666666667
+      },
+      {
+        "actual_lms_step": 0.001855360227636993,
+        "normalized_sensitivity": 0.0003386430616956204,
+        "sensitivity": 2.8031541887685307e-07,
+        "target_contrast": -0.2
+      },
+      {
+        "actual_lms_step": 0.001855360227636993,
+        "normalized_sensitivity": 0.0002744349476415664,
+        "sensitivity": 2.2716652381404856e-07,
+        "target_contrast": -0.18333333333333335
+      },
+      {
+        "actual_lms_step": 0.001855360227636993,
+        "normalized_sensitivity": 0.0005500731058418751,
+        "sensitivity": 4.553288590614102e-07,
+        "target_contrast": -0.16666666666666669
+      },
+      {
+        "actual_lms_step": 0.001855360227636993,
+        "normalized_sensitivity": 0.00035133183700963855,
+        "sensitivity": 2.908186615968589e-07,
+        "target_contrast": -0.15
+      },
+      {
+        "actual_lms_step": 0.001855360227636993,
+        "normalized_sensitivity": 0.0003700409724842757,
+        "sensitivity": 3.0630531000497285e-07,
+        "target_contrast": -0.13333333333333333
+      },
+      {
+        "actual_lms_step": 0.001855360227636993,
+        "normalized_sensitivity": 0.0004188947204966098,
+        "sensitivity": 3.467447697858006e-07,
+        "target_contrast": -0.11666666666666667
+      },
+      {
+        "actual_lms_step": 0.001855360227636993,
+        "normalized_sensitivity": 0.00036494090454652905,
+        "sensitivity": 3.0208374823814665e-07,
+        "target_contrast": -0.1
+      },
+      {
+        "actual_lms_step": 0.001855360227636993,
+        "normalized_sensitivity": 0.00035637972177937627,
+        "sensitivity": 2.9499710763047915e-07,
+        "target_contrast": -0.08333333333333334
+      },
+      {
+        "actual_lms_step": 0.001855360227636993,
+        "normalized_sensitivity": 0.00034324050648137927,
+        "sensitivity": 2.841210289261653e-07,
+        "target_contrast": -0.06666666666666668
+      },
+      {
+        "actual_lms_step": 0.001855360227636993,
+        "normalized_sensitivity": 0.0003678270149976015,
+        "sensitivity": 3.04472848711157e-07,
+        "target_contrast": -0.04999999999999999
+      },
+      {
+        "actual_lms_step": 0.001855360227636993,
+        "normalized_sensitivity": 0.00033321857335977256,
+        "sensitivity": 2.7582527195590956e-07,
+        "target_contrast": -0.033333333333333326
+      },
+      {
+        "actual_lms_step": 0.001855360227636993,
+        "normalized_sensitivity": 0.0005251406109891832,
+        "sensitivity": 4.346907758190355e-07,
+        "target_contrast": -0.016666666666666663
+      },
+      {
+        "actual_lms_step": 0.001855360227636993,
+        "normalized_sensitivity": 0.0005064779543317854,
+        "sensitivity": 4.1924269567061856e-07,
+        "target_contrast": 0.0
+      },
+      {
+        "actual_lms_step": 0.001855360227636993,
+        "normalized_sensitivity": 0.0004395674914121628,
+        "sensitivity": 3.6385674206940166e-07,
+        "target_contrast": 0.016666666666666663
+      },
+      {
+        "actual_lms_step": 0.001855360227636993,
+        "normalized_sensitivity": 0.00032466845004819334,
+        "sensitivity": 2.687478399820975e-07,
+        "target_contrast": 0.033333333333333326
+      },
+      {
+        "actual_lms_step": 0.001855360227636993,
+        "normalized_sensitivity": 0.0003918841539416462,
+        "sensitivity": 3.243862920498941e-07,
+        "target_contrast": 0.04999999999999999
+      },
+      {
+        "actual_lms_step": 0.001855360227636993,
+        "normalized_sensitivity": 0.0006128560635261238,
+        "sensitivity": 5.072981252851605e-07,
+        "target_contrast": 0.06666666666666665
+      },
+      {
+        "actual_lms_step": 0.001855360227636993,
+        "normalized_sensitivity": 0.0003926896315533668,
+        "sensitivity": 3.2505312219655025e-07,
+        "target_contrast": 0.08333333333333331
+      },
+      {
+        "actual_lms_step": 0.001855360227636993,
+        "normalized_sensitivity": 0.0003779781109187752,
+        "sensitivity": 3.128754144654522e-07,
+        "target_contrast": 0.09999999999999998
+      },
+      {
+        "actual_lms_step": 0.001855360227636993,
+        "normalized_sensitivity": 0.00042484269943088293,
+        "sensitivity": 3.5166803513675404e-07,
+        "target_contrast": 0.11666666666666664
+      },
+      {
+        "actual_lms_step": 0.001855360227636993,
+        "normalized_sensitivity": 0.00035894138272851706,
+        "sensitivity": 2.9711753768424387e-07,
+        "target_contrast": 0.1333333333333333
+      },
+      {
+        "actual_lms_step": 0.001855360227636993,
+        "normalized_sensitivity": 0.00039417934021912515,
+        "sensitivity": 3.262861980601883e-07,
+        "target_contrast": 0.15000000000000002
+      },
+      {
+        "actual_lms_step": 0.001855360227636993,
+        "normalized_sensitivity": 0.0004135308845434338,
+        "sensitivity": 3.4230461665174516e-07,
+        "target_contrast": 0.16666666666666669
+      },
+      {
+        "actual_lms_step": 0.001855360227636993,
+        "normalized_sensitivity": 0.00039864543941803277,
+        "sensitivity": 3.29983009805801e-07,
+        "target_contrast": 0.18333333333333335
+      },
+      {
+        "actual_lms_step": 0.001855360227636993,
+        "normalized_sensitivity": 0.000521294423379004,
+        "sensitivity": 4.315071464588982e-07,
+        "target_contrast": 0.2
+      },
+      {
+        "actual_lms_step": 0.001855360227636993,
+        "normalized_sensitivity": 0.0004754968686029315,
+        "sensitivity": 3.9359764514301787e-07,
+        "target_contrast": 0.21666666666666667
+      },
+      {
+        "actual_lms_step": 0.001855360227636993,
+        "normalized_sensitivity": 0.0005657149595208466,
+        "sensitivity": 4.682765961661062e-07,
+        "target_contrast": 0.23333333333333334
+      },
+      {
+        "actual_lms_step": 0.001855360227636993,
+        "normalized_sensitivity": 0.00046193532762117684,
+        "sensitivity": 3.8237186572587234e-07,
+        "target_contrast": 0.25
+      }
+    ]
+  },
+  "training_device": "cpu_initialization",
+  "training_seconds": 2.498272806406021e-07,
+  "validation_gate": false
+}

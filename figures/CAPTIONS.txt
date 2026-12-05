@@ -1,0 +1,41 @@
+focused_size_context.pdf
+Size controls for task-driven color responses. All panels use scene allocation
+S0 and training seeds 60–79; points/bars are available-case descriptive means.
+(A) The amplitude-based first-layer spatial-opponency count declines across
+9×9, 15×15, 27×27 classification training, whereas regression, shuffled-label,
+and initialized controls remain low. Counts refer to eight model filters.
+(B) The amplitude-normalized fraction exceeding its initialization threshold
+is low after either objective; the large amplitude-count difference does not
+establish a comparable increase in normalized opponency. All cells in A/B
+contain20 seeds. (C) Classifier responses to a common 9×9 probe increase with
+training size, while responses measured at each training geometry do not
+follow the same trajectory. Initializations already produce positive local
+BY responses. Classifier n=19,20,19; initialization n=19 at each size.
+(D) Holding9×9-trained weights fixed, increasing the test target width from
+3 to 5 to 9 pixels reduces the mean local response; increasing sampling spacing
+to d=3 for the9-pixel target restores the response to the small-probe level
+(same19 valid seeds). Corresponding outer patterns are9,15,27pixels; target
+width remains one third of the outer pattern. (E/F) Training27×27 patterns with
+threefold sampling spacing restores the amplitude-based count and reduces
+the common 9×9 probe response relative to fixed-spacing 27×27 training. All
+models in F are evaluated at 9×9 with d=1; these differences therefore involve
+trained weights rather than a different test kernel. E contains20 seeds per
+bar; F contains19 per bar. Positive signed response denotes assimilation,
+not contrast. The separate paired support comparison uses18 common valid seeds;
+its confidence interval and original eight-test Holm family are retained in
+source_data/support27_contrasts.csv. Lines connect discrete conditions and
+do not establish monotonicity or a continuous scaling law.
+
+complete_size_sensitivity.pdf
+All completed classifier size curves, displayed separately for the four
+related scene allocations S0–S3. Training sizes 9, 15, 21, 27, 45 correspond to
+target widths 3, 5, 7, 9, 15 with sampling spacing d=1. The plots show the original
+amplitude-based count, continuous normalized score, normalized threshold
+fraction, common 9×9 local BY response, training-size local BY response, and
+classification accuracy. These are descriptive means, without new selected
+condition hypothesis tests. Every cell contains20 trained seeds before
+undefined calibration exclusions; exact n and excluded seed identities
+appear in the companion CSV. Scene allocations share the same eight natural
+scenes and are not pooled as independent datasets. Common-probe and native
+geometry responses can differ in direction and need not be monotonic;
+larger-pattern results do not imply that all contextual responses vanish.

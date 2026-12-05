@@ -1,0 +1,3815 @@
+{
+  "support27": {
+    "purpose": "Support dependence at 27 pixels, separately from the primary 45-pixel test.",
+    "family_size": 8,
+    "contrasts": [
+      {
+        "id": "S0/support27/common9_local_BY",
+        "label": "27/d3 \u2212 27/d1: common9_local_BY",
+        "expected_direction": "unspecified",
+        "summary": {
+          "mean": -0.02788128651758371,
+          "ci95": [
+            -0.04226347065424928,
+            -0.01720657258186548
+          ],
+          "n": 18,
+          "n_total": 20,
+          "valid_seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            79
+          ],
+          "undefined_seeds": [
+            70,
+            78
+          ],
+          "values_by_seed": {
+            "60": -0.004951874876179811,
+            "61": -0.017390274820425086,
+            "62": -0.01620948941954268,
+            "63": -0.0128763934009677,
+            "64": -0.025564363713166467,
+            "65": -0.0075943224472460324,
+            "66": -0.05926403152645277,
+            "67": -0.01955771043502693,
+            "68": -0.056868401263451884,
+            "69": -0.019383660200702264,
+            "70": null,
+            "71": -0.013829616769149622,
+            "72": -0.019286237711730894,
+            "73": -0.035422109422929574,
+            "74": -0.013686826617250653,
+            "75": -0.010301740687884732,
+            "76": -0.0072814779372880195,
+            "77": -0.04078840612588973,
+            "78": null,
+            "79": -0.12160621994122185
+          },
+          "median": -0.01833825626607799,
+          "median_ci95": [
+            -0.03049323656804802,
+            -0.013281610009109176
+          ],
+          "minimum": -0.12160621994122185,
+          "maximum": -0.004951874876179811,
+          "negative_count": 18
+        },
+        "sign_test": {
+          "two_sided_p": 7.62939453125e-06,
+          "n_nonzero": 18,
+          "n_positive": 0,
+          "n_negative": 18,
+          "n_ties": 0,
+          "holm_p": 6.103515625e-05,
+          "holm_family_size": 8
+        },
+        "partition": "S0",
+        "terms": [
+          {
+            "coefficient": 1,
+            "condition": "S0_p27_d3",
+            "mode": "classify",
+            "metric": "common9_local_BY"
+          },
+          {
+            "coefficient": -1,
+            "condition": "S0_p27_d1",
+            "mode": "classify",
+            "metric": "common9_local_BY"
+          }
+        ],
+        "mean_direction": "negative",
+        "sign_balance_direction": "negative"
+      },
+      {
+        "id": "S0/support27/amplitude_opponent_count",
+        "label": "27/d3 \u2212 27/d1: amplitude_opponent_count",
+        "expected_direction": "unspecified",
+        "summary": {
+          "mean": 3.15,
+          "ci95": [
+            2.15,
+            4.1
+          ],
+          "n": 20,
+          "n_total": 20,
+          "valid_seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            79
+          ],
+          "undefined_seeds": [],
+          "values_by_seed": {
+            "60": 0.0,
+            "61": 2.0,
+            "62": 3.0,
+            "63": 6.0,
+            "64": 4.0,
+            "65": 0.0,
+            "66": 0.0,
+            "67": 7.0,
+            "68": 7.0,
+            "69": 4.0,
+            "70": 4.0,
+            "71": 3.0,
+            "72": 3.0,
+            "73": 4.0,
+            "74": 0.0,
+            "75": 1.0,
+            "76": 2.0,
+            "77": 6.0,
+            "78": 2.0,
+            "79": 5.0
+          },
+          "median": 3.0,
+          "median_ci95": [
+            2.0,
+            4.0
+          ],
+          "minimum": 0.0,
+          "maximum": 7.0,
+          "negative_count": 0
+        },
+        "sign_test": {
+          "two_sided_p": 3.0517578125e-05,
+          "n_nonzero": 16,
+          "n_positive": 16,
+          "n_negative": 0,
+          "n_ties": 4,
+          "holm_p": 0.00018310546875,
+          "holm_family_size": 8
+        },
+        "partition": "S0",
+        "terms": [
+          {
+            "coefficient": 1,
+            "condition": "S0_p27_d3",
+            "mode": "classify",
+            "metric": "amplitude_opponent_count"
+          },
+          {
+            "coefficient": -1,
+            "condition": "S0_p27_d1",
+            "mode": "classify",
+            "metric": "amplitude_opponent_count"
+          }
+        ],
+        "mean_direction": "positive",
+        "sign_balance_direction": "positive"
+      },
+      {
+        "id": "S1/support27/common9_local_BY",
+        "label": "27/d3 \u2212 27/d1: common9_local_BY",
+        "expected_direction": "unspecified",
+        "summary": {
+          "mean": -0.018424417491623178,
+          "ci95": [
+            -0.029022175575486517,
+            -0.00871281005861477
+          ],
+          "n": 20,
+          "n_total": 20,
+          "valid_seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            79
+          ],
+          "undefined_seeds": [],
+          "values_by_seed": {
+            "60": -0.025193992202177946,
+            "61": -0.013056149855446897,
+            "62": -0.0028678903579043846,
+            "63": 0.03596912896922913,
+            "64": -0.019838290814871096,
+            "65": -0.0021521629686031135,
+            "66": -0.020229334722993146,
+            "67": -0.03788139233643601,
+            "68": -0.018332691540705416,
+            "69": -0.02130976575008286,
+            "70": -0.09411003243725054,
+            "71": -0.04374719088727565,
+            "72": -0.011438060279655486,
+            "73": 0.0012059094648414273,
+            "74": -0.011143809852150598,
+            "75": -0.017249894023587724,
+            "76": -0.010764784322852217,
+            "77": -0.015788804541702874,
+            "78": -0.020607404573367127,
+            "79": -0.019951736799471
+          },
+          "median": -0.01779129278214657,
+          "median_ci95": [
+            -0.020418369648180137,
+            -0.011290935065903042
+          ],
+          "minimum": -0.09411003243725054,
+          "maximum": 0.03596912896922913,
+          "negative_count": 18
+        },
+        "sign_test": {
+          "two_sided_p": 0.0004024505615234375,
+          "n_nonzero": 20,
+          "n_positive": 2,
+          "n_negative": 18,
+          "n_ties": 0,
+          "holm_p": 0.000732421875,
+          "holm_family_size": 8
+        },
+        "partition": "S1",
+        "terms": [
+          {
+            "coefficient": 1,
+            "condition": "S1_p27_d3",
+            "mode": "classify",
+            "metric": "common9_local_BY"
+          },
+          {
+            "coefficient": -1,
+            "condition": "S1_p27_d1",
+            "mode": "classify",
+            "metric": "common9_local_BY"
+          }
+        ],
+        "mean_direction": "negative",
+        "sign_balance_direction": "negative"
+      },
+      {
+        "id": "S1/support27/amplitude_opponent_count",
+        "label": "27/d3 \u2212 27/d1: amplitude_opponent_count",
+        "expected_direction": "unspecified",
+        "summary": {
+          "mean": 1.4,
+          "ci95": [
+            0.85,
+            2.05
+          ],
+          "n": 20,
+          "n_total": 20,
+          "valid_seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            79
+          ],
+          "undefined_seeds": [],
+          "values_by_seed": {
+            "60": 0.0,
+            "61": 0.0,
+            "62": 0.0,
+            "63": 3.0,
+            "64": 2.0,
+            "65": 1.0,
+            "66": 2.0,
+            "67": 2.0,
+            "68": 3.0,
+            "69": 2.0,
+            "70": 5.0,
+            "71": 2.0,
+            "72": 0.0,
+            "73": 0.0,
+            "74": 0.0,
+            "75": 1.0,
+            "76": 1.0,
+            "77": 0.0,
+            "78": 1.0,
+            "79": 3.0
+          },
+          "median": 1.0,
+          "median_ci95": [
+            0.0,
+            2.0
+          ],
+          "minimum": 0.0,
+          "maximum": 5.0,
+          "negative_count": 0
+        },
+        "sign_test": {
+          "two_sided_p": 0.000244140625,
+          "n_nonzero": 13,
+          "n_positive": 13,
+          "n_negative": 0,
+          "n_ties": 7,
+          "holm_p": 0.000732421875,
+          "holm_family_size": 8
+        },
+        "partition": "S1",
+        "terms": [
+          {
+            "coefficient": 1,
+            "condition": "S1_p27_d3",
+            "mode": "classify",
+            "metric": "amplitude_opponent_count"
+          },
+          {
+            "coefficient": -1,
+            "condition": "S1_p27_d1",
+            "mode": "classify",
+            "metric": "amplitude_opponent_count"
+          }
+        ],
+        "mean_direction": "positive",
+        "sign_balance_direction": "positive"
+      },
+      {
+        "id": "S2/support27/common9_local_BY",
+        "label": "27/d3 \u2212 27/d1: common9_local_BY",
+        "expected_direction": "unspecified",
+        "summary": {
+          "mean": -0.013657576861146194,
+          "ci95": [
+            -0.018659958398114563,
+            -0.0072475401237076294
+          ],
+          "n": 17,
+          "n_total": 20,
+          "valid_seeds": [
+            60,
+            61,
+            62,
+            63,
+            65,
+            66,
+            67,
+            68,
+            69,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            79
+          ],
+          "undefined_seeds": [
+            64,
+            70,
+            78
+          ],
+          "values_by_seed": {
+            "60": -0.0062044979431058606,
+            "61": -0.014104777868414499,
+            "62": -0.026269220853641126,
+            "63": -0.023323838688964503,
+            "64": null,
+            "65": -0.015584290399429844,
+            "66": -0.021918753351364104,
+            "67": -0.01378216311899752,
+            "68": -0.01588133652385705,
+            "69": -0.03319469252785114,
+            "70": null,
+            "71": -0.0082455585965059,
+            "72": -0.011983967764984553,
+            "73": -0.016260198659084964,
+            "74": -0.011809106011754202,
+            "75": 0.02664530866721018,
+            "76": -0.009245495217503799,
+            "77": -0.012578682266483787,
+            "78": null,
+            "79": -0.018437535514752607
+          },
+          "median": -0.014104777868414499,
+          "median_ci95": [
+            -0.018437535514752607,
+            -0.011809106011754202
+          ],
+          "minimum": -0.03319469252785114,
+          "maximum": 0.02664530866721018,
+          "negative_count": 16
+        },
+        "sign_test": {
+          "two_sided_p": 0.000274658203125,
+          "n_nonzero": 17,
+          "n_positive": 1,
+          "n_negative": 16,
+          "n_ties": 0,
+          "holm_p": 0.000732421875,
+          "holm_family_size": 8
+        },
+        "partition": "S2",
+        "terms": [
+          {
+            "coefficient": 1,
+            "condition": "S2_p27_d3",
+            "mode": "classify",
+            "metric": "common9_local_BY"
+          },
+          {
+            "coefficient": -1,
+            "condition": "S2_p27_d1",
+            "mode": "classify",
+            "metric": "common9_local_BY"
+          }
+        ],
+        "mean_direction": "negative",
+        "sign_balance_direction": "negative"
+      },
+      {
+        "id": "S2/support27/amplitude_opponent_count",
+        "label": "27/d3 \u2212 27/d1: amplitude_opponent_count",
+        "expected_direction": "unspecified",
+        "summary": {
+          "mean": 1.75,
+          "ci95": [
+            1.15,
+            2.35
+          ],
+          "n": 20,
+          "n_total": 20,
+          "valid_seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            79
+          ],
+          "undefined_seeds": [],
+          "values_by_seed": {
+            "60": 0.0,
+            "61": 0.0,
+            "62": 2.0,
+            "63": 3.0,
+            "64": 3.0,
+            "65": 2.0,
+            "66": 4.0,
+            "67": 3.0,
+            "68": 0.0,
+            "69": 3.0,
+            "70": 1.0,
+            "71": 0.0,
+            "72": 2.0,
+            "73": 1.0,
+            "74": 1.0,
+            "75": 3.0,
+            "76": 1.0,
+            "77": 0.0,
+            "78": 4.0,
+            "79": 2.0
+          },
+          "median": 2.0,
+          "median_ci95": [
+            1.0,
+            3.0
+          ],
+          "minimum": 0.0,
+          "maximum": 4.0,
+          "negative_count": 0
+        },
+        "sign_test": {
+          "two_sided_p": 6.103515625e-05,
+          "n_nonzero": 15,
+          "n_positive": 15,
+          "n_negative": 0,
+          "n_ties": 5,
+          "holm_p": 0.000244140625,
+          "holm_family_size": 8
+        },
+        "partition": "S2",
+        "terms": [
+          {
+            "coefficient": 1,
+            "condition": "S2_p27_d3",
+            "mode": "classify",
+            "metric": "amplitude_opponent_count"
+          },
+          {
+            "coefficient": -1,
+            "condition": "S2_p27_d1",
+            "mode": "classify",
+            "metric": "amplitude_opponent_count"
+          }
+        ],
+        "mean_direction": "positive",
+        "sign_balance_direction": "positive"
+      },
+      {
+        "id": "S3/support27/common9_local_BY",
+        "label": "27/d3 \u2212 27/d1: common9_local_BY",
+        "expected_direction": "unspecified",
+        "summary": {
+          "mean": -0.03512018303289668,
+          "ci95": [
+            -0.06209201009286249,
+            -0.017473586656256333
+          ],
+          "n": 17,
+          "n_total": 20,
+          "valid_seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            71,
+            72,
+            74,
+            75,
+            76,
+            77,
+            79
+          ],
+          "undefined_seeds": [
+            70,
+            73,
+            78
+          ],
+          "values_by_seed": {
+            "60": -0.015312496930282492,
+            "61": -0.01498170432230074,
+            "62": -0.0011677044989386043,
+            "63": -0.08232558796371853,
+            "64": -0.03383760160836176,
+            "65": -0.21554031610790203,
+            "66": -0.043998039533396247,
+            "67": -0.01602458583672125,
+            "68": -0.018377011051547057,
+            "69": -0.02520105247391828,
+            "70": null,
+            "71": -0.009895115911004622,
+            "72": -0.035115452666022784,
+            "73": null,
+            "74": -0.015848691036672122,
+            "75": -0.012607663395355559,
+            "76": -0.005475743815379422,
+            "77": -0.015516198110687447,
+            "78": null,
+            "79": -0.03581814629703452
+          },
+          "median": -0.01602458583672125,
+          "median_ci95": [
+            -0.035115452666022784,
+            -0.01498170432230074
+          ],
+          "minimum": -0.21554031610790203,
+          "maximum": -0.0011677044989386043,
+          "negative_count": 17
+        },
+        "sign_test": {
+          "two_sided_p": 1.52587890625e-05,
+          "n_nonzero": 17,
+          "n_positive": 0,
+          "n_negative": 17,
+          "n_ties": 0,
+          "holm_p": 0.0001068115234375,
+          "holm_family_size": 8
+        },
+        "partition": "S3",
+        "terms": [
+          {
+            "coefficient": 1,
+            "condition": "S3_p27_d3",
+            "mode": "classify",
+            "metric": "common9_local_BY"
+          },
+          {
+            "coefficient": -1,
+            "condition": "S3_p27_d1",
+            "mode": "classify",
+            "metric": "common9_local_BY"
+          }
+        ],
+        "mean_direction": "negative",
+        "sign_balance_direction": "negative"
+      },
+      {
+        "id": "S3/support27/amplitude_opponent_count",
+        "label": "27/d3 \u2212 27/d1: amplitude_opponent_count",
+        "expected_direction": "unspecified",
+        "summary": {
+          "mean": 3.0,
+          "ci95": [
+            2.1,
+            3.85
+          ],
+          "n": 20,
+          "n_total": 20,
+          "valid_seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            79
+          ],
+          "undefined_seeds": [],
+          "values_by_seed": {
+            "60": 3.0,
+            "61": 4.0,
+            "62": 5.0,
+            "63": 6.0,
+            "64": 5.0,
+            "65": 6.0,
+            "66": 2.0,
+            "67": 1.0,
+            "68": 0.0,
+            "69": 6.0,
+            "70": 4.0,
+            "71": 3.0,
+            "72": 4.0,
+            "73": 2.0,
+            "74": 0.0,
+            "75": 3.0,
+            "76": 0.0,
+            "77": 0.0,
+            "78": 3.0,
+            "79": 3.0
+          },
+          "median": 3.0,
+          "median_ci95": [
+            2.0,
+            4.0
+          ],
+          "minimum": 0.0,
+          "maximum": 6.0,
+          "negative_count": 0
+        },
+        "sign_test": {
+          "two_sided_p": 3.0517578125e-05,
+          "n_nonzero": 16,
+          "n_positive": 16,
+          "n_negative": 0,
+          "n_ties": 4,
+          "holm_p": 0.00018310546875,
+          "holm_family_size": 8
+        },
+        "partition": "S3",
+        "terms": [
+          {
+            "coefficient": 1,
+            "condition": "S3_p27_d3",
+            "mode": "classify",
+            "metric": "amplitude_opponent_count"
+          },
+          {
+            "coefficient": -1,
+            "condition": "S3_p27_d1",
+            "mode": "classify",
+            "metric": "amplitude_opponent_count"
+          }
+        ],
+        "mean_direction": "positive",
+        "sign_balance_direction": "positive"
+      }
+    ]
+  },
+  "normalized": {
+    "purpose": "New 9-to-45 normalized objective interaction; distinct from the historical 9-to-27 primary.",
+    "family_size": 4,
+    "contrasts": [
+      {
+        "id": "S0/normalized_objective_interaction",
+        "label": "(Classifier\u2212regressor normalized fraction at 45) \u2212 (classifier\u2212regressor at 9)",
+        "expected_direction": "unspecified",
+        "summary": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "n": 20,
+          "n_total": 20,
+          "valid_seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            79
+          ],
+          "undefined_seeds": [],
+          "values_by_seed": {
+            "60": 0.0,
+            "61": 0.0,
+            "62": 0.0,
+            "63": 0.0,
+            "64": 0.0,
+            "65": 0.0,
+            "66": 0.0,
+            "67": 0.0,
+            "68": 0.0,
+            "69": 0.0,
+            "70": 0.0,
+            "71": 0.0,
+            "72": 0.0,
+            "73": 0.0,
+            "74": 0.0,
+            "75": 0.0,
+            "76": 0.0,
+            "77": 0.0,
+            "78": 0.0,
+            "79": 0.0
+          },
+          "median": 0.0,
+          "median_ci95": [
+            0.0,
+            0.0
+          ],
+          "minimum": 0.0,
+          "maximum": 0.0,
+          "negative_count": 0
+        },
+        "sign_test": {
+          "two_sided_p": 1.0,
+          "n_nonzero": 0,
+          "n_positive": 0,
+          "n_negative": 0,
+          "n_ties": 20,
+          "holm_p": 1.0,
+          "holm_family_size": 4
+        },
+        "partition": "S0",
+        "terms": [
+          {
+            "coefficient": 1,
+            "condition": "S0_p45_d1",
+            "mode": "classify",
+            "metric": "normalized_threshold_fraction"
+          },
+          {
+            "coefficient": -1,
+            "condition": "S0_p45_d1",
+            "mode": "regress",
+            "metric": "normalized_threshold_fraction"
+          },
+          {
+            "coefficient": -1,
+            "condition": "S0_p9_d1",
+            "mode": "classify",
+            "metric": "normalized_threshold_fraction"
+          },
+          {
+            "coefficient": 1,
+            "condition": "S0_p9_d1",
+            "mode": "regress",
+            "metric": "normalized_threshold_fraction"
+          }
+        ],
+        "mean_direction": "zero",
+        "sign_balance_direction": "tie"
+      },
+      {
+        "id": "S1/normalized_objective_interaction",
+        "label": "(Classifier\u2212regressor normalized fraction at 45) \u2212 (classifier\u2212regressor at 9)",
+        "expected_direction": "unspecified",
+        "summary": {
+          "mean": -0.0125,
+          "ci95": [
+            -0.0375,
+            0.0125
+          ],
+          "n": 20,
+          "n_total": 20,
+          "valid_seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            79
+          ],
+          "undefined_seeds": [],
+          "values_by_seed": {
+            "60": 0.0,
+            "61": 0.0,
+            "62": 0.0,
+            "63": 0.0,
+            "64": -0.125,
+            "65": 0.0,
+            "66": 0.0,
+            "67": 0.0,
+            "68": 0.0,
+            "69": 0.0,
+            "70": -0.125,
+            "71": -0.125,
+            "72": 0.0,
+            "73": 0.0,
+            "74": 0.125,
+            "75": 0.0,
+            "76": 0.0,
+            "77": 0.0,
+            "78": 0.0,
+            "79": 0.0
+          },
+          "median": 0.0,
+          "median_ci95": [
+            0.0,
+            0.0
+          ],
+          "minimum": -0.125,
+          "maximum": 0.125,
+          "negative_count": 3
+        },
+        "sign_test": {
+          "two_sided_p": 0.625,
+          "n_nonzero": 4,
+          "n_positive": 1,
+          "n_negative": 3,
+          "n_ties": 16,
+          "holm_p": 1.0,
+          "holm_family_size": 4
+        },
+        "partition": "S1",
+        "terms": [
+          {
+            "coefficient": 1,
+            "condition": "S1_p45_d1",
+            "mode": "classify",
+            "metric": "normalized_threshold_fraction"
+          },
+          {
+            "coefficient": -1,
+            "condition": "S1_p45_d1",
+            "mode": "regress",
+            "metric": "normalized_threshold_fraction"
+          },
+          {
+            "coefficient": -1,
+            "condition": "S1_p9_d1",
+            "mode": "classify",
+            "metric": "normalized_threshold_fraction"
+          },
+          {
+            "coefficient": 1,
+            "condition": "S1_p9_d1",
+            "mode": "regress",
+            "metric": "normalized_threshold_fraction"
+          }
+        ],
+        "mean_direction": "negative",
+        "sign_balance_direction": "negative"
+      },
+      {
+        "id": "S2/normalized_objective_interaction",
+        "label": "(Classifier\u2212regressor normalized fraction at 45) \u2212 (classifier\u2212regressor at 9)",
+        "expected_direction": "unspecified",
+        "summary": {
+          "mean": -0.0375,
+          "ci95": [
+            -0.06875,
+            -0.0125
+          ],
+          "n": 20,
+          "n_total": 20,
+          "valid_seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            79
+          ],
+          "undefined_seeds": [],
+          "values_by_seed": {
+            "60": 0.0,
+            "61": 0.0,
+            "62": -0.125,
+            "63": 0.0,
+            "64": -0.125,
+            "65": 0.0,
+            "66": 0.0,
+            "67": -0.125,
+            "68": 0.0,
+            "69": -0.25,
+            "70": 0.0,
+            "71": 0.0,
+            "72": 0.0,
+            "73": 0.0,
+            "74": 0.0,
+            "75": 0.0,
+            "76": 0.0,
+            "77": 0.0,
+            "78": -0.125,
+            "79": 0.0
+          },
+          "median": 0.0,
+          "median_ci95": [
+            0.0,
+            0.0
+          ],
+          "minimum": -0.25,
+          "maximum": 0.0,
+          "negative_count": 5
+        },
+        "sign_test": {
+          "two_sided_p": 0.0625,
+          "n_nonzero": 5,
+          "n_positive": 0,
+          "n_negative": 5,
+          "n_ties": 15,
+          "holm_p": 0.25,
+          "holm_family_size": 4
+        },
+        "partition": "S2",
+        "terms": [
+          {
+            "coefficient": 1,
+            "condition": "S2_p45_d1",
+            "mode": "classify",
+            "metric": "normalized_threshold_fraction"
+          },
+          {
+            "coefficient": -1,
+            "condition": "S2_p45_d1",
+            "mode": "regress",
+            "metric": "normalized_threshold_fraction"
+          },
+          {
+            "coefficient": -1,
+            "condition": "S2_p9_d1",
+            "mode": "classify",
+            "metric": "normalized_threshold_fraction"
+          },
+          {
+            "coefficient": 1,
+            "condition": "S2_p9_d1",
+            "mode": "regress",
+            "metric": "normalized_threshold_fraction"
+          }
+        ],
+        "mean_direction": "negative",
+        "sign_balance_direction": "negative"
+      },
+      {
+        "id": "S3/normalized_objective_interaction",
+        "label": "(Classifier\u2212regressor normalized fraction at 45) \u2212 (classifier\u2212regressor at 9)",
+        "expected_direction": "unspecified",
+        "summary": {
+          "mean": 0.0,
+          "ci95": [
+            -0.01875,
+            0.01875
+          ],
+          "n": 20,
+          "n_total": 20,
+          "valid_seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            79
+          ],
+          "undefined_seeds": [],
+          "values_by_seed": {
+            "60": 0.0,
+            "61": 0.0,
+            "62": 0.0,
+            "63": 0.0,
+            "64": 0.0,
+            "65": 0.0,
+            "66": 0.125,
+            "67": 0.0,
+            "68": 0.0,
+            "69": 0.0,
+            "70": 0.0,
+            "71": 0.0,
+            "72": 0.0,
+            "73": -0.125,
+            "74": 0.0,
+            "75": 0.0,
+            "76": 0.0,
+            "77": 0.0,
+            "78": 0.0,
+            "79": 0.0
+          },
+          "median": 0.0,
+          "median_ci95": [
+            0.0,
+            0.0
+          ],
+          "minimum": -0.125,
+          "maximum": 0.125,
+          "negative_count": 1
+        },
+        "sign_test": {
+          "two_sided_p": 1.0,
+          "n_nonzero": 2,
+          "n_positive": 1,
+          "n_negative": 1,
+          "n_ties": 18,
+          "holm_p": 1.0,
+          "holm_family_size": 4
+        },
+        "partition": "S3",
+        "terms": [
+          {
+            "coefficient": 1,
+            "condition": "S3_p45_d1",
+            "mode": "classify",
+            "metric": "normalized_threshold_fraction"
+          },
+          {
+            "coefficient": -1,
+            "condition": "S3_p45_d1",
+            "mode": "regress",
+            "metric": "normalized_threshold_fraction"
+          },
+          {
+            "coefficient": -1,
+            "condition": "S3_p9_d1",
+            "mode": "classify",
+            "metric": "normalized_threshold_fraction"
+          },
+          {
+            "coefficient": 1,
+            "condition": "S3_p9_d1",
+            "mode": "regress",
+            "metric": "normalized_threshold_fraction"
+          }
+        ],
+        "mean_direction": "zero",
+        "sign_balance_direction": "tie"
+      }
+    ]
+  },
+  "factorial_two_way": {
+    "purpose": "Support\u00d7padding and support\u00d7noise, equally marginalized over the other factor within seed.",
+    "family_size": 16,
+    "contrasts": [
+      {
+        "id": "S0/p27/support_x_padding/common9_local_BY",
+        "label": "At 27: support \u00d7 padding, common9_local_BY",
+        "expected_direction": "unspecified",
+        "summary": {
+          "mean": 0.005670585249231306,
+          "ci95": [
+            0.0001211880542232801,
+            0.014201893790403765
+          ],
+          "n": 10,
+          "n_total": 10,
+          "valid_seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69
+          ],
+          "undefined_seeds": [],
+          "values_by_seed": {
+            "60": -0.0001305682969219707,
+            "61": 0.0014529859486630478,
+            "62": 0.0016931223620450901,
+            "63": 0.005794652538565684,
+            "64": 0.0015816041165699589,
+            "65": 0.002400413348865812,
+            "66": -0.004021669830395208,
+            "67": -0.0020462699941738646,
+            "68": 0.04005788685063101,
+            "69": 0.009923695448463506
+          },
+          "median": 0.0016373632393075245,
+          "median_ci95": [
+            -0.0002339406659007878,
+            0.006162054398664659
+          ],
+          "minimum": -0.004021669830395208,
+          "maximum": 0.04005788685063101,
+          "negative_count": 3
+        },
+        "sign_test": {
+          "two_sided_p": 0.34375,
+          "n_nonzero": 10,
+          "n_positive": 7,
+          "n_negative": 3,
+          "n_ties": 0,
+          "holm_p": 1.0,
+          "holm_family_size": 16
+        },
+        "partition": "S0",
+        "terms": [
+          {
+            "coefficient": 0.5,
+            "condition": "S0_p27_d1",
+            "mode": "classify",
+            "metric": "common9_local_BY"
+          },
+          {
+            "coefficient": 0.5,
+            "condition": "S0_p27_d1_padzeros_noisecoarse",
+            "mode": "classify",
+            "metric": "common9_local_BY"
+          },
+          {
+            "coefficient": -0.5,
+            "condition": "S0_p27_d1_padreplicate_noiseiid",
+            "mode": "classify",
+            "metric": "common9_local_BY"
+          },
+          {
+            "coefficient": -0.5,
+            "condition": "S0_p27_d1_padreplicate_noisecoarse",
+            "mode": "classify",
+            "metric": "common9_local_BY"
+          },
+          {
+            "coefficient": -0.5,
+            "condition": "S0_p27_d3",
+            "mode": "classify",
+            "metric": "common9_local_BY"
+          },
+          {
+            "coefficient": -0.5,
+            "condition": "S0_p27_d3_padzeros_noisecoarse",
+            "mode": "classify",
+            "metric": "common9_local_BY"
+          },
+          {
+            "coefficient": 0.5,
+            "condition": "S0_p27_d3_padreplicate_noiseiid",
+            "mode": "classify",
+            "metric": "common9_local_BY"
+          },
+          {
+            "coefficient": 0.5,
+            "condition": "S0_p27_d3_padreplicate_noisecoarse",
+            "mode": "classify",
+            "metric": "common9_local_BY"
+          }
+        ],
+        "mean_direction": "positive",
+        "sign_balance_direction": "positive"
+      },
+      {
+        "id": "S0/p27/support_x_noise/common9_local_BY",
+        "label": "At 27: support \u00d7 noise, common9_local_BY",
+        "expected_direction": "unspecified",
+        "summary": {
+          "mean": -0.006333832912825898,
+          "ci95": [
+            -0.009044371247795563,
+            -0.0036841507947449406
+          ],
+          "n": 10,
+          "n_total": 10,
+          "valid_seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69
+          ],
+          "undefined_seeds": [],
+          "values_by_seed": {
+            "60": -0.002157351744487432,
+            "61": -0.004007490150438046,
+            "62": -0.001806088866105466,
+            "63": -0.01089290729194156,
+            "64": -0.009048395920586497,
+            "65": -0.0006570022397316931,
+            "66": -0.013062823037683306,
+            "67": -0.012420296876686065,
+            "68": -0.005567582720790484,
+            "69": -0.0037183902798084284
+          },
+          "median": -0.004787536435614265,
+          "median_ci95": [
+            -0.01089290729194156,
+            -0.002157351744487432
+          ],
+          "minimum": -0.013062823037683306,
+          "maximum": -0.0006570022397316931,
+          "negative_count": 10
+        },
+        "sign_test": {
+          "two_sided_p": 0.001953125,
+          "n_nonzero": 10,
+          "n_positive": 0,
+          "n_negative": 10,
+          "n_ties": 0,
+          "holm_p": 0.03125,
+          "holm_family_size": 16
+        },
+        "partition": "S0",
+        "terms": [
+          {
+            "coefficient": 0.5,
+            "condition": "S0_p27_d1",
+            "mode": "classify",
+            "metric": "common9_local_BY"
+          },
+          {
+            "coefficient": -0.5,
+            "condition": "S0_p27_d1_padzeros_noisecoarse",
+            "mode": "classify",
+            "metric": "common9_local_BY"
+          },
+          {
+            "coefficient": 0.5,
+            "condition": "S0_p27_d1_padreplicate_noiseiid",
+            "mode": "classify",
+            "metric": "common9_local_BY"
+          },
+          {
+            "coefficient": -0.5,
+            "condition": "S0_p27_d1_padreplicate_noisecoarse",
+            "mode": "classify",
+            "metric": "common9_local_BY"
+          },
+          {
+            "coefficient": -0.5,
+            "condition": "S0_p27_d3",
+            "mode": "classify",
+            "metric": "common9_local_BY"
+          },
+          {
+            "coefficient": 0.5,
+            "condition": "S0_p27_d3_padzeros_noisecoarse",
+            "mode": "classify",
+            "metric": "common9_local_BY"
+          },
+          {
+            "coefficient": -0.5,
+            "condition": "S0_p27_d3_padreplicate_noiseiid",
+            "mode": "classify",
+            "metric": "common9_local_BY"
+          },
+          {
+            "coefficient": 0.5,
+            "condition": "S0_p27_d3_padreplicate_noisecoarse",
+            "mode": "classify",
+            "metric": "common9_local_BY"
+          }
+        ],
+        "mean_direction": "negative",
+        "sign_balance_direction": "negative"
+      },
+      {
+        "id": "S0/p27/support_x_padding/amplitude_opponent_count",
+        "label": "At 27: support \u00d7 padding, amplitude_opponent_count",
+        "expected_direction": "unspecified",
+        "summary": {
+          "mean": -0.35,
+          "ci95": [
+            -0.85,
+            0.15
+          ],
+          "n": 10,
+          "n_total": 10,
+          "valid_seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69
+          ],
+          "undefined_seeds": [],
+          "values_by_seed": {
+            "60": 0.0,
+            "61": 0.5,
+            "62": -1.5,
+            "63": -1.5,
+            "64": 0.5,
+            "65": 0.0,
+            "66": -0.5,
+            "67": 0.5,
+            "68": -1.5,
+            "69": 0.0
+          },
+          "median": 0.0,
+          "median_ci95": [
+            -1.5,
+            0.5
+          ],
+          "minimum": -1.5,
+          "maximum": 0.5,
+          "negative_count": 4
+        },
+        "sign_test": {
+          "two_sided_p": 1.0,
+          "n_nonzero": 7,
+          "n_positive": 3,
+          "n_negative": 4,
+          "n_ties": 3,
+          "holm_p": 1.0,
+          "holm_family_size": 16
+        },
+        "partition": "S0",
+        "terms": [
+          {
+            "coefficient": 0.5,
+            "condition": "S0_p27_d1",
+            "mode": "classify",
+            "metric": "amplitude_opponent_count"
+          },
+          {
+            "coefficient": 0.5,
+            "condition": "S0_p27_d1_padzeros_noisecoarse",
+            "mode": "classify",
+            "metric": "amplitude_opponent_count"
+          },
+          {
+            "coefficient": -0.5,
+            "condition": "S0_p27_d1_padreplicate_noiseiid",
+            "mode": "classify",
+            "metric": "amplitude_opponent_count"
+          },
+          {
+            "coefficient": -0.5,
+            "condition": "S0_p27_d1_padreplicate_noisecoarse",
+            "mode": "classify",
+            "metric": "amplitude_opponent_count"
+          },
+          {
+            "coefficient": -0.5,
+            "condition": "S0_p27_d3",
+            "mode": "classify",
+            "metric": "amplitude_opponent_count"
+          },
+          {
+            "coefficient": -0.5,
+            "condition": "S0_p27_d3_padzeros_noisecoarse",
+            "mode": "classify",
+            "metric": "amplitude_opponent_count"
+          },
+          {
+            "coefficient": 0.5,
+            "condition": "S0_p27_d3_padreplicate_noiseiid",
+            "mode": "classify",
+            "metric": "amplitude_opponent_count"
+          },
+          {
+            "coefficient": 0.5,
+            "condition": "S0_p27_d3_padreplicate_noisecoarse",
+            "mode": "classify",
+            "metric": "amplitude_opponent_count"
+          }
+        ],
+        "mean_direction": "negative",
+        "sign_balance_direction": "negative"
+      },
+      {
+        "id": "S0/p27/support_x_noise/amplitude_opponent_count",
+        "label": "At 27: support \u00d7 noise, amplitude_opponent_count",
+        "expected_direction": "unspecified",
+        "summary": {
+          "mean": 0.35,
+          "ci95": [
+            -0.05,
+            0.8
+          ],
+          "n": 10,
+          "n_total": 10,
+          "valid_seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69
+          ],
+          "undefined_seeds": [],
+          "values_by_seed": {
+            "60": 0.0,
+            "61": 0.5,
+            "62": 0.5,
+            "63": 1.5,
+            "64": 0.5,
+            "65": 0.0,
+            "66": 1.5,
+            "67": -0.5,
+            "68": -0.5,
+            "69": 0.0
+          },
+          "median": 0.25,
+          "median_ci95": [
+            -0.25,
+            1.0
+          ],
+          "minimum": -0.5,
+          "maximum": 1.5,
+          "negative_count": 2
+        },
+        "sign_test": {
+          "two_sided_p": 0.453125,
+          "n_nonzero": 7,
+          "n_positive": 5,
+          "n_negative": 2,
+          "n_ties": 3,
+          "holm_p": 1.0,
+          "holm_family_size": 16
+        },
+        "partition": "S0",
+        "terms": [
+          {
+            "coefficient": 0.5,
+            "condition": "S0_p27_d1",
+            "mode": "classify",
+            "metric": "amplitude_opponent_count"
+          },
+          {
+            "coefficient": -0.5,
+            "condition": "S0_p27_d1_padzeros_noisecoarse",
+            "mode": "classify",
+            "metric": "amplitude_opponent_count"
+          },
+          {
+            "coefficient": 0.5,
+            "condition": "S0_p27_d1_padreplicate_noiseiid",
+            "mode": "classify",
+            "metric": "amplitude_opponent_count"
+          },
+          {
+            "coefficient": -0.5,
+            "condition": "S0_p27_d1_padreplicate_noisecoarse",
+            "mode": "classify",
+            "metric": "amplitude_opponent_count"
+          },
+          {
+            "coefficient": -0.5,
+            "condition": "S0_p27_d3",
+            "mode": "classify",
+            "metric": "amplitude_opponent_count"
+          },
+          {
+            "coefficient": 0.5,
+            "condition": "S0_p27_d3_padzeros_noisecoarse",
+            "mode": "classify",
+            "metric": "amplitude_opponent_count"
+          },
+          {
+            "coefficient": -0.5,
+            "condition": "S0_p27_d3_padreplicate_noiseiid",
+            "mode": "classify",
+            "metric": "amplitude_opponent_count"
+          },
+          {
+            "coefficient": 0.5,
+            "condition": "S0_p27_d3_padreplicate_noisecoarse",
+            "mode": "classify",
+            "metric": "amplitude_opponent_count"
+          }
+        ],
+        "mean_direction": "positive",
+        "sign_balance_direction": "positive"
+      },
+      {
+        "id": "S0/p45/support_x_padding/common9_local_BY",
+        "label": "At 45: support \u00d7 padding, common9_local_BY",
+        "expected_direction": "unspecified",
+        "summary": {
+          "mean": 0.005068324898528873,
+          "ci95": [
+            -0.000512659558602725,
+            0.014263606728598437
+          ],
+          "n": 10,
+          "n_total": 10,
+          "valid_seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69
+          ],
+          "undefined_seeds": [],
+          "values_by_seed": {
+            "60": -0.0003432023946880608,
+            "61": 0.0026566252030133866,
+            "62": 0.004260479807208414,
+            "63": 0.006584618679559928,
+            "64": -0.001630329628874055,
+            "65": 0.002041904854317437,
+            "66": -0.00252156457733261,
+            "67": -0.0018919743689814663,
+            "68": 0.043156603812321795,
+            "69": -0.001629912401256043
+          },
+          "median": 0.000849351229814688,
+          "median_ci95": [
+            -0.001630329628874055,
+            0.004620621941286657
+          ],
+          "minimum": -0.00252156457733261,
+          "maximum": 0.043156603812321795,
+          "negative_count": 5
+        },
+        "sign_test": {
+          "two_sided_p": 1.0,
+          "n_nonzero": 10,
+          "n_positive": 5,
+          "n_negative": 5,
+          "n_ties": 0,
+          "holm_p": 1.0,
+          "holm_family_size": 16
+        },
+        "partition": "S0",
+        "terms": [
+          {
+            "coefficient": 0.5,
+            "condition": "S0_p45_d1",
+            "mode": "classify",
+            "metric": "common9_local_BY"
+          },
+          {
+            "coefficient": 0.5,
+            "condition": "S0_p45_d1_padzeros_noisecoarse",
+            "mode": "classify",
+            "metric": "common9_local_BY"
+          },
+          {
+            "coefficient": -0.5,
+            "condition": "S0_p45_d1_padreplicate_noiseiid",
+            "mode": "classify",
+            "metric": "common9_local_BY"
+          },
+          {
+            "coefficient": -0.5,
+            "condition": "S0_p45_d1_padreplicate_noisecoarse",
+            "mode": "classify",
+            "metric": "common9_local_BY"
+          },
+          {
+            "coefficient": -0.5,
+            "condition": "S0_p45_d5",
+            "mode": "classify",
+            "metric": "common9_local_BY"
+          },
+          {
+            "coefficient": -0.5,
+            "condition": "S0_p45_d5_padzeros_noisecoarse",
+            "mode": "classify",
+            "metric": "common9_local_BY"
+          },
+          {
+            "coefficient": 0.5,
+            "condition": "S0_p45_d5_padreplicate_noiseiid",
+            "mode": "classify",
+            "metric": "common9_local_BY"
+          },
+          {
+            "coefficient": 0.5,
+            "condition": "S0_p45_d5_padreplicate_noisecoarse",
+            "mode": "classify",
+            "metric": "common9_local_BY"
+          }
+        ],
+        "mean_direction": "positive",
+        "sign_balance_direction": "tie"
+      },
+      {
+        "id": "S0/p45/support_x_noise/common9_local_BY",
+        "label": "At 45: support \u00d7 noise, common9_local_BY",
+        "expected_direction": "unspecified",
+        "summary": {
+          "mean": -0.00734415033942201,
+          "ci95": [
+            -0.011769615077463573,
+            -0.002677684393666737
+          ],
+          "n": 10,
+          "n_total": 10,
+          "valid_seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69
+          ],
+          "undefined_seeds": [],
+          "values_by_seed": {
+            "60": -0.0020682783797006526,
+            "61": -0.0057118001851980404,
+            "62": 0.008083423391366437,
+            "63": -0.0070978342654142105,
+            "64": -0.017907067790234578,
+            "65": -0.0004238523315172778,
+            "66": -0.01713872790467834,
+            "67": -0.01111416161336076,
+            "68": -0.008744170072698587,
+            "69": -0.0113190342427841
+          },
+          "median": -0.007921002169056399,
+          "median_ci95": [
+            -0.01412644475901955,
+            -0.0020682783797006526
+          ],
+          "minimum": -0.017907067790234578,
+          "maximum": 0.008083423391366437,
+          "negative_count": 9
+        },
+        "sign_test": {
+          "two_sided_p": 0.021484375,
+          "n_nonzero": 10,
+          "n_positive": 1,
+          "n_negative": 9,
+          "n_ties": 0,
+          "holm_p": 0.30078125,
+          "holm_family_size": 16
+        },
+        "partition": "S0",
+        "terms": [
+          {
+            "coefficient": 0.5,
+            "condition": "S0_p45_d1",
+            "mode": "classify",
+            "metric": "common9_local_BY"
+          },
+          {
+            "coefficient": -0.5,
+            "condition": "S0_p45_d1_padzeros_noisecoarse",
+            "mode": "classify",
+            "metric": "common9_local_BY"
+          },
+          {
+            "coefficient": 0.5,
+            "condition": "S0_p45_d1_padreplicate_noiseiid",
+            "mode": "classify",
+            "metric": "common9_local_BY"
+          },
+          {
+            "coefficient": -0.5,
+            "condition": "S0_p45_d1_padreplicate_noisecoarse",
+            "mode": "classify",
+            "metric": "common9_local_BY"
+          },
+          {
+            "coefficient": -0.5,
+            "condition": "S0_p45_d5",
+            "mode": "classify",
+            "metric": "common9_local_BY"
+          },
+          {
+            "coefficient": 0.5,
+            "condition": "S0_p45_d5_padzeros_noisecoarse",
+            "mode": "classify",
+            "metric": "common9_local_BY"
+          },
+          {
+            "coefficient": -0.5,
+            "condition": "S0_p45_d5_padreplicate_noiseiid",
+            "mode": "classify",
+            "metric": "common9_local_BY"
+          },
+          {
+            "coefficient": 0.5,
+            "condition": "S0_p45_d5_padreplicate_noisecoarse",
+            "mode": "classify",
+            "metric": "common9_local_BY"
+          }
+        ],
+        "mean_direction": "negative",
+        "sign_balance_direction": "negative"
+      },
+      {
+        "id": "S0/p45/support_x_padding/amplitude_opponent_count",
+        "label": "At 45: support \u00d7 padding, amplitude_opponent_count",
+        "expected_direction": "unspecified",
+        "summary": {
+          "mean": -0.25,
+          "ci95": [
+            -0.7,
+            0.15
+          ],
+          "n": 10,
+          "n_total": 10,
+          "valid_seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69
+          ],
+          "undefined_seeds": [],
+          "values_by_seed": {
+            "60": 0.0,
+            "61": 0.5,
+            "62": -0.5,
+            "63": -1.0,
+            "64": 0.5,
+            "65": 0.0,
+            "66": -1.0,
+            "67": 0.5,
+            "68": -1.5,
+            "69": 0.0
+          },
+          "median": 0.0,
+          "median_ci95": [
+            -1.0,
+            0.5
+          ],
+          "minimum": -1.5,
+          "maximum": 0.5,
+          "negative_count": 4
+        },
+        "sign_test": {
+          "two_sided_p": 1.0,
+          "n_nonzero": 7,
+          "n_positive": 3,
+          "n_negative": 4,
+          "n_ties": 3,
+          "holm_p": 1.0,
+          "holm_family_size": 16
+        },
+        "partition": "S0",
+        "terms": [
+          {
+            "coefficient": 0.5,
+            "condition": "S0_p45_d1",
+            "mode": "classify",
+            "metric": "amplitude_opponent_count"
+          },
+          {
+            "coefficient": 0.5,
+            "condition": "S0_p45_d1_padzeros_noisecoarse",
+            "mode": "classify",
+            "metric": "amplitude_opponent_count"
+          },
+          {
+            "coefficient": -0.5,
+            "condition": "S0_p45_d1_padreplicate_noiseiid",
+            "mode": "classify",
+            "metric": "amplitude_opponent_count"
+          },
+          {
+            "coefficient": -0.5,
+            "condition": "S0_p45_d1_padreplicate_noisecoarse",
+            "mode": "classify",
+            "metric": "amplitude_opponent_count"
+          },
+          {
+            "coefficient": -0.5,
+            "condition": "S0_p45_d5",
+            "mode": "classify",
+            "metric": "amplitude_opponent_count"
+          },
+          {
+            "coefficient": -0.5,
+            "condition": "S0_p45_d5_padzeros_noisecoarse",
+            "mode": "classify",
+            "metric": "amplitude_opponent_count"
+          },
+          {
+            "coefficient": 0.5,
+            "condition": "S0_p45_d5_padreplicate_noiseiid",
+            "mode": "classify",
+            "metric": "amplitude_opponent_count"
+          },
+          {
+            "coefficient": 0.5,
+            "condition": "S0_p45_d5_padreplicate_noisecoarse",
+            "mode": "classify",
+            "metric": "amplitude_opponent_count"
+          }
+        ],
+        "mean_direction": "negative",
+        "sign_balance_direction": "negative"
+      },
+      {
+        "id": "S0/p45/support_x_noise/amplitude_opponent_count",
+        "label": "At 45: support \u00d7 noise, amplitude_opponent_count",
+        "expected_direction": "unspecified",
+        "summary": {
+          "mean": 0.25,
+          "ci95": [
+            -0.15,
+            0.7
+          ],
+          "n": 10,
+          "n_total": 10,
+          "valid_seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69
+          ],
+          "undefined_seeds": [],
+          "values_by_seed": {
+            "60": 0.0,
+            "61": 1.5,
+            "62": -0.5,
+            "63": 1.0,
+            "64": 0.5,
+            "65": 0.0,
+            "66": 1.0,
+            "67": -0.5,
+            "68": -0.5,
+            "69": 0.0
+          },
+          "median": 0.0,
+          "median_ci95": [
+            -0.5,
+            1.0
+          ],
+          "minimum": -0.5,
+          "maximum": 1.5,
+          "negative_count": 3
+        },
+        "sign_test": {
+          "two_sided_p": 1.0,
+          "n_nonzero": 7,
+          "n_positive": 4,
+          "n_negative": 3,
+          "n_ties": 3,
+          "holm_p": 1.0,
+          "holm_family_size": 16
+        },
+        "partition": "S0",
+        "terms": [
+          {
+            "coefficient": 0.5,
+            "condition": "S0_p45_d1",
+            "mode": "classify",
+            "metric": "amplitude_opponent_count"
+          },
+          {
+            "coefficient": -0.5,
+            "condition": "S0_p45_d1_padzeros_noisecoarse",
+            "mode": "classify",
+            "metric": "amplitude_opponent_count"
+          },
+          {
+            "coefficient": 0.5,
+            "condition": "S0_p45_d1_padreplicate_noiseiid",
+            "mode": "classify",
+            "metric": "amplitude_opponent_count"
+          },
+          {
+            "coefficient": -0.5,
+            "condition": "S0_p45_d1_padreplicate_noisecoarse",
+            "mode": "classify",
+            "metric": "amplitude_opponent_count"
+          },
+          {
+            "coefficient": -0.5,
+            "condition": "S0_p45_d5",
+            "mode": "classify",
+            "metric": "amplitude_opponent_count"
+          },
+          {
+            "coefficient": 0.5,
+            "condition": "S0_p45_d5_padzeros_noisecoarse",
+            "mode": "classify",
+            "metric": "amplitude_opponent_count"
+          },
+          {
+            "coefficient": -0.5,
+            "condition": "S0_p45_d5_padreplicate_noiseiid",
+            "mode": "classify",
+            "metric": "amplitude_opponent_count"
+          },
+          {
+            "coefficient": 0.5,
+            "condition": "S0_p45_d5_padreplicate_noisecoarse",
+            "mode": "classify",
+            "metric": "amplitude_opponent_count"
+          }
+        ],
+        "mean_direction": "positive",
+        "sign_balance_direction": "positive"
+      },
+      {
+        "id": "S2/p27/support_x_padding/common9_local_BY",
+        "label": "At 27: support \u00d7 padding, common9_local_BY",
+        "expected_direction": "unspecified",
+        "summary": {
+          "mean": 0.00464810053641256,
+          "ci95": [
+            -7.16476299654764e-05,
+            0.010654013802271633
+          ],
+          "n": 9,
+          "n_total": 10,
+          "valid_seeds": [
+            60,
+            61,
+            62,
+            63,
+            65,
+            66,
+            67,
+            68,
+            69
+          ],
+          "undefined_seeds": [
+            64
+          ],
+          "values_by_seed": {
+            "60": 0.0006680128477595942,
+            "61": 0.0014236386166073325,
+            "62": -0.00181926006203001,
+            "63": 0.013486963989700777,
+            "64": null,
+            "65": 0.0008747944009513571,
+            "66": 0.006548959813588485,
+            "67": -0.005319703652062368,
+            "68": 0.0028842755909993835,
+            "69": 0.02308522328219849
+          },
+          "median": 0.0014236386166073325,
+          "median_ci95": [
+            -0.00181926006203001,
+            0.013486963989700777
+          ],
+          "minimum": -0.005319703652062368,
+          "maximum": 0.02308522328219849,
+          "negative_count": 2
+        },
+        "sign_test": {
+          "two_sided_p": 0.1796875,
+          "n_nonzero": 9,
+          "n_positive": 7,
+          "n_negative": 2,
+          "n_ties": 0,
+          "holm_p": 1.0,
+          "holm_family_size": 16
+        },
+        "partition": "S2",
+        "terms": [
+          {
+            "coefficient": 0.5,
+            "condition": "S2_p27_d1",
+            "mode": "classify",
+            "metric": "common9_local_BY"
+          },
+          {
+            "coefficient": 0.5,
+            "condition": "S2_p27_d1_padzeros_noisecoarse",
+            "mode": "classify",
+            "metric": "common9_local_BY"
+          },
+          {
+            "coefficient": -0.5,
+            "condition": "S2_p27_d1_padreplicate_noiseiid",
+            "mode": "classify",
+            "metric": "common9_local_BY"
+          },
+          {
+            "coefficient": -0.5,
+            "condition": "S2_p27_d1_padreplicate_noisecoarse",
+            "mode": "classify",
+            "metric": "common9_local_BY"
+          },
+          {
+            "coefficient": -0.5,
+            "condition": "S2_p27_d3",
+            "mode": "classify",
+            "metric": "common9_local_BY"
+          },
+          {
+            "coefficient": -0.5,
+            "condition": "S2_p27_d3_padzeros_noisecoarse",
+            "mode": "classify",
+            "metric": "common9_local_BY"
+          },
+          {
+            "coefficient": 0.5,
+            "condition": "S2_p27_d3_padreplicate_noiseiid",
+            "mode": "classify",
+            "metric": "common9_local_BY"
+          },
+          {
+            "coefficient": 0.5,
+            "condition": "S2_p27_d3_padreplicate_noisecoarse",
+            "mode": "classify",
+            "metric": "common9_local_BY"
+          }
+        ],
+        "mean_direction": "positive",
+        "sign_balance_direction": "positive"
+      },
+      {
+        "id": "S2/p27/support_x_noise/common9_local_BY",
+        "label": "At 27: support \u00d7 noise, common9_local_BY",
+        "expected_direction": "unspecified",
+        "summary": {
+          "mean": -0.003300457092682275,
+          "ci95": [
+            -0.009806257837945037,
+            0.0022840827211553292
+          ],
+          "n": 9,
+          "n_total": 10,
+          "valid_seeds": [
+            60,
+            61,
+            62,
+            63,
+            65,
+            66,
+            67,
+            68,
+            69
+          ],
+          "undefined_seeds": [
+            64
+          ],
+          "values_by_seed": {
+            "60": -0.0016817221626649614,
+            "61": -0.00016046787972751747,
+            "62": -0.008943744278183383,
+            "63": -0.011980232477298444,
+            "64": null,
+            "65": 0.0002333246457567155,
+            "66": 0.0018353594989781348,
+            "67": 0.00623760272843649,
+            "68": 0.00786189457196029,
+            "69": -0.0231061284813978
+          },
+          "median": -0.00016046787972751747,
+          "median_ci95": [
+            -0.011980232477298444,
+            0.00623760272843649
+          ],
+          "minimum": -0.0231061284813978,
+          "maximum": 0.00786189457196029,
+          "negative_count": 5
+        },
+        "sign_test": {
+          "two_sided_p": 1.0,
+          "n_nonzero": 9,
+          "n_positive": 4,
+          "n_negative": 5,
+          "n_ties": 0,
+          "holm_p": 1.0,
+          "holm_family_size": 16
+        },
+        "partition": "S2",
+        "terms": [
+          {
+            "coefficient": 0.5,
+            "condition": "S2_p27_d1",
+            "mode": "classify",
+            "metric": "common9_local_BY"
+          },
+          {
+            "coefficient": -0.5,
+            "condition": "S2_p27_d1_padzeros_noisecoarse",
+            "mode": "classify",
+            "metric": "common9_local_BY"
+          },
+          {
+            "coefficient": 0.5,
+            "condition": "S2_p27_d1_padreplicate_noiseiid",
+            "mode": "classify",
+            "metric": "common9_local_BY"
+          },
+          {
+            "coefficient": -0.5,
+            "condition": "S2_p27_d1_padreplicate_noisecoarse",
+            "mode": "classify",
+            "metric": "common9_local_BY"
+          },
+          {
+            "coefficient": -0.5,
+            "condition": "S2_p27_d3",
+            "mode": "classify",
+            "metric": "common9_local_BY"
+          },
+          {
+            "coefficient": 0.5,
+            "condition": "S2_p27_d3_padzeros_noisecoarse",
+            "mode": "classify",
+            "metric": "common9_local_BY"
+          },
+          {
+            "coefficient": -0.5,
+            "condition": "S2_p27_d3_padreplicate_noiseiid",
+            "mode": "classify",
+            "metric": "common9_local_BY"
+          },
+          {
+            "coefficient": 0.5,
+            "condition": "S2_p27_d3_padreplicate_noisecoarse",
+            "mode": "classify",
+            "metric": "common9_local_BY"
+          }
+        ],
+        "mean_direction": "negative",
+        "sign_balance_direction": "negative"
+      },
+      {
+        "id": "S2/p27/support_x_padding/amplitude_opponent_count",
+        "label": "At 27: support \u00d7 padding, amplitude_opponent_count",
+        "expected_direction": "unspecified",
+        "summary": {
+          "mean": -0.5,
+          "ci95": [
+            -0.9,
+            -0.1
+          ],
+          "n": 10,
+          "n_total": 10,
+          "valid_seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69
+          ],
+          "undefined_seeds": [],
+          "values_by_seed": {
+            "60": 0.0,
+            "61": 0.0,
+            "62": 0.5,
+            "63": -1.0,
+            "64": -1.0,
+            "65": -1.5,
+            "66": -1.5,
+            "67": -0.5,
+            "68": 0.0,
+            "69": 0.0
+          },
+          "median": -0.25,
+          "median_ci95": [
+            -1.25,
+            0.0
+          ],
+          "minimum": -1.5,
+          "maximum": 0.5,
+          "negative_count": 5
+        },
+        "sign_test": {
+          "two_sided_p": 0.21875,
+          "n_nonzero": 6,
+          "n_positive": 1,
+          "n_negative": 5,
+          "n_ties": 4,
+          "holm_p": 1.0,
+          "holm_family_size": 16
+        },
+        "partition": "S2",
+        "terms": [
+          {
+            "coefficient": 0.5,
+            "condition": "S2_p27_d1",
+            "mode": "classify",
+            "metric": "amplitude_opponent_count"
+          },
+          {
+            "coefficient": 0.5,
+            "condition": "S2_p27_d1_padzeros_noisecoarse",
+            "mode": "classify",
+            "metric": "amplitude_opponent_count"
+          },
+          {
+            "coefficient": -0.5,
+            "condition": "S2_p27_d1_padreplicate_noiseiid",
+            "mode": "classify",
+            "metric": "amplitude_opponent_count"
+          },
+          {
+            "coefficient": -0.5,
+            "condition": "S2_p27_d1_padreplicate_noisecoarse",
+            "mode": "classify",
+            "metric": "amplitude_opponent_count"
+          },
+          {
+            "coefficient": -0.5,
+            "condition": "S2_p27_d3",
+            "mode": "classify",
+            "metric": "amplitude_opponent_count"
+          },
+          {
+            "coefficient": -0.5,
+            "condition": "S2_p27_d3_padzeros_noisecoarse",
+            "mode": "classify",
+            "metric": "amplitude_opponent_count"
+          },
+          {
+            "coefficient": 0.5,
+            "condition": "S2_p27_d3_padreplicate_noiseiid",
+            "mode": "classify",
+            "metric": "amplitude_opponent_count"
+          },
+          {
+            "coefficient": 0.5,
+            "condition": "S2_p27_d3_padreplicate_noisecoarse",
+            "mode": "classify",
+            "metric": "amplitude_opponent_count"
+          }
+        ],
+        "mean_direction": "negative",
+        "sign_balance_direction": "negative"
+      },
+      {
+        "id": "S2/p27/support_x_noise/amplitude_opponent_count",
+        "label": "At 27: support \u00d7 noise, amplitude_opponent_count",
+        "expected_direction": "unspecified",
+        "summary": {
+          "mean": 0.4,
+          "ci95": [
+            -0.05,
+            0.9
+          ],
+          "n": 10,
+          "n_total": 10,
+          "valid_seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69
+          ],
+          "undefined_seeds": [],
+          "values_by_seed": {
+            "60": 0.0,
+            "61": 0.0,
+            "62": 0.5,
+            "63": 2.0,
+            "64": -1.0,
+            "65": 0.5,
+            "66": 0.5,
+            "67": 0.5,
+            "68": 0.0,
+            "69": 1.0
+          },
+          "median": 0.5,
+          "median_ci95": [
+            0.0,
+            0.75
+          ],
+          "minimum": -1.0,
+          "maximum": 2.0,
+          "negative_count": 1
+        },
+        "sign_test": {
+          "two_sided_p": 0.125,
+          "n_nonzero": 7,
+          "n_positive": 6,
+          "n_negative": 1,
+          "n_ties": 3,
+          "holm_p": 1.0,
+          "holm_family_size": 16
+        },
+        "partition": "S2",
+        "terms": [
+          {
+            "coefficient": 0.5,
+            "condition": "S2_p27_d1",
+            "mode": "classify",
+            "metric": "amplitude_opponent_count"
+          },
+          {
+            "coefficient": -0.5,
+            "condition": "S2_p27_d1_padzeros_noisecoarse",
+            "mode": "classify",
+            "metric": "amplitude_opponent_count"
+          },
+          {
+            "coefficient": 0.5,
+            "condition": "S2_p27_d1_padreplicate_noiseiid",
+            "mode": "classify",
+            "metric": "amplitude_opponent_count"
+          },
+          {
+            "coefficient": -0.5,
+            "condition": "S2_p27_d1_padreplicate_noisecoarse",
+            "mode": "classify",
+            "metric": "amplitude_opponent_count"
+          },
+          {
+            "coefficient": -0.5,
+            "condition": "S2_p27_d3",
+            "mode": "classify",
+            "metric": "amplitude_opponent_count"
+          },
+          {
+            "coefficient": 0.5,
+            "condition": "S2_p27_d3_padzeros_noisecoarse",
+            "mode": "classify",
+            "metric": "amplitude_opponent_count"
+          },
+          {
+            "coefficient": -0.5,
+            "condition": "S2_p27_d3_padreplicate_noiseiid",
+            "mode": "classify",
+            "metric": "amplitude_opponent_count"
+          },
+          {
+            "coefficient": 0.5,
+            "condition": "S2_p27_d3_padreplicate_noisecoarse",
+            "mode": "classify",
+            "metric": "amplitude_opponent_count"
+          }
+        ],
+        "mean_direction": "positive",
+        "sign_balance_direction": "positive"
+      },
+      {
+        "id": "S2/p45/support_x_padding/common9_local_BY",
+        "label": "At 45: support \u00d7 padding, common9_local_BY",
+        "expected_direction": "unspecified",
+        "summary": {
+          "mean": 0.0026047190625521437,
+          "ci95": [
+            -0.0013635894228942777,
+            0.007554990762158236
+          ],
+          "n": 9,
+          "n_total": 10,
+          "valid_seeds": [
+            60,
+            61,
+            62,
+            63,
+            65,
+            66,
+            67,
+            68,
+            69
+          ],
+          "undefined_seeds": [
+            64
+          ],
+          "values_by_seed": {
+            "60": 0.001134818840446479,
+            "61": 0.0015101056170348862,
+            "62": 0.0009965989114254165,
+            "63": 0.004296527832248216,
+            "64": null,
+            "65": -0.00030858419615819796,
+            "66": 0.005545923607944529,
+            "67": -0.0015151939472588076,
+            "68": -0.007407050589718273,
+            "69": 0.019189325487005044
+          },
+          "median": 0.001134818840446479,
+          "median_ci95": [
+            -0.0015151939472588076,
+            0.005545923607944529
+          ],
+          "minimum": -0.007407050589718273,
+          "maximum": 0.019189325487005044,
+          "negative_count": 3
+        },
+        "sign_test": {
+          "two_sided_p": 0.5078125,
+          "n_nonzero": 9,
+          "n_positive": 6,
+          "n_negative": 3,
+          "n_ties": 0,
+          "holm_p": 1.0,
+          "holm_family_size": 16
+        },
+        "partition": "S2",
+        "terms": [
+          {
+            "coefficient": 0.5,
+            "condition": "S2_p45_d1",
+            "mode": "classify",
+            "metric": "common9_local_BY"
+          },
+          {
+            "coefficient": 0.5,
+            "condition": "S2_p45_d1_padzeros_noisecoarse",
+            "mode": "classify",
+            "metric": "common9_local_BY"
+          },
+          {
+            "coefficient": -0.5,
+            "condition": "S2_p45_d1_padreplicate_noiseiid",
+            "mode": "classify",
+            "metric": "common9_local_BY"
+          },
+          {
+            "coefficient": -0.5,
+            "condition": "S2_p45_d1_padreplicate_noisecoarse",
+            "mode": "classify",
+            "metric": "common9_local_BY"
+          },
+          {
+            "coefficient": -0.5,
+            "condition": "S2_p45_d5",
+            "mode": "classify",
+            "metric": "common9_local_BY"
+          },
+          {
+            "coefficient": -0.5,
+            "condition": "S2_p45_d5_padzeros_noisecoarse",
+            "mode": "classify",
+            "metric": "common9_local_BY"
+          },
+          {
+            "coefficient": 0.5,
+            "condition": "S2_p45_d5_padreplicate_noiseiid",
+            "mode": "classify",
+            "metric": "common9_local_BY"
+          },
+          {
+            "coefficient": 0.5,
+            "condition": "S2_p45_d5_padreplicate_noisecoarse",
+            "mode": "classify",
+            "metric": "common9_local_BY"
+          }
+        ],
+        "mean_direction": "positive",
+        "sign_balance_direction": "positive"
+      },
+      {
+        "id": "S2/p45/support_x_noise/common9_local_BY",
+        "label": "At 45: support \u00d7 noise, common9_local_BY",
+        "expected_direction": "unspecified",
+        "summary": {
+          "mean": -0.002215244973573608,
+          "ci95": [
+            -0.004217516958156519,
+            -0.0008678771564470746
+          ],
+          "n": 9,
+          "n_total": 10,
+          "valid_seeds": [
+            60,
+            61,
+            62,
+            63,
+            65,
+            66,
+            67,
+            68,
+            69
+          ],
+          "undefined_seeds": [
+            64
+          ],
+          "values_by_seed": {
+            "60": -0.0013399543587760618,
+            "61": -0.0010320969597124863,
+            "62": -0.0006944504481257571,
+            "63": -0.00953040989444863,
+            "64": null,
+            "65": -0.00025442044449741283,
+            "66": -0.0008085692340157741,
+            "67": -0.0027324473562787242,
+            "68": -0.0005923967510483297,
+            "69": -0.0029524593152592954
+          },
+          "median": -0.0010320969597124863,
+          "median_ci95": [
+            -0.0029524593152592954,
+            -0.0005923967510483297
+          ],
+          "minimum": -0.00953040989444863,
+          "maximum": -0.00025442044449741283,
+          "negative_count": 9
+        },
+        "sign_test": {
+          "two_sided_p": 0.00390625,
+          "n_nonzero": 9,
+          "n_positive": 0,
+          "n_negative": 9,
+          "n_ties": 0,
+          "holm_p": 0.05859375,
+          "holm_family_size": 16
+        },
+        "partition": "S2",
+        "terms": [
+          {
+            "coefficient": 0.5,
+            "condition": "S2_p45_d1",
+            "mode": "classify",
+            "metric": "common9_local_BY"
+          },
+          {
+            "coefficient": -0.5,
+            "condition": "S2_p45_d1_padzeros_noisecoarse",
+            "mode": "classify",
+            "metric": "common9_local_BY"
+          },
+          {
+            "coefficient": 0.5,
+            "condition": "S2_p45_d1_padreplicate_noiseiid",
+            "mode": "classify",
+            "metric": "common9_local_BY"
+          },
+          {
+            "coefficient": -0.5,
+            "condition": "S2_p45_d1_padreplicate_noisecoarse",
+            "mode": "classify",
+            "metric": "common9_local_BY"
+          },
+          {
+            "coefficient": -0.5,
+            "condition": "S2_p45_d5",
+            "mode": "classify",
+            "metric": "common9_local_BY"
+          },
+          {
+            "coefficient": 0.5,
+            "condition": "S2_p45_d5_padzeros_noisecoarse",
+            "mode": "classify",
+            "metric": "common9_local_BY"
+          },
+          {
+            "coefficient": -0.5,
+            "condition": "S2_p45_d5_padreplicate_noiseiid",
+            "mode": "classify",
+            "metric": "common9_local_BY"
+          },
+          {
+            "coefficient": 0.5,
+            "condition": "S2_p45_d5_padreplicate_noisecoarse",
+            "mode": "classify",
+            "metric": "common9_local_BY"
+          }
+        ],
+        "mean_direction": "negative",
+        "sign_balance_direction": "negative"
+      },
+      {
+        "id": "S2/p45/support_x_padding/amplitude_opponent_count",
+        "label": "At 45: support \u00d7 padding, amplitude_opponent_count",
+        "expected_direction": "unspecified",
+        "summary": {
+          "mean": -0.35,
+          "ci95": [
+            -0.75,
+            0.05
+          ],
+          "n": 10,
+          "n_total": 10,
+          "valid_seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69
+          ],
+          "undefined_seeds": [],
+          "values_by_seed": {
+            "60": 0.0,
+            "61": 0.0,
+            "62": 0.0,
+            "63": 1.0,
+            "64": -0.5,
+            "65": -1.0,
+            "66": -1.5,
+            "67": -0.5,
+            "68": 0.0,
+            "69": -1.0
+          },
+          "median": -0.25,
+          "median_ci95": [
+            -1.0,
+            0.0
+          ],
+          "minimum": -1.5,
+          "maximum": 1.0,
+          "negative_count": 5
+        },
+        "sign_test": {
+          "two_sided_p": 0.21875,
+          "n_nonzero": 6,
+          "n_positive": 1,
+          "n_negative": 5,
+          "n_ties": 4,
+          "holm_p": 1.0,
+          "holm_family_size": 16
+        },
+        "partition": "S2",
+        "terms": [
+          {
+            "coefficient": 0.5,
+            "condition": "S2_p45_d1",
+            "mode": "classify",
+            "metric": "amplitude_opponent_count"
+          },
+          {
+            "coefficient": 0.5,
+            "condition": "S2_p45_d1_padzeros_noisecoarse",
+            "mode": "classify",
+            "metric": "amplitude_opponent_count"
+          },
+          {
+            "coefficient": -0.5,
+            "condition": "S2_p45_d1_padreplicate_noiseiid",
+            "mode": "classify",
+            "metric": "amplitude_opponent_count"
+          },
+          {
+            "coefficient": -0.5,
+            "condition": "S2_p45_d1_padreplicate_noisecoarse",
+            "mode": "classify",
+            "metric": "amplitude_opponent_count"
+          },
+          {
+            "coefficient": -0.5,
+            "condition": "S2_p45_d5",
+            "mode": "classify",
+            "metric": "amplitude_opponent_count"
+          },
+          {
+            "coefficient": -0.5,
+            "condition": "S2_p45_d5_padzeros_noisecoarse",
+            "mode": "classify",
+            "metric": "amplitude_opponent_count"
+          },
+          {
+            "coefficient": 0.5,
+            "condition": "S2_p45_d5_padreplicate_noiseiid",
+            "mode": "classify",
+            "metric": "amplitude_opponent_count"
+          },
+          {
+            "coefficient": 0.5,
+            "condition": "S2_p45_d5_padreplicate_noisecoarse",
+            "mode": "classify",
+            "metric": "amplitude_opponent_count"
+          }
+        ],
+        "mean_direction": "negative",
+        "sign_balance_direction": "negative"
+      },
+      {
+        "id": "S2/p45/support_x_noise/amplitude_opponent_count",
+        "label": "At 45: support \u00d7 noise, amplitude_opponent_count",
+        "expected_direction": "unspecified",
+        "summary": {
+          "mean": 0.15,
+          "ci95": [
+            -0.05,
+            0.4
+          ],
+          "n": 10,
+          "n_total": 10,
+          "valid_seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69
+          ],
+          "undefined_seeds": [],
+          "values_by_seed": {
+            "60": 0.0,
+            "61": 0.0,
+            "62": 0.0,
+            "63": 1.0,
+            "64": -0.5,
+            "65": 0.0,
+            "66": 0.5,
+            "67": 0.5,
+            "68": 0.0,
+            "69": 0.0
+          },
+          "median": 0.0,
+          "median_ci95": [
+            0.0,
+            0.5
+          ],
+          "minimum": -0.5,
+          "maximum": 1.0,
+          "negative_count": 1
+        },
+        "sign_test": {
+          "two_sided_p": 0.625,
+          "n_nonzero": 4,
+          "n_positive": 3,
+          "n_negative": 1,
+          "n_ties": 6,
+          "holm_p": 1.0,
+          "holm_family_size": 16
+        },
+        "partition": "S2",
+        "terms": [
+          {
+            "coefficient": 0.5,
+            "condition": "S2_p45_d1",
+            "mode": "classify",
+            "metric": "amplitude_opponent_count"
+          },
+          {
+            "coefficient": -0.5,
+            "condition": "S2_p45_d1_padzeros_noisecoarse",
+            "mode": "classify",
+            "metric": "amplitude_opponent_count"
+          },
+          {
+            "coefficient": 0.5,
+            "condition": "S2_p45_d1_padreplicate_noiseiid",
+            "mode": "classify",
+            "metric": "amplitude_opponent_count"
+          },
+          {
+            "coefficient": -0.5,
+            "condition": "S2_p45_d1_padreplicate_noisecoarse",
+            "mode": "classify",
+            "metric": "amplitude_opponent_count"
+          },
+          {
+            "coefficient": -0.5,
+            "condition": "S2_p45_d5",
+            "mode": "classify",
+            "metric": "amplitude_opponent_count"
+          },
+          {
+            "coefficient": 0.5,
+            "condition": "S2_p45_d5_padzeros_noisecoarse",
+            "mode": "classify",
+            "metric": "amplitude_opponent_count"
+          },
+          {
+            "coefficient": -0.5,
+            "condition": "S2_p45_d5_padreplicate_noiseiid",
+            "mode": "classify",
+            "metric": "amplitude_opponent_count"
+          },
+          {
+            "coefficient": 0.5,
+            "condition": "S2_p45_d5_padreplicate_noisecoarse",
+            "mode": "classify",
+            "metric": "amplitude_opponent_count"
+          }
+        ],
+        "mean_direction": "positive",
+        "sign_balance_direction": "positive"
+      }
+    ]
+  },
+  "factorial_three_way": {
+    "purpose": "Secondary support\u00d7padding\u00d7noise interactions.",
+    "family_size": 8,
+    "contrasts": [
+      {
+        "id": "S0/p27/support_x_padding_noise/common9_local_BY",
+        "label": "At 27: support \u00d7 padding_noise, common9_local_BY",
+        "expected_direction": "unspecified",
+        "summary": {
+          "mean": -0.002016155336236756,
+          "ci95": [
+            -0.0066064312903227505,
+            0.0022417959002354825
+          ],
+          "n": 10,
+          "n_total": 10,
+          "valid_seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69
+          ],
+          "undefined_seeds": [],
+          "values_by_seed": {
+            "60": -0.0018935543157863471,
+            "61": -0.00033343809473251884,
+            "62": -0.011933902099026152,
+            "63": 0.006332577033996225,
+            "64": 0.001686672018262711,
+            "65": 0.0006556491232097769,
+            "66": -0.014111845044640758,
+            "67": 0.00754811989261546,
+            "68": 0.0022959729250189784,
+            "69": -0.010407804801284934
+          },
+          "median": 0.00016110551423862904,
+          "median_ci95": [
+            -0.010407804801284934,
+            0.004009624526129468
+          ],
+          "minimum": -0.014111845044640758,
+          "maximum": 0.00754811989261546,
+          "negative_count": 5
+        },
+        "sign_test": {
+          "two_sided_p": 1.0,
+          "n_nonzero": 10,
+          "n_positive": 5,
+          "n_negative": 5,
+          "n_ties": 0,
+          "holm_p": 1.0,
+          "holm_family_size": 8
+        },
+        "partition": "S0",
+        "terms": [
+          {
+            "coefficient": -1,
+            "condition": "S0_p27_d1",
+            "mode": "classify",
+            "metric": "common9_local_BY"
+          },
+          {
+            "coefficient": 1,
+            "condition": "S0_p27_d1_padzeros_noisecoarse",
+            "mode": "classify",
+            "metric": "common9_local_BY"
+          },
+          {
+            "coefficient": 1,
+            "condition": "S0_p27_d1_padreplicate_noiseiid",
+            "mode": "classify",
+            "metric": "common9_local_BY"
+          },
+          {
+            "coefficient": -1,
+            "condition": "S0_p27_d1_padreplicate_noisecoarse",
+            "mode": "classify",
+            "metric": "common9_local_BY"
+          },
+          {
+            "coefficient": 1,
+            "condition": "S0_p27_d3",
+            "mode": "classify",
+            "metric": "common9_local_BY"
+          },
+          {
+            "coefficient": -1,
+            "condition": "S0_p27_d3_padzeros_noisecoarse",
+            "mode": "classify",
+            "metric": "common9_local_BY"
+          },
+          {
+            "coefficient": -1,
+            "condition": "S0_p27_d3_padreplicate_noiseiid",
+            "mode": "classify",
+            "metric": "common9_local_BY"
+          },
+          {
+            "coefficient": 1,
+            "condition": "S0_p27_d3_padreplicate_noisecoarse",
+            "mode": "classify",
+            "metric": "common9_local_BY"
+          }
+        ],
+        "mean_direction": "negative",
+        "sign_balance_direction": "tie"
+      },
+      {
+        "id": "S0/p27/support_x_padding_noise/amplitude_opponent_count",
+        "label": "At 27: support \u00d7 padding_noise, amplitude_opponent_count",
+        "expected_direction": "unspecified",
+        "summary": {
+          "mean": 0.5,
+          "ci95": [
+            -0.3,
+            1.4
+          ],
+          "n": 10,
+          "n_total": 10,
+          "valid_seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69
+          ],
+          "undefined_seeds": [],
+          "values_by_seed": {
+            "60": 0.0,
+            "61": -1.0,
+            "62": 3.0,
+            "63": 1.0,
+            "64": 3.0,
+            "65": 0.0,
+            "66": -1.0,
+            "67": 1.0,
+            "68": -1.0,
+            "69": 0.0
+          },
+          "median": 0.0,
+          "median_ci95": [
+            -1.0,
+            1.5
+          ],
+          "minimum": -1.0,
+          "maximum": 3.0,
+          "negative_count": 3
+        },
+        "sign_test": {
+          "two_sided_p": 1.0,
+          "n_nonzero": 7,
+          "n_positive": 4,
+          "n_negative": 3,
+          "n_ties": 3,
+          "holm_p": 1.0,
+          "holm_family_size": 8
+        },
+        "partition": "S0",
+        "terms": [
+          {
+            "coefficient": -1,
+            "condition": "S0_p27_d1",
+            "mode": "classify",
+            "metric": "amplitude_opponent_count"
+          },
+          {
+            "coefficient": 1,
+            "condition": "S0_p27_d1_padzeros_noisecoarse",
+            "mode": "classify",
+            "metric": "amplitude_opponent_count"
+          },
+          {
+            "coefficient": 1,
+            "condition": "S0_p27_d1_padreplicate_noiseiid",
+            "mode": "classify",
+            "metric": "amplitude_opponent_count"
+          },
+          {
+            "coefficient": -1,
+            "condition": "S0_p27_d1_padreplicate_noisecoarse",
+            "mode": "classify",
+            "metric": "amplitude_opponent_count"
+          },
+          {
+            "coefficient": 1,
+            "condition": "S0_p27_d3",
+            "mode": "classify",
+            "metric": "amplitude_opponent_count"
+          },
+          {
+            "coefficient": -1,
+            "condition": "S0_p27_d3_padzeros_noisecoarse",
+            "mode": "classify",
+            "metric": "amplitude_opponent_count"
+          },
+          {
+            "coefficient": -1,
+            "condition": "S0_p27_d3_padreplicate_noiseiid",
+            "mode": "classify",
+            "metric": "amplitude_opponent_count"
+          },
+          {
+            "coefficient": 1,
+            "condition": "S0_p27_d3_padreplicate_noisecoarse",
+            "mode": "classify",
+            "metric": "amplitude_opponent_count"
+          }
+        ],
+        "mean_direction": "positive",
+        "sign_balance_direction": "positive"
+      },
+      {
+        "id": "S0/p45/support_x_padding_noise/common9_local_BY",
+        "label": "At 45: support \u00d7 padding_noise, common9_local_BY",
+        "expected_direction": "unspecified",
+        "summary": {
+          "mean": -0.002878270813634651,
+          "ci95": [
+            -0.0073895741708590095,
+            0.0011781070687632588
+          ],
+          "n": 10,
+          "n_total": 10,
+          "valid_seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69
+          ],
+          "undefined_seeds": [],
+          "values_by_seed": {
+            "60": -0.0023211818826406605,
+            "61": -0.0028582211194218,
+            "62": -0.013396366328729242,
+            "63": 0.00213555917108112,
+            "64": 0.005436063644621503,
+            "65": 0.0016981719043919555,
+            "66": -0.0167460032247816,
+            "67": 0.005252905925213918,
+            "68": -0.003423883509705533,
+            "69": -0.004559752716376174
+          },
+          "median": -0.00258970150103123,
+          "median_ci95": [
+            -0.008410124919217388,
+            0.0034755389148029368
+          ],
+          "minimum": -0.0167460032247816,
+          "maximum": 0.005436063644621503,
+          "negative_count": 6
+        },
+        "sign_test": {
+          "two_sided_p": 0.75390625,
+          "n_nonzero": 10,
+          "n_positive": 4,
+          "n_negative": 6,
+          "n_ties": 0,
+          "holm_p": 1.0,
+          "holm_family_size": 8
+        },
+        "partition": "S0",
+        "terms": [
+          {
+            "coefficient": -1,
+            "condition": "S0_p45_d1",
+            "mode": "classify",
+            "metric": "common9_local_BY"
+          },
+          {
+            "coefficient": 1,
+            "condition": "S0_p45_d1_padzeros_noisecoarse",
+            "mode": "classify",
+            "metric": "common9_local_BY"
+          },
+          {
+            "coefficient": 1,
+            "condition": "S0_p45_d1_padreplicate_noiseiid",
+            "mode": "classify",
+            "metric": "common9_local_BY"
+          },
+          {
+            "coefficient": -1,
+            "condition": "S0_p45_d1_padreplicate_noisecoarse",
+            "mode": "classify",
+            "metric": "common9_local_BY"
+          },
+          {
+            "coefficient": 1,
+            "condition": "S0_p45_d5",
+            "mode": "classify",
+            "metric": "common9_local_BY"
+          },
+          {
+            "coefficient": -1,
+            "condition": "S0_p45_d5_padzeros_noisecoarse",
+            "mode": "classify",
+            "metric": "common9_local_BY"
+          },
+          {
+            "coefficient": -1,
+            "condition": "S0_p45_d5_padreplicate_noiseiid",
+            "mode": "classify",
+            "metric": "common9_local_BY"
+          },
+          {
+            "coefficient": 1,
+            "condition": "S0_p45_d5_padreplicate_noisecoarse",
+            "mode": "classify",
+            "metric": "common9_local_BY"
+          }
+        ],
+        "mean_direction": "negative",
+        "sign_balance_direction": "negative"
+      },
+      {
+        "id": "S0/p45/support_x_padding_noise/amplitude_opponent_count",
+        "label": "At 45: support \u00d7 padding_noise, amplitude_opponent_count",
+        "expected_direction": "unspecified",
+        "summary": {
+          "mean": 0.3,
+          "ci95": [
+            -0.1,
+            0.7
+          ],
+          "n": 10,
+          "n_total": 10,
+          "valid_seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69
+          ],
+          "undefined_seeds": [],
+          "values_by_seed": {
+            "60": 0.0,
+            "61": 1.0,
+            "62": 1.0,
+            "63": 0.0,
+            "64": 1.0,
+            "65": 0.0,
+            "66": 0.0,
+            "67": 1.0,
+            "68": -1.0,
+            "69": 0.0
+          },
+          "median": 0.0,
+          "median_ci95": [
+            0.0,
+            1.0
+          ],
+          "minimum": -1.0,
+          "maximum": 1.0,
+          "negative_count": 1
+        },
+        "sign_test": {
+          "two_sided_p": 0.375,
+          "n_nonzero": 5,
+          "n_positive": 4,
+          "n_negative": 1,
+          "n_ties": 5,
+          "holm_p": 1.0,
+          "holm_family_size": 8
+        },
+        "partition": "S0",
+        "terms": [
+          {
+            "coefficient": -1,
+            "condition": "S0_p45_d1",
+            "mode": "classify",
+            "metric": "amplitude_opponent_count"
+          },
+          {
+            "coefficient": 1,
+            "condition": "S0_p45_d1_padzeros_noisecoarse",
+            "mode": "classify",
+            "metric": "amplitude_opponent_count"
+          },
+          {
+            "coefficient": 1,
+            "condition": "S0_p45_d1_padreplicate_noiseiid",
+            "mode": "classify",
+            "metric": "amplitude_opponent_count"
+          },
+          {
+            "coefficient": -1,
+            "condition": "S0_p45_d1_padreplicate_noisecoarse",
+            "mode": "classify",
+            "metric": "amplitude_opponent_count"
+          },
+          {
+            "coefficient": 1,
+            "condition": "S0_p45_d5",
+            "mode": "classify",
+            "metric": "amplitude_opponent_count"
+          },
+          {
+            "coefficient": -1,
+            "condition": "S0_p45_d5_padzeros_noisecoarse",
+            "mode": "classify",
+            "metric": "amplitude_opponent_count"
+          },
+          {
+            "coefficient": -1,
+            "condition": "S0_p45_d5_padreplicate_noiseiid",
+            "mode": "classify",
+            "metric": "amplitude_opponent_count"
+          },
+          {
+            "coefficient": 1,
+            "condition": "S0_p45_d5_padreplicate_noisecoarse",
+            "mode": "classify",
+            "metric": "amplitude_opponent_count"
+          }
+        ],
+        "mean_direction": "positive",
+        "sign_balance_direction": "positive"
+      },
+      {
+        "id": "S2/p27/support_x_padding_noise/common9_local_BY",
+        "label": "At 27: support \u00d7 padding_noise, common9_local_BY",
+        "expected_direction": "unspecified",
+        "summary": {
+          "mean": 0.0011018278963945954,
+          "ci95": [
+            -0.0049360029146289916,
+            0.0070880323808617425
+          ],
+          "n": 9,
+          "n_total": 10,
+          "valid_seeds": [
+            60,
+            61,
+            62,
+            63,
+            65,
+            66,
+            67,
+            68,
+            69
+          ],
+          "undefined_seeds": [
+            64
+          ],
+          "values_by_seed": {
+            "60": -0.0007462229661478748,
+            "61": 0.0016514808552686167,
+            "62": 0.013642901774139472,
+            "63": 0.002762023965823396,
+            "64": null,
+            "65": 0.0023178941517746007,
+            "66": -0.009340562929530706,
+            "67": -0.01573165225739278,
+            "68": 0.0005977539623116465,
+            "69": 0.014762834511304985
+          },
+          "median": 0.0016514808552686167,
+          "median_ci95": [
+            -0.009340562929530706,
+            0.013642901774139472
+          ],
+          "minimum": -0.01573165225739278,
+          "maximum": 0.014762834511304985,
+          "negative_count": 3
+        },
+        "sign_test": {
+          "two_sided_p": 0.5078125,
+          "n_nonzero": 9,
+          "n_positive": 6,
+          "n_negative": 3,
+          "n_ties": 0,
+          "holm_p": 1.0,
+          "holm_family_size": 8
+        },
+        "partition": "S2",
+        "terms": [
+          {
+            "coefficient": -1,
+            "condition": "S2_p27_d1",
+            "mode": "classify",
+            "metric": "common9_local_BY"
+          },
+          {
+            "coefficient": 1,
+            "condition": "S2_p27_d1_padzeros_noisecoarse",
+            "mode": "classify",
+            "metric": "common9_local_BY"
+          },
+          {
+            "coefficient": 1,
+            "condition": "S2_p27_d1_padreplicate_noiseiid",
+            "mode": "classify",
+            "metric": "common9_local_BY"
+          },
+          {
+            "coefficient": -1,
+            "condition": "S2_p27_d1_padreplicate_noisecoarse",
+            "mode": "classify",
+            "metric": "common9_local_BY"
+          },
+          {
+            "coefficient": 1,
+            "condition": "S2_p27_d3",
+            "mode": "classify",
+            "metric": "common9_local_BY"
+          },
+          {
+            "coefficient": -1,
+            "condition": "S2_p27_d3_padzeros_noisecoarse",
+            "mode": "classify",
+            "metric": "common9_local_BY"
+          },
+          {
+            "coefficient": -1,
+            "condition": "S2_p27_d3_padreplicate_noiseiid",
+            "mode": "classify",
+            "metric": "common9_local_BY"
+          },
+          {
+            "coefficient": 1,
+            "condition": "S2_p27_d3_padreplicate_noisecoarse",
+            "mode": "classify",
+            "metric": "common9_local_BY"
+          }
+        ],
+        "mean_direction": "positive",
+        "sign_balance_direction": "positive"
+      },
+      {
+        "id": "S2/p27/support_x_padding_noise/amplitude_opponent_count",
+        "label": "At 27: support \u00d7 padding_noise, amplitude_opponent_count",
+        "expected_direction": "unspecified",
+        "summary": {
+          "mean": -0.2,
+          "ci95": [
+            -0.8,
+            0.3
+          ],
+          "n": 10,
+          "n_total": 10,
+          "valid_seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69
+          ],
+          "undefined_seeds": [],
+          "values_by_seed": {
+            "60": 0.0,
+            "61": 0.0,
+            "62": -1.0,
+            "63": 0.0,
+            "64": 0.0,
+            "65": 1.0,
+            "66": 1.0,
+            "67": -1.0,
+            "68": 0.0,
+            "69": -2.0
+          },
+          "median": 0.0,
+          "median_ci95": [
+            -1.0,
+            0.5
+          ],
+          "minimum": -2.0,
+          "maximum": 1.0,
+          "negative_count": 3
+        },
+        "sign_test": {
+          "two_sided_p": 1.0,
+          "n_nonzero": 5,
+          "n_positive": 2,
+          "n_negative": 3,
+          "n_ties": 5,
+          "holm_p": 1.0,
+          "holm_family_size": 8
+        },
+        "partition": "S2",
+        "terms": [
+          {
+            "coefficient": -1,
+            "condition": "S2_p27_d1",
+            "mode": "classify",
+            "metric": "amplitude_opponent_count"
+          },
+          {
+            "coefficient": 1,
+            "condition": "S2_p27_d1_padzeros_noisecoarse",
+            "mode": "classify",
+            "metric": "amplitude_opponent_count"
+          },
+          {
+            "coefficient": 1,
+            "condition": "S2_p27_d1_padreplicate_noiseiid",
+            "mode": "classify",
+            "metric": "amplitude_opponent_count"
+          },
+          {
+            "coefficient": -1,
+            "condition": "S2_p27_d1_padreplicate_noisecoarse",
+            "mode": "classify",
+            "metric": "amplitude_opponent_count"
+          },
+          {
+            "coefficient": 1,
+            "condition": "S2_p27_d3",
+            "mode": "classify",
+            "metric": "amplitude_opponent_count"
+          },
+          {
+            "coefficient": -1,
+            "condition": "S2_p27_d3_padzeros_noisecoarse",
+            "mode": "classify",
+            "metric": "amplitude_opponent_count"
+          },
+          {
+            "coefficient": -1,
+            "condition": "S2_p27_d3_padreplicate_noiseiid",
+            "mode": "classify",
+            "metric": "amplitude_opponent_count"
+          },
+          {
+            "coefficient": 1,
+            "condition": "S2_p27_d3_padreplicate_noisecoarse",
+            "mode": "classify",
+            "metric": "amplitude_opponent_count"
+          }
+        ],
+        "mean_direction": "negative",
+        "sign_balance_direction": "negative"
+      },
+      {
+        "id": "S2/p45/support_x_padding_noise/common9_local_BY",
+        "label": "At 45: support \u00d7 padding_noise, common9_local_BY",
+        "expected_direction": "unspecified",
+        "summary": {
+          "mean": -0.0004426979566165751,
+          "ci95": [
+            -0.003761350615516893,
+            0.0029228799790127795
+          ],
+          "n": 9,
+          "n_total": 10,
+          "valid_seeds": [
+            60,
+            61,
+            62,
+            63,
+            65,
+            66,
+            67,
+            68,
+            69
+          ],
+          "undefined_seeds": [
+            64
+          ],
+          "values_by_seed": {
+            "60": -0.0014015475030476898,
+            "61": -8.51536218516441e-05,
+            "62": -0.0008509468672973312,
+            "63": 0.00710635712292583,
+            "64": null,
+            "65": 0.002705678222278886,
+            "66": -0.008327978700605282,
+            "67": -0.004620415747158511,
+            "68": -0.0056678642365108195,
+            "69": 0.007157589721717386
+          },
+          "median": -0.0008509468672973312,
+          "median_ci95": [
+            -0.0056678642365108195,
+            0.00710635712292583
+          ],
+          "minimum": -0.008327978700605282,
+          "maximum": 0.007157589721717386,
+          "negative_count": 6
+        },
+        "sign_test": {
+          "two_sided_p": 0.5078125,
+          "n_nonzero": 9,
+          "n_positive": 3,
+          "n_negative": 6,
+          "n_ties": 0,
+          "holm_p": 1.0,
+          "holm_family_size": 8
+        },
+        "partition": "S2",
+        "terms": [
+          {
+            "coefficient": -1,
+            "condition": "S2_p45_d1",
+            "mode": "classify",
+            "metric": "common9_local_BY"
+          },
+          {
+            "coefficient": 1,
+            "condition": "S2_p45_d1_padzeros_noisecoarse",
+            "mode": "classify",
+            "metric": "common9_local_BY"
+          },
+          {
+            "coefficient": 1,
+            "condition": "S2_p45_d1_padreplicate_noiseiid",
+            "mode": "classify",
+            "metric": "common9_local_BY"
+          },
+          {
+            "coefficient": -1,
+            "condition": "S2_p45_d1_padreplicate_noisecoarse",
+            "mode": "classify",
+            "metric": "common9_local_BY"
+          },
+          {
+            "coefficient": 1,
+            "condition": "S2_p45_d5",
+            "mode": "classify",
+            "metric": "common9_local_BY"
+          },
+          {
+            "coefficient": -1,
+            "condition": "S2_p45_d5_padzeros_noisecoarse",
+            "mode": "classify",
+            "metric": "common9_local_BY"
+          },
+          {
+            "coefficient": -1,
+            "condition": "S2_p45_d5_padreplicate_noiseiid",
+            "mode": "classify",
+            "metric": "common9_local_BY"
+          },
+          {
+            "coefficient": 1,
+            "condition": "S2_p45_d5_padreplicate_noisecoarse",
+            "mode": "classify",
+            "metric": "common9_local_BY"
+          }
+        ],
+        "mean_direction": "negative",
+        "sign_balance_direction": "negative"
+      },
+      {
+        "id": "S2/p45/support_x_padding_noise/amplitude_opponent_count",
+        "label": "At 45: support \u00d7 padding_noise, amplitude_opponent_count",
+        "expected_direction": "unspecified",
+        "summary": {
+          "mean": -0.1,
+          "ci95": [
+            -0.6,
+            0.4
+          ],
+          "n": 10,
+          "n_total": 10,
+          "valid_seeds": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69
+          ],
+          "undefined_seeds": [],
+          "values_by_seed": {
+            "60": 0.0,
+            "61": 0.0,
+            "62": 0.0,
+            "63": -2.0,
+            "64": 1.0,
+            "65": 0.0,
+            "66": 1.0,
+            "67": -1.0,
+            "68": 0.0,
+            "69": 0.0
+          },
+          "median": 0.0,
+          "median_ci95": [
+            -0.5,
+            0.5
+          ],
+          "minimum": -2.0,
+          "maximum": 1.0,
+          "negative_count": 2
+        },
+        "sign_test": {
+          "two_sided_p": 1.0,
+          "n_nonzero": 4,
+          "n_positive": 2,
+          "n_negative": 2,
+          "n_ties": 6,
+          "holm_p": 1.0,
+          "holm_family_size": 8
+        },
+        "partition": "S2",
+        "terms": [
+          {
+            "coefficient": -1,
+            "condition": "S2_p45_d1",
+            "mode": "classify",
+            "metric": "amplitude_opponent_count"
+          },
+          {
+            "coefficient": 1,
+            "condition": "S2_p45_d1_padzeros_noisecoarse",
+            "mode": "classify",
+            "metric": "amplitude_opponent_count"
+          },
+          {
+            "coefficient": 1,
+            "condition": "S2_p45_d1_padreplicate_noiseiid",
+            "mode": "classify",
+            "metric": "amplitude_opponent_count"
+          },
+          {
+            "coefficient": -1,
+            "condition": "S2_p45_d1_padreplicate_noisecoarse",
+            "mode": "classify",
+            "metric": "amplitude_opponent_count"
+          },
+          {
+            "coefficient": 1,
+            "condition": "S2_p45_d5",
+            "mode": "classify",
+            "metric": "amplitude_opponent_count"
+          },
+          {
+            "coefficient": -1,
+            "condition": "S2_p45_d5_padzeros_noisecoarse",
+            "mode": "classify",
+            "metric": "amplitude_opponent_count"
+          },
+          {
+            "coefficient": -1,
+            "condition": "S2_p45_d5_padreplicate_noiseiid",
+            "mode": "classify",
+            "metric": "amplitude_opponent_count"
+          },
+          {
+            "coefficient": 1,
+            "condition": "S2_p45_d5_padreplicate_noisecoarse",
+            "mode": "classify",
+            "metric": "amplitude_opponent_count"
+          }
+        ],
+        "mean_direction": "negative",
+        "sign_balance_direction": "tie"
+      }
+    ]
+  }
+}
