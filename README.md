@@ -28,7 +28,7 @@ The source scenes are distributed by their investigators and are not included he
 
 ## Files and verification
 
-- [paper/](paper/): manuscript and supplement, with figures and compiled PDFs.
+- [paper/](paper/): the integrated manuscript, with figures and a compiled PDF. Methods, sensitivity analyses, and controls are included in the article body.
 - [code/](code/): scientific implementation and mechanistic analysis scripts.
 - [scripts/](scripts/): size-study reproduction and independent statistical checks.
 - [configs/](configs/): the complete focused study's configurations.
@@ -42,6 +42,6 @@ The audit rebuilt all 11 prepared arrays, recalculated the reported statistics a
 
 ## Version and citation
 
-The paper cites the versioned release [`visionresearch-three-size-20261205`](https://github.com/rostami-m/color_evolution/tree/visionresearch-three-size-20261205). Its supplementary archive contains the same executable package and scientific evidence. Git history and existing tags retain earlier repository states; the current tree contains the focused study described here.
+The paper cites the versioned release [`visionresearch-three-size-20261205`](https://github.com/rostami-m/color_evolution/tree/visionresearch-three-size-20261205). Its supplementary code archive contains the same executable package and scientific evidence. The manuscript integration of December 6, 2026 changes document organization only; the code release and numerical results are unchanged. Git history and existing tags retain earlier repository states; the current tree contains the focused study described here.
 
 Please cite the paper and identify the release tag when using these results. Software citation metadata is in [CITATION.cff](CITATION.cff). Software is distributed under the [MIT License](LICENSE); external source data retain their original terms.
