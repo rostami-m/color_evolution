@@ -16,7 +16,7 @@ def main():
     a = p.parse_args()
     prepared = a.data_dir.resolve()/'prepared'
     manifest = json.loads((prepared/'manifest.json').read_text())
-    partitions = json.loads((root/'source_data/manifest.json').read_text())['partitions']
+    partitions = json.loads((root/'protocol/scene_partitions.json').read_text())['partitions']
     expected = {k: [f'scene{s}' for s in v] for k, v in partitions['S0'].items()}
     if manifest['splits'] != expected:
         raise ValueError('S0 scene membership/order differs from retained source.')

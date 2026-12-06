@@ -97,6 +97,12 @@ def run(root):
     data = root/'source_data'; source = data/'original_model_records.jsonl.gz'
     manifest = json.loads((data/'original_model_records_manifest.json').read_text())
     digest = hashlib.sha256(source.read_bytes()).hexdigest()
+    for name, expected in manifest.get('bundle_input_sha256', {}).items():
+        candidate = (root/name).resolve()
+        if not candidate.is_relative_to(root.resolve()):
+            raise ValueError(f'Mechanistic input path leaves source bundle: {name}')
+        if not candidate.is_file() or hashlib.sha256(candidate.read_bytes()).hexdigest() != expected:
+            raise ValueError(f'Mechanistic input checksum mismatch: {name}')
     if digest != manifest['export_sha256']:
         raise ValueError('Original input export hash mismatch')
     with gzip.open(source, 'rt') as stream:
@@ -123,7 +129,7 @@ def run(root):
     def difference(a, b, field):
         left, right = groups[a], groups[b]
         return [metric(left[s], field)-metric(right[s], field) for s in sorted(left.keys() & right.keys())]
-    result = dict(input_sha256=digest, records=len(records),
+    result = dict(input_sha256=digest, source_bundle=str(root.resolve()), records=len(records),
         inference_unit='paired model/data seed; fixed source scene partition',
         seeds=sorted({r['seed'] for r in records}),
         methods={'ordinary_bootstrap': '10000 draws, seed20261121',
@@ -307,13 +313,14 @@ def run(root):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--output', type=Path, required=True)
+    parser.add_argument('--source', type=Path, default=Path(__file__).resolve().parents[1],
+                        help='Explicit portable input bundle from export_mechanistic_run.py, or this release for saved evidence.')
     args = parser.parse_args()
     if args.output.exists():
         raise SystemExit('Output already exists; choose a new directory to protect retained results.')
-    # The frozen original export and its matching supplied post-run inputs form
-    # one explicit bundle. New training runs use code/scripts/reanalyze.py with
-    # their own --run, --data-dir, --raw-decoding, and --diagnostics inputs.
-    result = run(Path(__file__).resolve().parents[1])
+    # One explicit source bundle supplies every measurement. Fresh runs must
+    # first pass export_mechanistic_run.py provenance and completeness checks.
+    result = run(args.source.resolve())
     args.output.mkdir(parents=True)
     (args.output/'original_claims.json').write_text(json.dumps(result, indent=2, allow_nan=False)+'\n')
     print(json.dumps(dict(records=result['records'], output=str(args.output.resolve()), far_checks=result['far_checks'],

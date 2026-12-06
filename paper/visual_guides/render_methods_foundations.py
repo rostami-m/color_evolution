@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Draw introductory Methods schematics; no model training or result estimation.
 
-The spectrum is a retained example from the prepared training bank. Spectral
+The spectrum is a retained example, or read directly from a prepared training bank. Spectral
 functions are imported from the unchanged scientific release. Geometry masks
 and parameter counts are checked against the implemented model.
 """
@@ -174,9 +174,32 @@ def network(out):
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--output',type=Path,default=ROOT/'paper/revision_figures')
-    parser.add_argument('--example',type=Path,default=HERE/'visual_guide_sources/spectral_example.json')
+    inputs=parser.add_mutually_exclusive_group()
+    inputs.add_argument('--example',type=Path,help='An explicit explanatory spectrum JSON; defaults to the retained example.')
+    inputs.add_argument('--prepared-data',type=Path,help='Prepared directory containing train_bank.npy, or its parent data directory. Read the example directly from this bank.')
+    parser.add_argument('--sample-index',type=int,default=0,help='Training-bank row for --prepared-data (default: 0).')
     args=parser.parse_args(); args.output.mkdir(parents=True,exist_ok=True)
-    example=json.loads(args.example.read_text())
+    if args.prepared_data is not None:
+        prepared=args.prepared_data.resolve()
+        if not (prepared/'train_bank.npy').is_file():
+            prepared=prepared/'prepared'
+        bank_path=prepared/'train_bank.npy'
+        bank=np.load(bank_path,mmap_mode='r',allow_pickle=False)
+        if bank.ndim!=2 or bank.shape[1]!=31 or not 0<=args.sample_index<len(bank):
+            parser.error('The prepared bank must have 31 columns and contain the requested nonnegative sample index.')
+        reflectance=np.asarray(bank[args.sample_index],dtype=float)
+        if not np.isfinite(reflectance).all():
+            parser.error('The requested spectrum has non-finite values.')
+        example={'reflectance':reflectance.tolist(),'provenance':{
+            'source':str(bank_path),'index':args.sample_index,'array_shape':list(bank.shape),
+            'sha256':hashlib.sha256(bank_path.read_bytes()).hexdigest(),
+            'usage':'Single directly loaded prepared effective-reflectance example for an explanatory curve; no result or representative population claim.'}}
+    else:
+        if args.sample_index!=0:
+            parser.error('--sample-index requires --prepared-data.')
+        example_path=args.example or HERE/'visual_guide_sources/spectral_example.json'
+        example=json.loads(example_path.read_text())
+    (args.output/'spectral_example_used.json').write_text(json.dumps(example,indent=2)+'\n')
     checks={'spectral':spectral(args.output,example),'geometry':geometry(args.output),'network':network(args.output)}
     checks.update(status='passed',role='Methods illustrations; no fitted or simulated research outcomes',
                   code_sources={str(p.relative_to(CODE)):hashlib.sha256(p.read_bytes()).hexdigest()

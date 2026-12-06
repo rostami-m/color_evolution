@@ -1,7 +1,7 @@
 VISION RESEARCH: FINAL REPRODUCTION PACKAGE
-Software version 0.5.0
+Software version 0.6.0
 Repository: https://github.com/rostami-m/color_evolution
-Archived version: visionresearch-final-20261206
+Archived version: visionresearch-data-generation-20261206
 
 Purpose
 Reproduce the task-learning/color-phenomena study with jointly interpreted
@@ -41,6 +41,8 @@ they are unnecessary for regeneration from the supplied outcome tables.
 source_data/original_model_records.jsonl.gz: 6,870 compact per-model records
 for the separate 30-seed mechanistic/control cohort. The frozen filename is
 a source identifier, not obsolete code. Its manifest records input hashes.
+protocol/scene_partitions.json: fixed scene membership and order for S0-S3;
+this is experimental design, independent of saved outcome tables.
 protocol/focused_contrasts.json: contrast operands, seed sets, and bootstrap
 settings; outcome values are computed from supplied model records.
 code/revision: scientific implementation used by the completed experiments.
@@ -96,6 +98,40 @@ prepared data. The 2026-12-05 audit rebuilt every prepared array and the
 manifest exactly from the raw files and checked all eight download endpoints.
 
 Commands, run with this directory as the working directory
+
+FULL DATA GENERATION: source spectra -> trained weights -> measurements -> figures
+   python scripts/generate_data.py --data-dir ../color_data --output ../color_run --device cpu
+This prints the complete plan only. To execute every declared seed in both
+cohorts and regenerate the figure data, append --execute:
+   python scripts/generate_data.py --data-dir ../color_data --output ../color_run --device cpu --execute
+Use --device mps for Apple GPU training. CUDA training is not implemented.
+This route acquires/prepares source scenes, prepares S1-S3, trains all 740
+size/control configurations and the separate full 30-seed mechanistic cohort,
+recomputes checkpoint assays/diagnostics, exports per-model records, calculates
+statistics, and renders all twelve figures. It does not consume packaged
+outcome tables or pretrained weights. It produces 2,960 size model/control
+records and 6,870 mechanistic model/control records, without pooling cohorts.
+
+Default training limits: one worker,1.5 CPU cores,two compute threads,4GiB RSS.
+Post-run analysis uses at most two compute threads. Full retraining is substantially longer
+than replotting; runtime and numerical equality are backend dependent.
+Repeat the identical command with --resume to continue; --retry-failed retries
+failed training jobs. Configuration, code, data and completed-output hashes
+are checked. Failed derived outputs are archived before retry, not mixed with
+retained scientific evidence. Do not edit frozen inputs during a run.
+For a bounded data-preparation check add --stop-after prepare_partitions;
+the workflow explicitly records that subsequent stages are not completed.
+
+Outputs:
+  ../color_run/runs/sizes and runs/mechanistic: new weights and native records
+  ../color_run/analysis/sizes/source_data: new size tables and full contrasts
+  ../color_run/analysis/diagnostics: new fixed-weight and precision measurements
+  ../color_run/data/mechanistic: portable new per-model statistical inputs
+  ../color_run/analysis/mechanistic_statistics: new mechanistic statistics
+  ../color_run/figures: all12 figures drawn from the generated evidence
+  ../color_run/workflow.json: commands,completion state,provenance and hashes
+
+The commands below also expose each stage independently.
 
 Complete paper regeneration on CPU (no new training or external scenes):
    python scripts/reproduce_paper.py --output generated/paper
@@ -186,6 +222,14 @@ provide individual stages and the separate routes for training new models.
    python code/reproducibility/scale_diagnostics/summarize_diagnostics.py --input ../reruns/mechanistic_diagnostics --output ../reruns/mechanistic_diagnostics
    python code/scripts/reanalyze.py --run ../reruns/mechanistic --output ../reruns/mechanistic_analysis --data-dir ../data --raw-decoding --diagnostics ../reruns/mechanistic_diagnostics
    This computes new-run statistics and the mechanistic figure set.
+   Export a complete fresh run for the current final paper renderers:
+   python scripts/export_mechanistic_run.py --run ../reruns/mechanistic --analysis ../reruns/mechanistic_analysis --diagnostics ../reruns/mechanistic_diagnostics --output ../reruns/mechanistic_bundle
+   python scripts/reanalyze_mechanistic.py --source ../reruns/mechanistic_bundle --output ../reruns/mechanistic_statistics
+   python scripts/render_induction.py --source ../reruns/mechanistic_bundle --analysis ../reruns/mechanistic_statistics --output ../reruns/mechanistic_induction
+   python paper/visual_guides/render_results_overview.py --focused-source regenerated_complete/source_data --mechanistic-source ../reruns/mechanistic_bundle --output ../reruns/overview --validation ../reruns/overview_checks
+   python paper/visual_guides/render_methods_foundations.py --prepared-data ../data/prepared --output ../reruns/methods
+   The exporter requires the complete 30-seed scientific design, verifies
+   completed jobs and input identities, and records every source hash.
    Never pair new training with frozen published diagnostics. Protocols are
    copied before execution and hash recorded; no retained output is replaced.
 
@@ -205,8 +249,9 @@ matched exactly in the recorded MPS environment. This is representative
 full-training verification, not retraining of every historical seed. See
 REPRODUCTION_AUDIT.txt for the scope and limitations of the audit.
 
-Version 0.5.0 contains the final scientific implementation, evidence, all
-manuscript figure renderers, and a single paper-regeneration entry point.
+Version 0.6.0 contains the final scientific implementation, evidence, all
+manuscript figure renderers, the complete data-generation workflow, and a
+separate retained-evidence reanalysis command.
 Package organization and entry-point names are simplified; the scientific
 calculations and retained outcomes are unchanged. Historical training
 environment versions and source identifiers remain unchanged for provenance.

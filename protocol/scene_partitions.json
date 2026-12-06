@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "description": "Fixed scene allocations for the size-comparison and related sensitivity cohorts. These partitions reuse eight scenes and are not independent ecological datasets.",
+  "partitions": {
+    "S0": {"test": [7, 8], "train": [1, 2, 4, 5], "validation": [3, 6]},
+    "S1": {"test": [3, 6], "train": [1, 2, 7, 8], "validation": [4, 5]},
+    "S2": {"test": [4, 5], "train": [3, 6, 7, 8], "validation": [1, 2]},
+    "S3": {"test": [1, 2], "train": [3, 4, 5, 6], "validation": [7, 8]}
+  }
+}

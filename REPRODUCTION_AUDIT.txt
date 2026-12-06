@@ -1,13 +1,13 @@
 VISION RESEARCH VR-26-173: REPRODUCTION AUDIT
 Scientific audit completed: 2026-12-05
-Package documentation updated: 2026-12-06 (version 0.5.0)
+Package documentation updated: 2026-12-06 (version 0.6.0)
 
 Scope
 The scientific audit covers the Vision Research manuscript and its supporting
 evidence: the 30-seed mechanistic/control cohort, 20-seed size/support cohort,
 and complete control families. All scientific content is now integrated into
-the article body. This document records the executed audit, not an additional
-training run performed for the version 0.5.0 package cleanup. It does not claim
+the article body. This document distinguishes the earlier scientific audit from the additional
+data-generation workflow checks performed for version 0.6.0. It does not claim
 human or neural validation.
 
 Executed verification
@@ -63,7 +63,7 @@ Corrections made
   per-model source records, fresh-run reanalysis, and statistical regeneration
   routes. Reference tables never fill missing results from a new run.
 
-Final package
+Retained-evidence package verification (version 0.5.0)
 Version 0.5.0 collects the scientific code, retained evidence, all manuscript
 figure renderers, and the CPU paper-regeneration command in one release:
   python scripts/reproduce_paper.py --output generated/paper
@@ -73,7 +73,7 @@ frozen scientific identifiers and provenance remain traceable. The repository
 root is https://github.com/rostami-m/color_evolution, with the archived release
 identified by visionresearch-final-20261206.
 
-Clean-archive verification (2026-12-06)
+Clean-archive retained-evidence verification (version 0.5.0, 2026-12-06)
 The final CPU entrypoint completed all nine sequential steps in 49.3 seconds
 on the reference environment, with at most two compute threads and no training.
 It regenerated all 12 figures, independently recalculated statistics from 6,870
@@ -89,8 +89,53 @@ implementations and all 1,935 protected evidence files remain unchanged.
 The active amplitude_metrics module retains the executed metric implementation;
 its prior name remains recorded in frozen source manifests and Git history.
 
+Complete data-generation workflow (version 0.6.0, 2026-12-06)
+The full entrypoint is:
+  python scripts/generate_data.py --data-dir ../color_data --output ../color_run --device cpu --execute
+It prepares the raw spectra, trains all 740 size/control configurations and the
+separate 30-seed mechanistic/control cohort, measures the new models, calculates
+statistics, and creates all 12 figures. The outputs include 2,960 size-study and
+6,870 mechanistic model/control records. No retained measurements or checkpoints
+are inputs to this route. The default without --execute only prints the plan.
+Training runs sequentially with a default 1.5 CPU-core/4 GiB cap and two compute
+threads; analysis uses at most two threads. Resume verifies code, environment,
+data, and completed outputs. Separate output directories protect retained data.
+
+Executed workflow checks:
+- Rebuilt all 11 prepared arrays and the manifest from the eight raw scenes;
+  every output matched the retained preparation byte for byte.
+- Fresh CPU training completed at 9/d1, 15/d1, 27/d1 and 27/d3 for seed60:
+  12 full 80-epoch trainings plus four initialization controls. An isolated
+  code/design copy containing no published outcomes or weights recomputed
+  16 model records, 1,936 group summaries, 160 fixed-weight probe records,
+  four functional assays, and the main size figure. All group counts and
+  means matched its new measurements. Resume preserved all checkpoint and
+  completion hashes and started no new attempts. This single-seed check is
+  not a full-cohort inference or a claim of CPU/MPS numerical identity.
+- Recalculated 60 raw decoders,120 checkpoint spatial/padding diagnostics, and
+  30 float 64 identity checks from the complete existing mechanistic run.
+  Exported all 6,870 native records and recomputed statistics through the new
+  explicit-source route:42,014 numerical values agreed exactly. This measured
+  existing trained models; it did not retrain the entire mechanistic cohort.
+- Preparation-only execution and unchanged resume passed. Existing-output,
+  modified-code/data/environment, source-integrity, incomplete-design, and
+  unsafe-output checks rejected invalid requests. The full driver was audited
+  for each stage interface and absence of packaged-outcome fallback.
+- Fresh-input figure fixtures checked actual seed counts, changed numerical
+  values, intervals, and undefined values. These are software fixtures, not
+  empirical observations. Retained-input figure behavior remains unchanged.
+
+The release is visionresearch-data-generation-20261206 at
+https://github.com/rostami-m/color_evolution. Both full data generation and
+quick retained-evidence reanalysis remain available. The version 0.6.0 retained-evidence replay also passed: all 12 figures
+matched published pixels, and the numerical/checkpoint checks passed.
+The full all-seed workflow has not been executed end to end for this
+packaging update. Its training and
+measurement components are checked separately as described here.
+
 Limits
-Only representative branches were retrained from scratch: 24 records in total,
+In the earlier reference-environment audit, representative branches were
+retrained from scratch: 24 records in total,
 including 19 trained models and five initialization controls. Every historical
 seed was not retrained. Exact agreement was observed in the recorded Apple MPS
 environment; it is not guaranteed across library versions or backends.

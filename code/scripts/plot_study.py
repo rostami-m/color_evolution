@@ -271,7 +271,7 @@ class StudyFigures:
         ax.set(xlim=(-8, 3), ylim=(-.8, .8), yticks=[], xticks=[-6, -3, 0, 3])
         ax.text(.03, .94, '(Classifier − regressor)\nat 27×27 minus 9×9',
                 transform=ax.transAxes, fontsize=12.5, va='top')
-        ax.text(.03, .06, 'Holm-adjusted p = 1.00', transform=ax.transAxes,
+        ax.text(.03, .06, f"Holm-adjusted p = {contrast['holm_p']:.2f}", transform=ax.transAxes,
                 fontsize=12.5, va='bottom')
         self.save(fig, 'learned_organization')
 
