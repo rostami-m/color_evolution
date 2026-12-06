@@ -5,10 +5,10 @@ title: "Color perception as a task-driven strategy: reproducibility code"
 authors:
   - family-names: Rostami
     given-names: Mohammad
-version: 0.4.0
-date-released: 2026-12-05
+version: 0.5.0
+date-released: 2026-12-06
 repository-code: "https://github.com/rostami-m/color_evolution"
-url: "https://github.com/rostami-m/color_evolution/tree/visionresearch-three-size-20261205"
+url: "https://github.com/rostami-m/color_evolution"
 license: MIT
 keywords:
   - color vision

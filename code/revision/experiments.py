@@ -15,7 +15,7 @@ from .analysis import network_summary, filter_metrics, spectral_grounding, CHROM
 from .illusions import evaluate_illusions
 from .evolution import train_cma
 from .spectral import CONES, planck_illuminant
-from .legacy_metrics import filter_scores
+from .amplitude_metrics import filter_scores
 
 
 @torch.no_grad()

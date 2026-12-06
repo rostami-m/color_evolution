@@ -1,13 +1,19 @@
-# Integrated manuscript
+# Manuscript and figures
 
-Scientific manuscript for the three-size study, with a compiled PDF and figure assets. Methods, complete size sensitivity, and controls are integrated into the article body. The manuscript cites the versioned code release `visionresearch-three-size-20261205` (software 0.4.0); document integration does not change the scientific software or results.
+The manuscript, compiled PDF, and all figure assets for the three-size study. Methods, complete size sensitivity, and controls are integrated into the article body. The paper links to the [code repository](https://github.com/rostami-m/color_evolution); the complete reproduction package is version **0.5.0**, tag `visionresearch-final-20261206`.
 
-Build with a LaTeX installation supporting elsarticle, for example:
+From the repository root, regenerate all 12 manuscript figures and verify their numerical evidence:
+
+```bash
+python scripts/reproduce_paper.py --output generated/paper
+```
+
+The illusion guide introduces the study early in the Introduction. Seven Methods diagrams explain the experimental and analytical steps, and a Results overview precedes the detailed comparisons. Their scripts are in [visual_guides/](visual_guides/).
+
+Build the manuscript from this directory with a LaTeX installation supporting elsarticle, for example:
 
 ```bash
 tectonic visionresearch-article.tex
 ```
 
-Numerical figures can be regenerated with the commands in the repository README. Experimental history and cohort provenance are disclosed in Methods. Earlier separate-supplement versions remain in Git history. Peer-review correspondence is not part of this public code release.
-
-The illusion guide introduces the study in the Introduction. Each of the seven Methods subsections has an explanatory diagram, and a Results overview summarizes retained data before the detailed comparisons. These additions change presentation, not experiments or numerical findings. The explanatory-figure renderers are public under [paper/visual_guides](https://github.com/rostami-m/color_evolution/tree/visionresearch-visual-guides-20261206/paper/visual_guides); the original version 0.4.0 scientific release remains unchanged.
+Experimental chronology and the separate cohorts are disclosed in Methods. The explanatory diagrams do not add experiments or change numerical findings. Peer-review correspondence is not part of the public code release. See the [repository README](../README.md) for full reproduction and training instructions.

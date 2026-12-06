@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Verify functional counts and complete retained contrast families from seed-level data."""
+import argparse
 import csv
 import json
 import math
@@ -7,6 +8,10 @@ from collections import defaultdict
 from pathlib import Path
 
 root = Path(__file__).resolve().parents[1]
+parser = argparse.ArgumentParser(description=__doc__)
+parser.add_argument('--output', type=Path, default=root/'supporting_table_verification.json',
+                    help='Write verification JSON here (parent directory must exist).')
+args = parser.parse_args()
 data = root/'source_data'
 raw = defaultdict(list)
 for row in csv.DictReader((data/'uniform_cone_responses.csv').open()):
@@ -57,5 +62,5 @@ for condition in ('S0_p9_d1', 'S0_p27_d1', 'S2_p9_d1', 'S2_p27_d1'):
 result = dict(status='passed', first_layer_functional_records=len(counts),
     retained_contrasts=tested, complete_holm_families=len(families), functional_summary=summary,
     note='Intervals are retained original bootstrap intervals; counts, seed-wise contrasts, means, exact sign tests and complete-family Holm adjustments independently recomputed.')
-(root/'supporting_table_verification.json').write_text(json.dumps(result, indent=2) + '\n')
+args.output.write_text(json.dumps(result, indent=2) + '\n')
 print(json.dumps(result, indent=2))

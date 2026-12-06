@@ -29,7 +29,7 @@ import geometry_probes as gp
 from revision.analysis import network_summary
 from revision.data import Bank
 from revision.experiments import null_calibration
-from revision.legacy_metrics import filter_scores
+from revision.amplitude_metrics import filter_scores
 from revision.models import make_model
 
 MAIN = {'S0_p9_d1', 'S0_p15_d1', 'S0_p27_d1', 'S0_p27_d3'}

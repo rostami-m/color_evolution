@@ -1,13 +1,17 @@
 VISION RESEARCH VR-26-173: REPRODUCTION AUDIT
-Date: 2026-12-05
+Scientific audit completed: 2026-12-05
+Package documentation updated: 2026-12-06 (version 0.5.0)
 
 Scope
-The audit covers the focused Vision Research manuscript, response, supplement,
-original 30-seed evidence, and later size/support controls. It does not claim
-human or neural validation, or add experiments from the separate second paper.
+The scientific audit covers the Vision Research manuscript and its supporting
+evidence: the 30-seed mechanistic/control cohort, 20-seed size/support cohort,
+and complete control families. All scientific content is now integrated into
+the article body. This document records the executed audit, not an additional
+training run performed for the version 0.5.0 package cleanup. It does not claim
+human or neural validation.
 
 Executed verification
-1. Rebuilt the prepared banks from all eight original Foster MAT files. All
+1. Rebuilt the prepared banks from all eight Foster source MAT files. All
    eleven NPY files and the preparation manifest matched byte for byte. The
    eight public download endpoints returned HTTP200; the audit reused local
    raw files rather than redownloading their complete payloads.
@@ -15,7 +19,7 @@ Executed verification
    regression, shuffled labels and initialization: twelve full 80-epoch
    training runs and four untrained controls. All final and initial tensors,
    learning curves and scientific JSON outputs matched exactly.
-3. Replayed original seed0 branches for learned surround subtraction,
+3. Replayed mechanistic-cohort seed0 branches for learned surround subtraction,
    neutral-reference regression/classification, frequency-weighted utility,
    and the Adam/evolutionary optimizer comparison: seven full training runs
    and one untrained control. The evolutionary run completed 300 generations
@@ -33,22 +37,22 @@ Executed verification
    silently counted as successful comparisons. Packaged weights alone also
    reproduce all 80 functional assays. New-run analysis was exercised on
    the freshly retrained seed60 models.
-6. Recomputed original statistics from 6,870 compact per-model records,
+6. Recomputed mechanistic-cohort statistics from 6,870 compact per-model records,
    including signs, intervals, seed pairing, planned Holm families and
-   exploratory architecture families. Original fixed-weight diagnostics were
+   exploratory architecture families. Fixed-weight diagnostics were
    replayed from weights: 720 sweep rows, 240 padding rows, 30 identity rows
    and the separate 30-network float64 precision check matched exactly.
-   The original float32 tolerance failures remain explicitly disclosed.
+   The float32 tolerance failures remain explicitly disclosed.
 
 Corrections made
-- Corrected supplementary synthetic9 accuracy from 0.951 to 0.950
+- Corrected synthetic9 accuracy from 0.951 to 0.950
   (unrounded mean 0.9499333333333333).
 - Replaced a blanket noise-accuracy statement with the small width27/SD0.02
-  decrease and its original exploratory interval; no corrected significance
+  decrease and its retained exploratory interval; no corrected significance
   claim was added.
 - Clarified that local learned-readout shifts are positive on average, rather
   than positive in every seed. The 78,535 numerical audit comparisons passed
-  after correction of the supplementary accuracy.
+  after correction of that accuracy.
 - Matched Methods to data generation, final-epoch selection, label shuffling,
   calibration, readout constraints, and the exact uniform-cone assay.
 - Explicitly stated that nominal BY/RG probes and category distributions are
@@ -58,6 +62,32 @@ Corrections made
 - Added missing training/control configurations, supporting weights,
   per-model source records, fresh-run reanalysis, and statistical regeneration
   routes. Reference tables never fill missing results from a new run.
+
+Final package
+Version 0.5.0 collects the scientific code, retained evidence, all manuscript
+figure renderers, and the CPU paper-regeneration command in one release:
+  python scripts/reproduce_paper.py --output generated/paper
+Training, scientific metrics, and retained outcomes are unchanged. Obsolete
+plotting entry points and archive-only export tooling have been removed;
+frozen scientific identifiers and provenance remain traceable. The repository
+root is https://github.com/rostami-m/color_evolution, with the archived release
+identified by visionresearch-final-20261206.
+
+Clean-archive verification (2026-12-06)
+The final CPU entrypoint completed all nine sequential steps in 49.3 seconds
+on the reference environment, with at most two compute threads and no training.
+It regenerated all 12 figures, independently recalculated statistics from 6,870
+mechanistic per-model records, reproduced 5,120 comparisons from 320 checkpoints
+with zero finite discrepancy, and verified 80 functional records and 36 retained
+contrasts across four complete Holm families. All 20 Results-overview means
+matched exactly. All 12 regenerated figures matched the published figure pixels
+(PNG comparison for eight, PDF raster comparison for four). Package hashes
+passed before and after execution. This run used an extracted archive and the
+existing reference Python dependencies, without external scenes or a GPU.
+An independent dependency review confirmed 233 scientific function/class
+implementations and all 1,935 protected evidence files remain unchanged.
+The active amplitude_metrics module retains the executed metric implementation;
+its prior name remains recorded in frozen source manifests and Git history.
 
 Limits
 Only representative branches were retrained from scratch: 24 records in total,
