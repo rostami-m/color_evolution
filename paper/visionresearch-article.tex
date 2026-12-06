@@ -4,7 +4,7 @@
 \usepackage{lineno,microtype}
 \usepackage[letterpaper,margin=1in]{geometry}
 \usepackage[hidelinks,hypertexnames=false]{hyperref}
-\usepackage{url}
+\usepackage{xurl}
 \setlength{\emergencystretch}{2em}
 \hypersetup{pdfauthor={Mohammad Rostami},pdftitle={Color perception as a task-driven strategy}}
 \journal{Vision Research}
@@ -273,11 +273,11 @@ The author declares that no competing interests exist.
 \section*{Funding}
 This research received no specific grant from funding agencies in the public, commercial, or not-for-profit sectors.
 \section*{Declaration of generative AI and AI-assisted technologies in the manuscript preparation process}
-OpenAI Codex assisted with code development, analysis checks, literature retrieval and organization, and manuscript editing. The author retains responsibility for the scientific interpretation and verification of sources and results.
+OpenAI Codex assisted with code development, analysis checks, and manuscript editing.
 \section*{Acknowledgements}
-The author thanks the investigators and maintainers who made the Foster natural-scene hyperspectral data publicly available.
+The author thanks the investigators and maintainers who made the Foster natural-scene hyperspectral data publicly available and the anonymous reviewer who helped to improve the study.
 \section*{Data availability}
-This computational study uses previously published natural-scene spectra and generated illuminants; no new human or animal observations were collected. Software version 0.4.0 is available at \url{https://github.com/rostami-m/color_evolution/tree/visionresearch-three-size-20261205}. The release and accompanying supplementary code contain executable training and reanalysis scripts, configurations, selected checkpoints, per-model measurements, and figure-source tables. Instructions cover preparation of source spectra, resource-capped retraining, reanalysis of new runs, and figure generation. An integrity manifest records source-file checksums and preprocessing conventions; numerical provenance separates the cohorts and identifies finite calibrations. Source hyperspectral files are distributed by the original investigators and are not redistributed with the paper. The reproduction audit records independently replayed computations and distinguishes complete saved-evidence reanalysis from representative full retraining. Exact equality on the reference MPS environment is not a guarantee across hardware or software versions.
+This computational study uses previously published natural-scene spectra and generated illuminants; no new human or animal observations were collected. Code is available at \url{https://github.com/rostami-m/color_evolution/tree/visionresearch-three-size-20261205}. The release and accompanying supplementary code contain executable training and reanalysis scripts, configurations, selected checkpoints, per-model measurements, and figure-source tables. Instructions cover preparation of source spectra, resource-capped retraining, reanalysis of new runs, and figure generation. An integrity manifest records source-file checksums and preprocessing conventions; numerical provenance separates the cohorts and identifies finite calibrations. Source hyperspectral files are distributed by the original investigators and are not redistributed with the paper. The reproduction audit records independently replayed computations and distinguishes complete saved-evidence reanalysis from representative full retraining. Exact equality on the reference MPS environment is not a guarantee across hardware or software versions.
 \bibliographystyle{elsarticle-harv}
 \bibliography{references}
 \end{document}
