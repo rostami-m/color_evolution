@@ -2,6 +2,7 @@
 \documentclass[authoryear,preprint,review,12pt]{elsarticle}
 \usepackage{amsmath,amssymb,booktabs,graphicx,tabularx}
 \usepackage{lineno,microtype}
+\usepackage{placeins}
 \usepackage[letterpaper,margin=1in]{geometry}
 \usepackage[hidelinks,hypertexnames=false]{hyperref}
 \usepackage{xurl}
@@ -40,7 +41,13 @@ color opponency \sep color constancy \sep chromatic induction \sep natural scene
 \linenumbers
 
 \section{Introduction}\label{sec:intro}
-The idea that visual representations reflect the statistics and behavioral demands of natural environments connects color coding to the problems vision helps solve \citep{barlow1961possible,simoncelli2001natural}. The light reaching the eye combines surface reflectance with illumination, yet an observer can distinguish surfaces and objects across changes in lighting. Color illusions expose another aspect of this problem: an unchanged target can appear different when its surroundings change. Useful discrimination and context-dependent appearance therefore motivate a common computational question. Which color representations and contextual responses accompany learning to make a useful decision from ambiguous cone signals?
+The idea that visual representations reflect the statistics and behavioral demands of natural environments connects color coding to the problems vision helps solve \citep{barlow1961possible,simoncelli2001natural}. The light reaching the eye combines surface reflectance with illumination, yet an observer can distinguish surfaces and objects across changes in lighting. Color illusions expose another aspect of this problem: an unchanged target can appear different when its surroundings change. Useful discrimination and context-dependent appearance therefore motivate a common computational question. Which color representations and contextual responses accompany learning to make a useful decision from ambiguous cone signals? Figure~\ref{fig:illusion} introduces the physical configurations used to ask how local boundary access and spatial comparison contribute to these contextual responses.
+
+\begin{figure}[htbp]\centering
+\renewcommand{\baselinestretch}{1}\small
+\includegraphics[width=\textwidth,height=.76\textheight,keepaspectratio]{revision_figures/illusion_guide.pdf}
+\caption{Physical stimuli and the computations tested by the illusion probes. (A) Identical neutral targets on opposite BY surrounds distinguish shifts toward the surround (assimilation) from shifts away (contrast). (B) Cornsweet flanks are equal outside a central cusp; near and distant regions separate boundary access from distant influence. (C) A Mach ramp changes slope without physical overshoot. Panels B and C show achromatic versions to display the spatial profiles; the corresponding quantitative BY assays use chromatic modulation with the same geometry. (D) Watercolor contours surround an unchanged interior. Orange and green mark near/boundary and distant/interior measurement regions, not predicted percepts. Simultaneous examples use 27-pixel patches; the other examples use 81-pixel patches for a 27-pixel training geometry with dilation 1. Display colors are schematic.}\label{fig:illusion}
+\end{figure}
 
 There are substantial precedents for this approach. Independent-component models of natural spectra develop color-opponent structure \citep{tailor2000color,lee2002opponency,caywood2004components}, and adaptation changes chromatic sensitivity in relation to environmental statistics \citep{webster1997adaptation}. Network architecture and task also constrain learned opponency \citep{lindsey2019unified,harris2021opponency}. Networks trained to classify surface reflectances can acquire color constancy \citep{flachot2022deep}; temporal learning provides another route \citep{ernst2024selfsup}. In an evolutionary simulation, networks optimized to rank target signals conditionally on natural surrounds acquired double-opponent organization and contextual effects \citep{morgenstern2014networks}. That simulation began with opponent inputs and a conditional-ranking objective. Here we begin with cone inputs and compare category learning with illuminant estimation.
 
@@ -52,8 +59,17 @@ Spatial scale makes the relationship between discrimination and contextual respo
 
 We examine three connected questions. First, how do surface-category classification and illuminant estimation shape opponent organization on the same spectral input? Second, which contextual responses relevant to visual illusions follow from the learned representation and its readout? Third, how do utility-weighted learning and preferred color axes constrain a functional or biological interpretation? The $9\times9$, $15\times15$, and $27\times27$ configurations provide complementary views of these questions: a compact target dominated by boundary access, an intermediate target, and a target with a larger inaccessible interior. Testing each representation in the size comparison with the same small probe separates learned differences from differences in test geometry; changing geometry with weights fixed isolates spatial access. A proportional-dilation control connects the two. This design asks how task learning, local support, and spatial comparison jointly shape color organization and induction, without equating image size with biological receptive-field size.
 
+\FloatBarrier
 \section{Methods}\label{sec:methods}
 \subsection{Spectral rendering and cone coordinates}\label{meth:stimuli}
+Figure~\ref{fig:methods_spectral} summarizes how surfaces and illumination generate cone inputs, with opponent coordinates used separately for analysis.
+
+\begin{figure}[htbp]\centering
+\renewcommand{\baselinestretch}{1}\small
+\includegraphics[width=\textwidth]{revision_figures/methods_spectral.pdf}
+\caption{Spectral rendering from reflectance to model input. (A) One prepared training-bank spectrum illustrates the surface input; it is not a population summary. (B) Generated Planck spectra illustrate illumination variation; a trial uses the same illuminant for independently sampled target and surround surfaces. (C) Approximate Gaussian cone sensitivities weight the rendered spectrum to produce L, M, and S excitations. Their sums over wavelength are normalized to one. The network receives these three channels; BY defines categories at 6500 K; luminance, RG, and BY are derived coordinates used for analysis. The text specifies wavelength remapping, perturbations, and category selection.}\label{fig:methods_spectral}
+\end{figure}
+
 Surface spectra were obtained from the eight Foster natural-scene effective-reflectance cubes associated with \citet{nascimento2002statistics}. Zero borders were cropped, and 10,000 spectra per scene supplied prepared banks. Delivered wavelengths span 410--710 nm in 10-nm increments. Rendering uses 400--700 nm, repeating the 410-nm endpoint at 400 nm. Prepared spectra are clipped to $[0.001,1.2]$; independent trial-level spectral perturbations have standard deviation 0.02 and are clipped to $[0.01,1.1]$. These effective-reflectance conventions are documented for reproduction, rather than treated as a physical validation of each perturbed spectrum.
 
 For surface reflectance $r(\lambda)$ and illuminant $i_T(\lambda)$, cone excitations are
@@ -77,14 +93,32 @@ S3 & 3,4,5,6 & 7,8 & 1,2\\\bottomrule
 \end{tabular}
 \end{table}
 
+\FloatBarrier
 \subsection{Stimuli and the three spatial configurations}\label{meth:patches}
+Figure~\ref{fig:methods_geometry} shows the three target--surround layouts and distinguishes filter size from sampling displacement.
+
+\begin{figure}[htbp]\centering
+\renewcommand{\baselinestretch}{1}\small
+\includegraphics[width=\textwidth]{revision_figures/methods_geometry.pdf}
+\caption{Geometry of the three spatial configurations. (A--C) Patch widths 9, 15, and 27 contain centered targets of width 3, 5, and 9. Each grid is displayed at the same overall width for readability; the cell counts specify model pixels. Green identifies the target and gray the surround, not their rendered colors. The relative target area and model capacity are unchanged. (D) Dilation changes the spacing of nine filter taps: dilation 3 spans a sparse seven-pixel footprint. This control matches relative sampling displacement between the compact and threefold-enlarged configurations without adding filter weights.}\label{fig:methods_geometry}
+\end{figure}
+
 Each stimulus is a square patch with three cone channels and a centered square target. Patch widths $p=9,15,27$ have target widths $t=3,5,9$, preserving a one-third side ratio. These configurations vary the spatial access of a fixed $3\times3$ filter while keeping the target's relative area and network capacity constant. At width 9, eight of the nine target locations can sample the surround. Width 15 introduces a larger interior and tests the transition away from this compact configuration. At width 27, most target locations are beyond direct surround access, and tripling both side lengths permits a precise relative-support control: a $3\times3$ kernel with dilation 3 matches the sampling displacement relative to target width at 9/dilation-1 without adding weights. It has nine sparse taps across a seven-pixel footprint, not a dense $7\times7$ kernel.
 
 The odd widths preserve an exactly centered target. Their rationale is geometric, rather than an empirically optimized resolution or an estimate of human receptive-field size. Model pixels have no validated conversion to visual angle. The complete five-size sensitivity analysis also includes patch widths 21 and 45, with target widths 7 and 15, and reports departures from monotonic trends.
 
 Independent Gaussian sensor noise has standard deviation 0.01 per pixel and channel. Separate random streams for surfaces, illumination, context, spectral perturbations, and sensor noise preserve paired conditions. Independent pixel noise means that enlarging a region changes the number of independent samples available to averaging. A coarse-noise control repeats a $9\times9$ noise field threefold at the 27-pixel size. Dilation preserves nine sampled taps while changing their separation, noise correlations, and possible exposure to the padded frame. Frozen-weight tests change evaluation geometry or padding without retraining.
 
+\FloatBarrier
 \subsection{Network architecture, objectives, and training}\label{meth:nets}
+Figure~\ref{fig:methods_network} separates local feature extraction, spatial pooling, and the two training objectives.
+
+\begin{figure}[htbp]\centering
+\renewcommand{\baselinestretch}{1}\small
+\includegraphics[width=\textwidth]{revision_figures/methods_network.pdf}
+\caption{Architecture and task training. (A) LMS patches pass through a biased $3\times3$ convolution with eight output maps and a biased $1\times1$ convolution with four output maps, each followed by ReLU. Stacks schematically represent feature maps. (B) Four target means and four full-patch means are concatenated before the 16-unit ReLU head; full-patch pooling includes the target. (C) Separate models learn category logits by cross-entropy or standardized illuminant temperature by squared error, with paired body initialization and input data. Standard training uses 4,000 trials, 80 Adam epochs, and final-epoch evaluation; shuffled-label and initialization controls distinguish task learning from other effects.}\label{fig:methods_network}
+\end{figure}
+
 The base network contains a biased $3\times3$ convolution from three input channels to eight channels, ReLU, a biased $1\times1$ convolution to four channels, and ReLU. Mean features from the target $\mathcal C$ and full patch are concatenated:
 \begin{equation}\label{eq:readout}
  z=[\overline h_{\mathcal C};\overline h_{\mathrm{all}}].
@@ -99,7 +133,16 @@ Each standard seed configuration includes classification, regression, shuffled-l
 
 Experiments were performed sequentially: the compact study preceded the size comparisons, and hypotheses and analysis objectives developed iteratively. The normalized primary endpoint and two-size conditions were specified before the mechanistic/control batch's outcomes. Size-comparison protocols were specified before their runs but informed by a five-size pilot and preceding observations. There was no external preregistration.
 
+\FloatBarrier
 \subsection{Measuring opponent organization}\label{meth:opp}
+Figure~\ref{fig:methods_opponency} distinguishes amplitude-dependent weight counts, normalized organization, and functional cone signs.
+
+\begin{figure}[htbp]\centering
+\renewcommand{\baselinestretch}{1}\small
+\includegraphics[width=\textwidth]{revision_figures/methods_opponency.pdf}
+\caption{Three complementary measurements of color organization. (A) The amplitude-dependent score combines chromatic weight magnitude with opposing spatial signs; filters are counted against an independently estimated initialization threshold. (B) Normalized $D$ combines chromatic energy fraction $C$, axis coherence $A$, and the spatial sign-balance factor in Eq.~\ref{eq:D}. Uniform gain scaling preserves the normalized score; continuous $D$ and thresholded fractions are distinct outputs. (C) Uniform positive and negative L, M, and S modulations test pre-ReLU S versus L+M sign opposition. Weight maps are illustrative, not fitted filters. None of the three measurements is a physiological cell count.}\label{fig:methods_opponency}
+\end{figure}
+
 For a first-layer filter, let $u_p=L_p-M_p$ and $v_p=S_p-(L_p+M_p)/2$ at spatial location $p$. Chromatic amplitude is the mean of $\sqrt{u_p^2+v_p^2}$. The amplitude-dependent spatial-opponency index multiplies this mean by $\min(n_+,n_-)/(n_++n_-)$, counting positive and negative weights along the axis with larger summed absolute weights. The reported count is the number of eight filters exceeding an initialization-derived 95th-percentile threshold. This index captures strong chromatic weights with opposing spatial signs and is sensitive to their amplitude; it is not a count of physiological double-opponent neurons.
 
 A complementary normalized index uses the orthonormal axes $(1,1,1)/\sqrt3$, $(1,-1,0)/\sqrt2$, and $(-1,-1,2)/\sqrt6$. Let $C$ be the chromatic energy fraction, $A=(\lambda_2-\lambda_1)/(\lambda_2+\lambda_1)$ the coherence of the two chromatic eigenvalues, and $a_p$ the weight projection onto the dominant chromatic axis. Then
@@ -111,7 +154,16 @@ Zero-energy denominators are stabilized. Both continuous $D$ and the fraction ab
 \paragraph{Uniform cone-sign assay.}\label{meth:functional}
 Functional cone measurements distinguish uniform antagonism from spatial weight organization. Saved weights are evaluated on an $81\times81$ field with target width 27 and dilation 1, using the common S0 reference gray specified below. Each L, M, or S direction is normalized to unit RMS across the three cone coordinates. Uniform positive and negative modulations then have three-cone RMS contrast 0.15, corresponding to fractional contrast $\pm0.15\sqrt3$ in the stimulated cone. For each first-layer unit, $R_j$ is half the positive-minus-negative convolutional response at the central pixel, before ReLU. A unit is counted when $R_S(R_L+R_M)<0$, without an amplitude threshold or ratio calibration. The first-layer bias cancels in this difference. Neither the functional sign assay nor a spatial weight index alone identifies a physiological cell class \citep{conway2006spatiotemporal,de2022coding}.
 
+\FloatBarrier
 \subsection{Contextual induction and antagonistic readout}\label{meth:illusion}
+Figure~\ref{fig:methods_induction} shows how a fixed-target perturbation is calibrated and how an explicit spatial readout supplies surround subtraction.
+
+\begin{figure}[htbp]\centering
+\renewcommand{\baselinestretch}{1}\small
+\includegraphics[width=\textwidth]{revision_figures/methods_induction.pdf}
+\caption{From a fixed target to a signed contextual response. (A) Surround modulation changes context while target LMS values remain fixed; $\Delta$ is half the positive-minus-negative response difference. (B) Local calibration uses the central feature vector under uniform modulation, whereas pooled calibration uses target-only modulation. (C) Projection onto the separately measured calibration slope gives positive assimilation or negative contrast; squared calibration norms at or below $10^{-14}$ remain undefined. The calibrated scales are not interchangeable human appearance units. (D) The learned-readout arm subtracts $b$ times the surround mean from the target mean. The architecture supplies subtraction; training changes both $b$ and the features. Colors and patches illustrate the protocol rather than calibrated display stimuli.}\label{fig:methods_induction}
+\end{figure}
+
 Induction probes hold target cone values fixed while changing the surround by multiplicative contrasts $\pm0.15$ along BY $(-0.5,-0.5,1)$ or RG $(1,-1,0)$. These nominal opponent directions are not isoluminant: BY modulation also changes $L+M$, and RG modulation changes it when the reference L and M excitations differ. Let $\Delta$ be half the positive-minus-negative surround response and $a$ the independently measured target-color calibration slope. The signed response is
 \begin{equation}\label{eq:shift}
  I=\frac{\Delta^\top a}{a^\top a}.
@@ -128,7 +180,16 @@ where $\mathcal S$ is the surround ring. The coefficient $b$ is either fixed at 
 
 The illusion configurations are shown in Fig.~\ref{fig:illusion}. Watercolor probes separately measure locations near colored contours and distant interior locations with unchanged physical inputs. Cornsweet probes subtract matched uniform-field responses and separate the cusp region from distant equal flanks. Mach probes likewise subtract responses matched to each column's physical cone values; a positive high-join-minus-low-join residual denotes canonical overshoot, whereas a negative residual denotes smoothing. The figures illustrate physical inputs and measurement regions, not inferred human percepts.
 
+\FloatBarrier
 \subsection{Spatial access, utility, and biological comparisons}\label{meth:controls}
+Figure~\ref{fig:methods_comparisons} separates the geometric, behavioral-emphasis, and comparison assays.
+
+\begin{figure}[htbp]\centering
+\renewcommand{\baselinestretch}{1}\small
+\includegraphics[width=\textwidth]{revision_figures/methods_comparisons.pdf}
+\caption{Geometry, behavioral emphasis, and comparison levels. (A) Target masks identify positions whose first-layer samples can reach the surround. Width $t$ and dilation $d$ determine the accessible fraction; increasing dilation restores relative access. The masks use a common pixel scale. The boundary identity concerns fixed weights under noise-free surround perturbations, not the weights learned independently at different sizes. (B) The specified weighting functions emphasize three BY loci. Frequency and loss weighting have the same expected weighted risk up to normalization; combining them squares the weighting in expectation. These are training manipulations, not measured fitness. (C) Raw-cone decoding, filter-axis analysis, and natural-scene correlations compare distinct levels. Scene uncertainty resamples scenes, and image pixels are not calibrated visual angles.}\label{fig:methods_comparisons}
+\end{figure}
+
 For target width $t$ and first-layer dilation $d$, the fraction of target locations whose sampled inputs reach the surround is
 \begin{equation}\label{eq:boundary}
  f(t,d)=1-\frac{\max(t-2d,0)^2}{t^2}.
@@ -139,16 +200,34 @@ To test the effect of behavioral emphasis, training frequency, loss, or both are
 
 Raw-cone decoders use six target/ring LMS means, with training-only standardization, validation-selected regularization, and held-out testing. Cardinal-axis analyses compare trained, shuffled, and untrained filters under a stated coordinate convention. Environmental correlations are measured in white-normalized log-LMS natural scenes; their uncertainty resamples the eight source scenes rather than network seeds.
 
+\FloatBarrier
 \subsection{Inference and reproducibility}\label{meth:stats}
+Figure~\ref{fig:methods_inference} identifies the unit of replication and the path from source inputs to reported evidence.
+
+\begin{figure}[htbp]\centering
+\renewcommand{\baselinestretch}{1}\small
+\includegraphics[width=\textwidth]{revision_figures/methods_inference.pdf}
+\caption{From paired seeds to traceable figures. (A) The illustrative table shows why paired contrasts retain only seeds with all required finite operands; missing calibrations are not zero observations. Available-case size curves remain descriptive. (B) The size-comparison and mechanistic/control cohorts are analyzed separately; specified auxiliary assays use their stated subsets. (C) Seed-level resampling and sign-based tests retain their complete multiplicity families. Planned Holm-adjusted analyses are distinguished from exploratory mean-sign-flip/BH analyses. (D) Source spectra, configurations, saved weights, and seed records link to the published tables and figures through manifests and checksums. The audit reanalyzes all retained evidence and retrains representative models; it does not claim to rerun every historical training job.}\label{fig:methods_inference}
+\end{figure}
+
 The replicate is the paired seed within a fixed scene partition and condition, not an individual filter, pixel, test trial, or probe. Size-curve means are descriptive available-case summaries; finite denominators are stated, and different points can contain different finite seed sets. Differences between these means are not treated as paired estimates. For reported paired contrasts, only seeds with every operand finite enter the contrast. Numerical intervals are 95\% seed-bootstrap intervals unless stated otherwise, with contrasts resampled as paired seed blocks.
 
 The size-comparison analyses use 10,000 bootstrap draws and exact two-sided sign tests, removing exact zero differences as ties. Holm adjustment uses each complete contrast family. The width-27 support family contains eight contrasts: amplitude-opponency count and common-probe BY changes in each of S0--S3. The normalized 45-minus-9 objective-interaction family contains four contrasts, one per partition. Presenting three focal sizes does not redefine these corrections. The mechanistic/control cohort's normalized primary analysis uses 2,000 bootstrap draws and stage-family Holm adjustment. Exploratory architecture analyses use paired mean-sign-flip tests and Benjamini--Hochberg adjustment, distinguished from the planned normalized analysis. Mean bootstrap intervals and sign tests address different summaries and can disagree.
 
-The code release identified in Data availability includes reproduction scripts, figure-source tables, calibration diagnostics, and a manifest linking results to their inputs and procedures. Instructions cover preparation of source spectra, resource-capped retraining, reanalysis of new runs, and figure generation. The integrity manifest records source-file checksums and preprocessing conventions; numerical provenance separates the cohorts and identifies finite calibrations. Source hyperspectral files are distributed by the original investigators and are not redistributed with the paper. The reproduction audit records independently replayed computations and distinguishes complete saved-evidence reanalysis from representative full retraining. Exact equality on the reference MPS environment is not a guarantee across hardware or software versions.
+The code release identified in Data availability includes reproduction scripts, figure-source tables, calibration diagnostics, and a manifest linking results to their inputs and procedures. Instructions cover preparation of source spectra, resource-capped retraining, reanalysis of new runs, and figure generation. The explanatory Methods diagrams and Results overview have separate reproducible \href{https://github.com/rostami-m/color_evolution/tree/visionresearch-visual-guides-20261206/paper/visual_guides}{figure-rendering scripts}; conceptual diagrams are distinguished from summaries of retained measurements. The integrity manifest records source-file checksums and preprocessing conventions; numerical provenance separates the cohorts and identifies finite calibrations. Source hyperspectral files are distributed by the original investigators and are not redistributed with the paper. The reproduction audit records independently replayed computations and distinguishes complete saved-evidence reanalysis from representative full retraining. Exact equality on the reference MPS environment is not a guarantee across hardware or software versions.
 
 Bootstrap intervals condition on the scene assignment and fitted calibration thresholds. They do not establish a population-level estimate over natural environments, and no formal equivalence margin was specified.
 
+\FloatBarrier
 \section{Results}\label{sec:results}
+Figure~\ref{fig:results_overview} summarizes the principal comparisons before the detailed results: task performance, distinct opponent measurements, informative context, and probe geometry.
+
+\begin{figure}[p]\centering
+\renewcommand{\baselinestretch}{1}\small
+\includegraphics[width=\textwidth,height=.70\textheight,keepaspectratio]{revision_figures/results_overview.pdf}
+\caption{A visual guide to the main comparisons. (A) Category accuracy across the three training sizes remains above the shuffled-label control. (B) At the compact size, classification increases the amplitude-dependent spatial-opponency count (out of eight filters) relative to initialization, while continuous normalized $D$ is lower; the two measures characterize different properties. (C) A spectrally neutral surround improves illuminant-temperature estimation relative to an unknown-reflectance surround. (D) Each trained classifier is tested with a common $9\times9$ probe and with its native geometry. The common probe compares learned weights under fixed test geometry; the native probe also changes spatial access. Panels A, B, and D use the size-comparison cohort, S0 seeds 60--79; panel C separately uses the mechanistic/control cohort, seeds 0--29. Points and bars are descriptive available-case means, without error bars or new hypothesis tests. A and B retain all 20 seeds per condition; C retains all 30; D has 19, 20, and 19 finite calibrations per curve. Positive BY denotes assimilation. Accuracy and regression $R^2$ are different task measures, and the plotted differences of available-case means are not paired contrast estimates. Source values and finite seed identities are supplied with the figure.}\label{fig:results_overview}
+\end{figure}
+
 \subsection{Task learning supports color organization and discrimination across illumination}\label{subsec:emergence}
 Category learning produces useful discrimination together with strong amplitude-dependent opponent organization in the compact configuration. In the size-comparison cohort, classifiers trained at width 9 have a mean of 3.45 of eight filters above the spatial-opponency threshold, compared with 0.25 at initialization, 0.40 with shuffled labels, and 0.10 under illuminant regression. Mean classification accuracy is 0.721 on held-out scenes under varying illuminants, versus 0.502 after label shuffling. This demonstrates successful task-specific discrimination of the selected spectral categories despite illumination changes; it is not a direct measurement of human appearance constancy.
 
@@ -217,11 +296,7 @@ An antagonistic readout supplies the complementary contrast response. In the mec
 
 The remaining illusion probes test whether boundary responses extend to the distant surface and gradient effects depicted in Fig.~\ref{fig:illusion}. Watercolor contours and Cornsweet cusps change nearby inputs and can alter nearby features. Distant interior or flank features receive no changed input when the inducer is beyond the first convolution's support. In the mechanistic/control cohort's probe inventory, all 25,212 defined distant watercolor measurements are exactly zero; 18,909 defined distant Cornsweet measurements are numerical zero, with maximum absolute response $6.8\times10^{-21}$. The latter analysis records 1,611 undefined calibrations separately. These are probe totals, not independent sample sizes. The learned-readout 9-pixel Mach BY residual is $-0.00243$ [$-0.00322,-0.00155$], the smoothing sign rather than canonical overshoot. Contextual comparison and boundary responses thus coexist with specific failures of distant filling-in and gradient overshoot; the model does not reproduce all five perceptual phenomena.
 
-\begin{figure}[p]\centering
-\renewcommand{\baselinestretch}{1}\small
-\includegraphics[width=\textwidth,height=.76\textheight,keepaspectratio]{revision_figures/illusion_guide.pdf}
-\caption{Physical stimuli and the computations tested by the illusion probes. (A) Identical neutral targets on opposite BY surrounds distinguish shifts toward the surround (assimilation) from shifts away (contrast). (B) Cornsweet flanks are equal outside a central cusp; near and distant regions separate boundary access from distant influence. (C) A Mach ramp changes slope without physical overshoot. Panels B and C show achromatic versions to display the spatial profiles; the corresponding quantitative BY assays use chromatic modulation with the same geometry. (D) Watercolor contours surround an unchanged interior. Orange and green mark near/boundary and distant/interior measurement regions, not predicted percepts. Simultaneous examples use 27-pixel patches; the other examples use 81-pixel patches for a 27-pixel training geometry with dilation 1. Display colors are schematic.}\label{fig:illusion}
-\end{figure}
+
 
 \begin{figure}[p]\centering
 \renewcommand{\baselinestretch}{1}\small

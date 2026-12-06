@@ -1,0 +1,61 @@
+{
+  "spectral": {
+    "sample_lms_6500K": [
+      0.05887726631643944,
+      0.05669302454640987,
+      0.0314077015686291
+    ],
+    "cone_sums": [
+      0.9999999999999999,
+      0.9999999999999999,
+      1.0
+    ],
+    "prepared_example": {
+      "source": "data/prepared/train_bank.npy",
+      "index": 0,
+      "array_shape": [
+        40000,
+        31
+      ],
+      "sha256": "5419d265c88d54a95002a0315ab98cda48ec8454c132dbfbcdddeb84325735ce",
+      "usage": "Single prepared effective-reflectance example for an explanatory curve; no result or representative population claim."
+    }
+  },
+  "geometry": {
+    "patch_target_pairs": [
+      [
+        9,
+        3
+      ],
+      [
+        15,
+        5
+      ],
+      [
+        27,
+        9
+      ]
+    ],
+    "dilation1_boundary_fractions": [
+      0.8888888888888888,
+      0.64,
+      0.3950617283950617
+    ],
+    "dilation3_t9_fraction": 0.8888888888888888,
+    "sparse_taps": 9
+  },
+  "network": {
+    "parameter_counts": {
+      "classify": 438,
+      "regress": 421
+    },
+    "pooling": "target mean plus full-patch mean; both 4-dimensional",
+    "objectives": "separately trained models, not joint multitask training"
+  },
+  "status": "passed",
+  "role": "Methods illustrations; no fitted or simulated research outcomes",
+  "code_sources": {
+    "revision/spectral.py": "42f26870543f61968388c067c1cb550c2972389b90542a14754b2b4042540ea2",
+    "revision/models.py": "90357160742a4397f01751962ed0fc0e064ab6d1b8a3d58bdbfdd083781f711e"
+  }
+}
